@@ -49,7 +49,7 @@ He played a video, and Connor's eyes flashed.
 "Oh, Jesus. Banter? Detective, I think we might actually be friends now. That sucks." Connor quipped back. "The speech patterns... they sound artificial."
 "Definitely a deepfake, then..." Naismith sighed.
 "I'd better get going." Connor nodded.
-"Wait..." Naismith began hesitantly. "I... I *cannot* believe I'm saying this., but... if you need my help exposing them..."
+"Wait..." Naismith began hesitantly. "I... I *cannot* believe I'm saying this, but... if you need my help exposing them..."
 "I do." Connor nodded. "Here's the plan. I'll keep working on who's behind all this. Any intel I find, you'll be first to know. And as soon as we can be sure who's behind this... we take 'em down."
 He handed over something - a burner phone.
 "You can contact me on this - and likewise."
@@ -441,7 +441,11 @@ Naismith's lip curled, as he drew his sidearm and aimed it at Dent's head.
 "Sergeant, stand down. Final warning."
 At that, a bubbling noise began. Connor and Sparky's suits rippled in unison, and then--
 *Pop!*
-Black smoke filled the room. Humans choked and spat as it cleared, and--no. The Werewolves were gone.
+Black smoke filled the room, and the officers choked and spat.
+Connor sauntered over to the gang, his suit re-thickening. He morphed a pistol, and aimed it right at Charlie's chest.
+"No! No, please, not again!" he begged.
+He grinned under his mask, and fired it at the ceiling. A grappling hook shot out, as did similar ropes from Gwen, Ivan, and Sparky.
+The smoke cloud finally died. The officers rushed forward, and---no. The Werewolves were gone.
 "Damn it!" Dent snapped. "All units, fan out! Find those terrorists--"
 "Belay that order! Provide first aid until paramedics arrive." Naismith snapped. "Now!"
 The officers tilted their heads, but followed Naismith's orders.
@@ -493,6 +497,15 @@ She chuckled. "I'd make him pay double. He's a... a real piece of work."
 Chloe giggled. "He's a... a yebanaya gnida." she finally said.
 "...I *assume* that was something appropriately horrible." Connor laughed.
 "[It means 'fucking nit']" she signed. Connor cackled like a hyena.
+"Shame you missed it." she spoke. "The Werewolf pointed a gun at him again."
+"I like this guy more and more." Connor snarked.
+"Yeah... I did hear him having a go at Bea, though. Saying she didn't do anything to protect him..."
+"What?! I'll go fuck him up right now, the little piece of--" Connor rose swiftly.
+"Hey, it's alright." she cut in, taking his hand. Their eyes met, and she blushed slightly as he sat down.
+She cleared her throat. "Amy already had a word. Told him that she could see exactly why the Werewolf would do that if he's gonna talk to her like that."
+"She said those words exactly?" he grinned.
+"There may have been some 'effing and blinding' as my granddad would say." Chloe smirked.
+He chuckled, leaning back.
 "It's a shame you didn't get to vote. Though, I guess, it wouldn't've mattered anyway."
 "Oh, I actually mailed in my ballot." he nodded. "Besides, Ward still beat Norris fair and square. That matters a lot - the last thing Drackhill needs it people thinking she was behind it."
 "Too right." she sighed. "It feels like the city's eating itself. Anyway, you're sure you don't mind us staying tonight?"
@@ -570,10 +583,11 @@ The room was oppressively cold. The Commandant leaned against his office window,
 Then - there. In the reflection.
 First, two violet eyes. Then, the man himself.
 "Oh, George." Oxford growled. "I am very disappointed."
+His voice had a spectral quality, and his feet didn't seem to be touching the ground.
 "Sir, I--" the Commandant turned, sweating.
 "You haven't even got tea." Oxford grinned affably.
 "I--Sorry, sir. I didn't know you were coming."
-"Not to worry. I won't be long." Oxford smiled. "I must say, the levels of collateral damage wrought have been... concerning. Not to mention the breach of normalcy, with a Jotunn openly assaulting the vote count."
+"Not to worry." Oxford smiled. "I must say, the levels of collateral damage wrought have been... concerning. Not to mention the breach of normalcy, with a Jotunn openly assaulting the vote count."
 "I--I understand, sir. I was working under the impression that we were trying to stoke public fear." the Commandant nodded quickly.
 "Well, yes. It's called 'terrorism' for a reason, after all." Oxford chuckled. "Still, the implementation of the Act will be a useful test case. We will continue promoting disinformation, though the unfortunate timing of the latest deepfake has hindered that effort. I expect your Gambit proxies to bring this city to heel, yes?"
 "Yes sir, absolutely."
@@ -581,14 +595,14 @@ First, two violet eyes. Then, the man himself.
 "It's going ahead, sir."
 "Excellent. Distasteful it may be, but we need new material. ODIN lost a lot of operatives with the latest 'correction,' so the more, the merrier."
 "Very good, sir."
-Oxford turned to leave, but his yellow eyes flashed violet once more.
+Oxford turned to leave, but his violet eyes flashed once more.
 "Oh, and George?"
 "S-sir?"
 The Commandant screamed, as his left eye was plucked from its socket by an invisible hand. He tried to resist, but felt his arms snap backwards. Bone shards cut through his skin.
 "Let that remind you who's in charge. Defy me further, and I will end you. If the public see open evidence of our experiments like this again, you will suffer the consequences. Do I make myself clear to you?"
 "Yes! Yes, sir!" the Commandant begged.
 "Excellent. Have a good evening, George."
-Oxford walked away, as the Commandant desperately re-set his bones against the floor.
+A shroud of darkness washed over Oxford, as the Commandant desperately re-set his bones against the floor. When the light returned, the Lord was gone.
 
 Naismith hesitated, but brought the phone to his ear.
 It rang for a few seconds, before answering.

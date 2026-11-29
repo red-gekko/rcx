@@ -94,7 +94,7 @@ Sparky chuckled to himself.
 At the word 'muzzle,' Sparky flinched reflexively, before scowling under the table. Chloe tensed.
 "Well, his recall and obedience are second to none. When I walk with Sparky in town, there is speeding traffic and rodents and god-knows-how many distractions for him, but he sticks to my heel and trots at my pace. If I stop in the street without warning, Sparky will come to a halt as well. I'm not going to leash him if he doesn't need it, and I certainly won't put a muzz--anything on his face."
 "Um... we don't use the 'M' word." Bea said gently. "Sparky gets upset by it."
-Charlie smiled deviously. "I see. Well, I'm glad he obeys you so well." he said, satisfied he'd rattled her cage.
+Charlie smiled deviously. "I see. Well, I'm glad he obeys you so well."
 Chloe looked down at the wolf - her green eyes peering into his yellows.
 "See why I hate him?" he whispered. Part of her understood.
 She looked up at Bea, who was looking at Charlie and smiling, absolutely smitten, and oblivious to the battle of wits being played. Not willing to let him have the last laugh, Chloe decided to hit him again.
@@ -298,7 +298,7 @@ Chloe leant back, surprised. "That's insane. How is that not bigger news?"
 "I've got time." Chloe grinned.
 Connor smiled - glad for the chance to indulge himself. The sky was darker, now - and the flames cast an eerie light over his face.
 
-"House Calder ruled us from 1066 to 1309. Lord Calder was the most corrupt of them all - and he was untouchable. He'd fabricated dirt on any rival in the valley - which meant his family controlled all the banks, the guilds, the markets, the land, and most importantly - the church. He had his second son installed as Grandmaster of the Order of Lazarus - a borderline-heretical holy order - in direct defiance of the Concordat of London. The conflict between secular lords and religious leaders was heating up in this era; but Calder was so powerful, he could appoint and dismiss abbots and bishops as he pleased. He paid lip service to his status as a vassal of Edward Longshanks and, later, Edward II - but in truth, he was an absolute monarch. Arguably, the first - predating Louis XIV by over 300 years. According to the story, he believed that something priceless was buried beneath the city. Ironically, the excavations he funded benefitted the working classes, since it gave them plenty of work; and the valley's high quantity of precious metals made the Guilds rich - but the taxes he levied against the other nobles to fund this endeavour angered them. They cooked up some accusations of witchcraft and even cannibalism, but the Order protected him from the worst of it. Until, that is - they found it."
+"House Calder ruled us from 1066 to 1309. Lord Calder was the most corrupt of them all - and he was untouchable. He'd fabricated dirt on any rival in the valley - which meant his family controlled all the banks, the guilds, the markets, the land, and most importantly - the church. He had his second son installed as Grandmaster of the Order of Lazarus - a borderline-heretical holy order - in direct defiance of the Concordat of London. The conflict between secular lords and religious leaders was heating up in this era; but Calder was so powerful, he could appoint and dismiss abbots and bishops as he pleased. He paid lip service to his status as a vassal of Edward Longshanks and, later, Edward II - but in truth, he was an absolute monarch. Arguably, the first - predating Louis XIV by over 300 years. According to the story, he believed that something priceless was buried beneath the city. Ironically, the excavations he funded benefitted the working classes, since it gave them plenty of work; and the valley's high quantity of precious metals made the Guilds rich - but the taxes he levied against the other nobles to fund this endeavour angered them. They cooked up some accusations of witchcraft and even vampiric cannibalism, but the Order protected him from the worst of it. Until, that is - they found it."
 He paused for effect, and Trey grinned as Chloe waited politely. Finally, her curiosity got the better of her etiquette.
 "Found what?"
 "Deep in the newborn Underhill, beneath all the earlier tunnels, they found what Lord Calder believed was the Dragon's heart. He had a dungeon built there - one so big, it was basically an underground castle. House Calder moved down there almost in its entirety - the Lord kept secluding himself in its chambers, which were so extensive, the Order would send messengers down for him, and they'd die of starvation on the way down. That's why the Mayor is the chief executive of the entire valley - back then, the Mayor of Drackhill City had to become the de facto Earl in order to keep the valley running. Worse, the workers in the Underhill began reporting screams coming from the Lord's chambers, loud enough to be heard from the sewer drains on the surface; and people started going missing. Rumours of arcane experiments and alchemical augmentation grew - there were whispers that Lord Calder had ensorcelled the long-dead Bocka Dhu, and sold his soul to the Devil."
@@ -653,7 +653,7 @@ Connor's gaze turned back to Tommy, squinting slightly. "Um... Shannon, give us 
 
 "What's the problem?" Tommy asked.
 "The 'problem' is that I didn't send her to you to get involved in... our world." Connor sighed.
-"I know." Tommy nodded. "Believe it or not, she came to me. She said she was inspired by you, and wanted to do some good. And, well, my *other* computer nerd is a bit busy nowadays running around in a kevlar bodysuit."
+"I know." Tommy nodded. "Believe it or not, she came to me. She said she was inspired by you, and wanted to do some good. And, well, my *other* computer nerd is a bit busy nowadays running around in a gimp suit."
 Connor looked away. "This is dangerous, Tommy. I mean, the Skinners are one thing, but Paladin? The Optimates?"
 "She's well aware of the risks, Connor. It's her choice."
 He hesitated, but released his shoulders.
@@ -673,6 +673,8 @@ He smiled softly. "Yeah, it's fine. Just... this is really dangerous, you know? 
 "I'm already a target in this city." she countered. "I wouldn't've been kicked out and getting mugged if I wasn't... well, me. And *you* saved me, remember? And if I can do just a little something to make your job easier, to take just a little bit of weight off your shoulders - then that means I'm helping you save other people just like me."
 Connor sighed, but his eyes betrayed his pride. "When we last met, you said you were studying computing - not that you were a hacker."
 "Well..." she sheepishly admitted, "I've always been a tinkerer. And I've been teaching myself."
+"Why?"
+"Because I--I wanna help. I wanna make a difference. And I'm good at it, too. I've got a knack for it, I guess."
 Connor smiled. "You're sure you wanna do this?"
 "I'm sure. You can help people by beating up bad guys and saving the day. I can help by doing *this.*"
 He thought about it for a moment, and then nodded.

@@ -23,7 +23,7 @@ A shell, or a missile, or something else - she wasn't quite sure. The explosion 
 She stood there for a moment, unable to think. Her brow furrowed, her pupils constricted, and then...
 She marched over, and grabbed the man's rifle. She tore off her medic patch - not that it had stopped them already. She clicked her shoulder back into place, readied the gun, grabbed a drum magazine, and charged.
 
-Meanwhile, just north of the AO, Trepov's VDV forces were intercepted by separatists, and were stuck in a bloody battle with them, unable to support the convoy.
+Meanwhile, just north of the AO, Trepov's VDV forces were intercepted by separatists, and were stuck in a bloody battle with them, unable to support the convoy. Their choppers were grounded, unable to take flight in the chaos.
 Trepov ducked as a bomb went off near him. He looked around, and sprinted to his armoured car.
 Across the battlefield, Divisional Commissar Ivan Sokolov spotted him running.
 "[TREPOV!]" he roared. "[GET BACK HERE, YOU COWARD!]"
@@ -49,7 +49,7 @@ Trepov's--well, Ivan's--regiment arrived, providing heavy artillery to scatter t
 "[All forces, this is Commissar Sokolov. I have just liberated a sniper rifle, and will be using it. Please don't blow up the nest I'm using - if you can help it.]"
 He chuckled, and spotted an enemy commander. He pulled the trigger, and he went down like paper.
 He kept doing this - and scores of rebels had their heads pop like grapes.
-Down in the carnage, Sveta spotted a rebel - he was a huge man, wearing bloodied kevlar. She shot at him, and he barely flinched.
+Down in the carnage, Sveta spotted a rebel - he was a huge man, wearing bloodied armour. She shot at him, and he barely flinched.
 Unfazed, she kept firing, only for him to charge and launch her in the air. She landed down, and wheezed.
 "Poor girl." he said in English - he had an American accent.
 She pulled out her Makarov, and fired at his head. It snapped back, but he didn't fall.
@@ -179,9 +179,9 @@ She blushed, and kissed him. They both sank into it, and broke for air.
 
 "Thanks for coming in, guys." Shannon began, rubbing her tired eyes.
 "No problem." Ivan wearily nodded. "What's wrong?"
-"Whiplash didn't make it back last night. Her comms went down shortly after she called about those robbers." she explained. "Then, Bubo came barrelling back here, and was clearly agitated."
+"Whiplash didn't make it back last night. Her last message was shortly after she called about those robbers." Trey explained. "Then, Bubo came barrelling back here hours later, and was clearly agitated."
 "Shit... should we tell Connor?" asked Amy.
-"Nyet - he's on the plane to Mexico now." Ivan shook his head. "We tell him, he'll either abandon the op - a very bad thing to do when the FBI is paying - or, he'll be distracted. No - we can handle this together."
+"Nyet - he's on the plane to Mexico now." Ivan shook his head. "We tell him, he'll either abandon the op - a very bad thing to do when OMEGA is paying - or, he'll be distracted. No - we can handle this together."
 "Damn right, we can." Sparky barked. "Oh... forgot no one could hear me."
 Amy knelt down, and stroked his ears.
 "Do we have any trackers, or anything?"
@@ -206,6 +206,13 @@ Sparky nodded, and pushed his paws against Amy and Ivan.
 "I... felt something, there." Amy nodded.
 Sparky groaned in frustration. "Let's move. Bubo?"
 The owl flapped his wings, ready.
+As the heroes rushed out, Shannon awkwardly scratched her hands.
+"You okay?" Trey asked.
+"I... I feel terrible." she shook her head.
+"I'm sorry... I didn't mean to pressure you into anything--"
+"Hm? No, no, nothing like that." she quickly said. "I just... maybe if I was more focused on monitoring comms, I'd've noticed something was up."
+"You have automated alerts for that." Trey said gently. "What happened to Gwen wasn't your fault. What matters *now* is getting her back."
+She half-smiled, and got to work on her machine.
 
 Gwen struggled against her bonds as the blade-wielding ODIN operative fixed probes, needles, and esoteric devices to her.
 "I won't... I won't come back..." she scowled.
@@ -213,28 +220,28 @@ Gwen struggled against her bonds as the blade-wielding ODIN operative fixed prob
 "Let me go... LET ME GO!"
 The devices activated, and her eyes blazed violet.
 
-Across the Atlantic, Connor sat on a high-end jetplane while an American man with a suit and an FBI badge briefed him.
+Across the Atlantic, Connor sat on a high-end jetplane while an American man with a suit and a badge briefed him.
 "Alright, so--" he began, revealing a map. "Murillo's a paranoid one. He's holed up in a compound out in Baja California - locals call it 'La Villa del Lobo' - the Wolf's Villa. It's heavily guarded, and we believe his office is in the basement. The only way in is through the front door."
 Connor nodded, grinning. "I have a few ideas."
 "We'd ask that you keep casualties to a minimum, but as long as Murillo is dead, you'll get your payout." the man shrugged.
 "Look at my record on Hattab." Connor smirked. "Right, let's get to it."
 The man nodded, and slid a dossier across the table. "Murillo's a wildcard. A rogue element. His little slice of Baja California is turning into a fiefdom. And worse... his men hit a PaladinCorp depot in Texas last month. We know they stole *something* - Paladin won't tell us what."
 "Super-Serum." Connor grimaced.
-"We believe so. Your job is to stop that in its tracks - to send a message that wildcards won't be tolerated."
+"We believe so. That's why OMEGA has taken an interest. Your job is to stop that in its tracks - to send a message that wildcards won't be tolerated."
 Connor scanned the file. "So this isn't about justice. It's a hostile takeover."
 "The market doesn't like new entrants." the man shrugged. "He's making a product we can't control. That's bad for business."
 "Tell me honestly, because I'll know if you're lying." Connor began, his voice low. "You seem to know an awful lot about Paladin, when me and the KGB had to dig for all the intel we have. And now, you're sending me after on of their competitors. So be honest - where is this coming from?"
-"From the Bureau. Honest." the man nodded, a bead of sweat forming on his brow. "You're fighting the good fight here. Don't think that just because he's not a fascist means he can be trusted with super-goons."
-"Off the record..." Connor began. "What's the FBI's interest in this? No offence, but you lot don't seem particularly interested in Central American prosperity."
-The man chuckled grimly. "Well, I'm FBI, not CIA. Besides, the State Department still has a vested interest in taking down Murillo. You're right, Mexico is our back yard - and Murillo doesn't wanna play ball. Instability like that is bad for business."
-Connor grinned. "So, it comes down to the Almighty Dollar after all."
+"From OMEGA. Honest." the man nodded, a bead of sweat forming on his brow. "You're fighting the good fight here. Don't think that just because he's not a fascist means he can be trusted with super-goons."
+"Off the record..." Connor began. "What's Uncle Sam's interest in this? No offence, but you lot don't seem particularly interested in Central American prosperity."
+The man chuckled grimly. "Well, I'm not CIA. Besides, the State Department still has a vested interest in taking down Murillo. You're right, Mexico is our back yard - and Murillo doesn't wanna play ball. Instability like that is bad for business."
+"So, it comes down to the Almighty Dollar after all."
 "Damn right."
 Connor leant back. "So, let me get this straight. The State Department doesn't like him because he's not playing ball with *your* cartels, only his own. You're not sending me to stop the drug trade; you're sending me to enforce a monopoly. Have I got that right?"
 "We're replacing a chaotic variable with a predictable one, yes. That's good for stability."
 Connor sighed, conflicted. "I don't know... it just feels like I'm being played, here."
 "Look, Murillo getting his hands on super-serum isn't something any of us want. Is it?"
 Connor shook his head, then changed the subject. "Anyway, isn't this the part where we go over the regional history?"
-"I'm FBI. My expertise extends to 'Some of the drugs we caught the CIA selling originated here.'"
+"I'm OMEGA. My expertise extends to 'Some of the drugs the FBI caught the CIA selling originated here.'"
 "Riveting." Connor smirked.
 The man laughed, and they arrived on a private airfield in Baja California. They disembarked, and the man showed Connor to an ATV.
 "Buena caza, mi amigo." he grinned. Connor smirked, and drove onwards.
@@ -269,7 +276,7 @@ There, Murillo sat, holding his hands together. Not praying, but waiting. Two bo
 "Ramon Murillo?" Connor asked, grinning.
 "Si." he nodded, rising. "Let me guess. La Cia's attack dog."
 Murillo's eyes had a weary quality - easily missable under the black veins of a Super-Agent.
-"FBI's, actually." Connor chuckled. "Right, we can do this quick if you like - or you can monologue for bit, it's your choice."
+"OMEGA's, actually." Connor chuckled. "Right, we can do this quick if you like - or you can monologue for bit, it's your choice."
 Murillo chuckled mirthlessly. "All this time, I kept wondering - will they send a man, or a missile? Looks like they sent both."
 His face turned to a scowl. "Your Optimate paymasters must be very proud."
 "I'm not with the Optimates." Connor growled. "I'm here because you're doing the same as them. And I'm the man - or the missile - who stops that."
@@ -323,10 +330,10 @@ Sparky's eyes blazed, as he pounced forwards.
 
 The Agent dashed again, but Sparky was quick. He turned on his axis in a way that would dislocate a normal wolf's spine, and snapped his teeth out. They cut across the Agent's leg. First blood.
 The Agent didn't even flinch. Instead, he swept his blade outwards, raking Sparky's side.
-The wolf snarled as he took another bite - this time at the Agent's gut. He cut past the kevlar into the flesh, and went to bite deeper - but the Agent was again a blur. Before Sparky could even clamp down, he moved a few feet backwards.
+The wolf snarled as he took another bite - this time at the Agent's gut. He cut past the armour into the flesh, and went to bite deeper - but the Agent was again a blur. Before Sparky could even clamp down, he moved a few feet backwards.
 His eyes flashed crimson, and his carapace began to ripple. Then, it burst.
 "Gah!" the Agent hissed, as he rubbed his visor clean of the black biomass. He looked up, and saw gnashing teeth headed towards him.
-His kevlar suit ripped, along with his chest - but a sweep of his blade and a flash-step three paces brought the fight back under his control.
+His suit ripped, along with his chest - but a sweep of his blade and a flash-step three paces brought the fight back under his control.
 
 "Okay... his power seems limited to only a short distance, and he can't do it too much." Ivan whispered over the radio.
 "I'm going in." Amy nodded.
@@ -341,7 +348,7 @@ The Agent shifted, but only by a pace or two. Sparky fell to the floor, dazed so
 "Feels weird, doesn't it?" the Agent grinned. "Not something it's easy to get used to, I'll tell you."
 He raised his blade. "Don't worry about Whiplash. We'll take good care of her."
 Before he could taunt any more, Bubo sliced his talons down the back of the Agent's neck. Then, Sparky lurched upwards, and the Agent dashed.
-Amy grinned as she realised what he'd done, and punched her hand through the wall. It slammed into his back.
+Amy grinned as she realised what he'd done, and punched her hand through the wall. It slammed into his head.
 The shock gauntlets pulsed into him, and he howled in pain, scrambling to get away. He fell to his knees, and frantically swept his sword backwards.
 It made a weird, almost sloshing sound as it clashed with Amy's Vibroblade. Her sword went through his like a hot knife through butter, and he held the hilt in shock.
 "It's over!" Sparky roared. "Give up, and let her go!"
@@ -436,7 +443,7 @@ Connor took the opening. He morphed a blade from his foot, and sliced open the J
 Connor stood there, panting, exhausted. The other Jotunn clutched his slithering bowels, and roared. The two met, their fists connecting with each other's heads. They both fell, and Connor got up. The Jotunn didn't.
 Connor walked forwards, before falling to his knees. With that, the Federales arrived on the scene. They saw the sights and were horrified. Connor fell, unable to retain consciousness.
 
-A few hours later, he awoke. He was back on the plane, heading back. The FBI man went pale upon seeing him rise.
+A few hours later, he awoke. He was back on the plane, heading back. The OMEGA man went pale upon seeing him rise.
 "You... you're okay..." he stammered.
 Connor shrugged. "Seems so. Did Murillo get away?"
 "No." the man shook his head. "The Federales caught him, and we intervened, taking him into our custody."
@@ -449,10 +456,10 @@ Connor stroked his chin, deep in thought. "We on our way back?" he finally asked
 "Hang on a second. Murillo's in your custody, right? You guys wanted him dead."
 "We did. And now we've confirmed he's got a supply of serum, that changes things."
 "You want an asset back." Connor growled. "You want your own supply line."
-"This is war." the FBI man shrugged.
+"This is war." the OMEGA man shrugged.
 Connor stood up, snarling viciously. "I'll be keeping an eye on you. Don't think for a fuckin' second you can do this. Nobody plays me, not even Uncle Sam. If I find out you've been getting serum, I'll burn your Capitol to the ground. Got me?"
 The man cowered downwards. "Listen, you do that, we'll..."
-"What? WHAT?! YOU'LL DO WHAT?!" Connor barked like a rabid dog. "Something no-one in power seems to get - I'm different. I'm an army. That serum is poison. NO-ONE GETS TO USE IT! Not Murillo, not the Optimates, not the FBI, not the KGB, fuckin' no-one! Do I MAKE MYSELF CLEAR TO YOU?!"
+"What? WHAT?! YOU'LL DO WHAT?!" Connor barked like a rabid dog. "Something no-one in power seems to get - I'm different. I'm an army. That serum is poison. NO-ONE GETS TO USE IT! Not Murillo, not the Optimates, not OMEGA, not the KGB, fuckin' no-one! Do I MAKE MYSELF CLEAR TO YOU?!"
 "Okay... we'll send the interrogation logs to the KGB. I promise."
 "Fuckin' better. And where's my money?"
 "Look who cares about Almighty Dollar now." the man smirked, before faltering. "Yeah, the money's been wired. Don't spend it all at once."
@@ -482,7 +489,7 @@ Connor opened up the doors, and headed down to the basement.
 "Hey, Connor..." Shannon began awkwardly. "Uh... no patrols tonight, we're... busy."
 "They're okay." Amy said softly. "Just resting."
 "What happened?"
-"Gwen was kidnapped by ODIN." Ivan nodded grimly. "We mounted a rescue mission, but... they had some device or something on her head. Kept her under their thumb. Sparky and Bubo must've mind-merged with her, and somehow broke it - knocking both out."
+"Gwen was kidnapped by ODIN." Ivan nodded grimly. "We mounted a rescue mission, but... they had some device or something on her head. Kept her under their thumb. Sparky and Bubo must've mind-merged with her, and somehow broke it - knocking them all out."
 Connor rushed over, and pressed his hands against their heads.
 "Yeah, they're okay. Just sleeping it off." he nodded. "Fuck..."
 "Stunlocke was exceptional." Ivan smiled proudly.
@@ -497,11 +504,11 @@ Connor nodded proudly. "That's the tricky part of this job. Making calls like th
 Amy smiled softly. "After that, when Gwen came at us, I zapped her too - gave Sparky an opening to sort it."
 Connor beamed, and hugged her. "Nice work, Stunlocke. Good to know the city's safe while I'm away."
 "Oh, chyort, I forgot! How did it go?" Ivan asked.
-"Murillo's alive - the Americans have taken him away."
-"No doubt they've put him in one of their so-called 'black sites.'" Ivan noted. "You still get paid?"
+"Murillo's alive - OMEGA's taken him away."
+"No doubt they've put him in one of their black-sites." Ivan noted. "You still get paid?"
 "Yeah, and get this. The Americans want to get their own supply of Serum."
 "Of course they do. Greedy, capitalist pigs..." Ivan muttered. Connor wasn't sure if he was playing a stereotype, or being genuine there.
-"Anyway, Murillo had Jotunns, too. Homemade ones. My advice? Keep your eyes on him. If the Feds make him vanish, tell me. I can make good on some earlier threats."
+"Anyway, Murillo had Jotunns, too. Homemade ones. My advice? Keep your eyes on him. If OMEGA makes him vanish, tell me. I can make good on some earlier threats."
 Ivan grinned. "Busy day, then."
 "He knew about one of my weaknesses too - the sonic one." Connor sighed. "Murillo's dangerous."
 "You're a lot more." Shannon chimed in.

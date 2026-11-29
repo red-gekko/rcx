@@ -39,7 +39,8 @@ VOLUME - CODEX
 			The new world struggles to be born.
 
 			Now is the time of monsters.
-	////
+			////
+
 		Foreword
 		______________________________
 		SCENE
@@ -166,7 +167,8 @@ VOLUME - CODEX
 			The old world is dying. The new world struggles to be born.
 
 			Now is the time of monsters.
-	\\
+			\\
+
 		Time of Monsters
 
 
@@ -4861,19 +4863,19 @@ VOLUME - Wolves Among Sheep
 			"What, he couldn't be arsed to run for office again?" Connor quipped. "Anyway - is there anything I need to know about the region as a whole? I heard mention of war with Tunisia."
 			The man sighed, and checked his notes again. "How much do you know about North African politics?"
 			"Just give me the basics." Connor chuckled.
-			"The two biggest rivals for power in the MENA are the United Arabian Federation - led by the Arab Socialist Ba'ath Party - and the Islamic Republic of Egypt - led by the Muslim Brotherhood. As you can guess from the names, the Ba'athists support secular pan-Arabism, while the Brotherhood supports Islamism. The Ba'athists themselves are divided into the 'Arabian' faction that is opposed to North African expansion and ethnic chauvinism, while the 'Arabist' faction is... not that. You may know from the news that Libya is embroiled in civil war - the main factions are Islamist insurgents backed by Egypt, nationalist, Gaddafist militants backed by the UAF, and a small democratic movement caught in between."
+			"The two biggest rivals for power in the MENA are the United Arabian Federation - led by the Arab Socialist Ba'ath Party - and the Islamic Republic of Egypt - led by the Muslim Brotherhood. As you can guess from the names, the Ba'athists support secular pan-Arabism, while the Brotherhood supports Islamism. The Ba'athists themselves are divided into the 'Arabian' faction that is opposed to North African expansion and ethnic chauvinism, while the 'Arabist' faction is... not that. You may know from the news that Libya is embroiled in civil war - the main factions are Islamist insurgents backed by Egypt; nationalist, Gaddafist militants backed by the UAF; and a small democratic movement caught in between."
 			He pulled out a map of the region, to better illustrate his lecture.
 			"Tunisia is a democratic, multi-party republic - one of the few in the region. They mainly side with the UAF on regional politics, though - since both are secular modernists. When the Algerian Civil War ended, most of the rebels either went out to Libya to fight there, or sought refuge in Tunisia. From what we know, the military establishment in Algeria, especially Hattab's clique, don't want to get stuck in a quagmire of intervention in Libya - but they *do* want to 'settle the score' with the remnants in Tunisia."
 			"Right... so who's backing Hattab, and who's backing us?"
-			"Hattab is backed by South Africa - primarily because the SPA supports pan-Africanism, which is a massive threat to Apartheid." the man replied. "The UAF and Turkey are split - Hattab's anti-Islamism would ordinarily appeal to them, so the Kemalists in Turkey are providing token intelligence to him; but the UAF and South Africa are rivals, and the Arabian faction support Pan-Africanism too. Not to mention, the UAF is allied with Tunisia."
+			"Hattab is backed by the American Bloc - primarily because the SPA supports pan-Africanism, which is a massive threat to Apartheid." the man replied. "The UAF and Turkey are split - Hattab's anti-Islamism would ordinarily appeal to them, so the Kemalists in Turkey are providing token intelligence to him; but the UAF and South Africa are rivals, and the Arabian faction support Pan-Africanism too. Not to mention, the UAF is allied with Tunisia."
 			"Complicated." Connor chuckled.
 			"Geopolitics often is. Especially when having to choose between ideology and pragmatism." the man nodded. "We have reasonable suspicion that Iran is supporting Hattab, too."
 			"I thought Iran was halfway to collapse?" Connor tilted his head.
-			"They are - in part, because of the UAF. When the Khuzestani Arab Republic declared independence, the only country to recognise it was the UAF. It borders Iraq - one of the UAF's federal states - and the Arabist faction seeks to annex it. Naturally, the Shah is not happy with this at all - so he's aligned with South Africa in MENA politics largely as a middle finger to the UAF. Iran is mostly Shi'a, though, so the Salafists in Egypt hate him just as much as they hate the 'Godless Arabians.' That's not even getting into the so-called 'Kurdish Question' - Turkey, Iran, and the UAF are constantly flip-flopping on that - but that's not relevant to us. We suspect that Zaire is involved a little, too - I guess, Mobutu's successor President Nkulu is living by the maxim 'Kleptocrats of a feather.'"
+			"They are - in part, because of the UAF. When the Khuzestani Arab Republic declared independence, the only country to recognise it was the UAF. It borders Iraq - one of the UAF's federal states - and the Arabist faction seeks to annex it. Naturally, the Shah is not happy with this at all - so he's aligned with South Africa in MENA politics largely as a middle finger to the UAF. Iran is mostly Shi'a, though, so the Salafists in Egypt hate him just as much as they hate the 'Godless Arabians.' That's not even getting into the so-called 'Kurdish Question' - Turkey, Iran, and the UAF are constantly flip-flopping on that - but that's not relevant to us. We suspect that Zaire is involved a little, too - I guess, Mobutu's successor President Nkulu is living by the maxim 'Kleptocrats of a feather.' Liberia is an American puppet state, so it's safe to assume they're helping out as well."
 			"...any other national histories I need to learn?" Connor snarked. "How long's this damn flight?"
 			The man chuckled. "As for who's backing us, we were approached by French Intelligence, who back the SPA."
 			"Why do the French back an anti-colonial party?"
-			"Because a civil war just across the Mediterranean from them would be bad for business." he shrugged.
+			"Because a civil war just across the Mediterranean from them would be bad for business." he shrugged. "The ongoing refugee crisis from Eurasia is bad enough."
 			"I thought this contract came from a construction company."
 			"It does, too. A Swiss company is footing the actual bill - they have several contracts with the current government, specifically building railways. Those contracts would fall through in the event of civil war. French Intelligence provided us with our brief, and aside from that, we're also receiving minor support from Tunisia, who want Hattab gone before he can threaten them. No word yet on if the Brotherhood has anything to do with this, but I doubt it."
 			Connor paused, hesitant.

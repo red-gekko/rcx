@@ -4,7 +4,7 @@ VOLUME - CODEX
 	______________________________
 	EPISODE - A World Half Full
 		______________________________
-		SCENE - Foreword
+		SCENE
 			The following series contains strong language right from the fucking start.
 
 			CONFIDENTIAL – UNPUBLISHED MANUSCRIPT

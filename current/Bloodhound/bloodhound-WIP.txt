@@ -741,7 +741,7 @@ VOLUME - Wolves Among Sheep
 			"Come in, Pawel." Tommy sighed, pouring himself a drink.
 			"Um... Amy just came over. Connor didn't make it home tonight."
 			"Fuck... if those pricks got to him..."
-			Pawel shuddered. "We'll keep looking."
+			Pawel shuddered. "We'll keep looking. I'll give Eliza a visit, see if she's seen anything - the woman always has her ear to the ground."
 			"Good man." Tommy nodded. "Also..."
 			Pawel listened closely.
 			"Have someone 'take care' of Pete Lomax. Send these bastards a message."
@@ -928,7 +928,10 @@ VOLUME - Wolves Among Sheep
 			As Bravo Four collapsed to the ground, he wondered if this whole thing had been worth it. If making a monster like this was ever a good idea.
 			"And even if it were," he thought, "We should've at least fed him."
 			Then, the blood finished draining from his brain, and he entered oblivion.
-			Before 'Connor' could finish eating his kill, a horrific crashing noise filled his ears. He was rocked side-to-side by sequential explosions, as flames erupted and the building started to shudder and break.
+			'Connor' arched his back, his eyes crimson. Then, he roared.
+			"GRAAAAAGG!"
+			A stream of fire shot from his mouth, while a thick black goo wormed from his skin and hardened around his hands, forming sharp, chitinous claws.
+			Then, a horrific crashing noise filled his ears. He was rocked side-to-side by sequential explosions, as flames erupted and the building started to shudder and break.
 			And then, he felt the impact of a volley of bullets crash into his abdomen.
 			The assailant finished firing, and grinned. Connor's eyes flashed bright, as he stumbled down to his knees.
 			"Goodbye, Connor." he sighed, before drawing his pistol.
@@ -1091,7 +1094,7 @@ VOLUME - Wolves Among Sheep
 			"I SAID OPEN FIRE!"
 			Bravo team stopped hesitating, and their muzzles blazed.
 			And then, the car raised in the air.
-			Connor's eyes burned crimson, as he screamed in animalistic fury. Sparks from the gunfire fell by his side, and searing petrol glowed in preparation.
+			Connor's eyes burned crimson, as he screamed in animalistic fury - his mouth like a blow-torch as hellfire ripped from it. Sparks from the gunfire fell by his side, and searing petrol glowed in preparation.
 			"OH FUCK!" Bravo One gasped. "HIT THE DECK!"
 			Connor pushed the car in the air, spinning it, and grabbed the back axel, before launching it forward.
 			"NO!" another gunman howled, as the car landed atop his.
@@ -1285,6 +1288,31 @@ VOLUME - Wolves Among Sheep
 			"Not a soul, Connor." Tommy repeated.
 			"Not a soul." Connor reluctantly nodded.
 
+			A little later, now. Out by the town centre, as consumers lurched from shop to shop, an older lady played a slow tune on her guitar.
+			A couple dropped copper shrapnel into her hat. Most passed her by. A few spat at her - unfazed, she kept playing.
+			Then, a young man in a red hood approached, his shoulders hunched and his eyes darting over them.
+			"Connor?!" she gasped, putting down the guitar.
+			"Hey, Eliza." he nodded, sitting next to her.
+			"Oh my sweet Jesus, I've been worried sick!" she said, hugging him. "Tommy said he couldn't find you, so I've been keeping my ear to the ground like always, you know how it is..."
+			"Yeah, I'm... sorry about that." he cleared his throat. "Listen, um... I need some info."
+			"Of course! What's up?"
+			He handed her a couple of notes, which she batted away.
+			"Eliza, come on. I know the going rate for--"
+			"Connor, you've been missing for a week - don't pretend you're here for cheap gossip. What do you need to know?"
+			He sighed. "Not a soul," Tommy's voice echoed.
+			"Um... have you heard about any kind of... kidnappers?"
+			"You were kidnapped?!"
+			"No, no, just... have you?"
+			She leaned back. "Well, people go missing all the time, you know that."
+			"Any military-types? There were these... I dunno, American mercs I was looking into."
+			"Yeah, now you mention it. Harvey mentioned he heard some yanks were throwing their weight around in Belson." she nodded. "Rumour has it they're trying to muscle in on the drug trade. Stoker's not gonna be happy about his monopoly being challenged."
+			He stroked his chin. "If you hear anything more, let me know."
+			"Always." she smiled. "Stay safe, okay?"
+			He nodded, and placed the notes in her cap.
+			"Connor, I--"
+			"No arguments, alright?"
+			"...thank you." she beamed.
+
 		Not A Soul
 		______________________________
 		SCENE
@@ -1292,7 +1320,7 @@ VOLUME - Wolves Among Sheep
 			"Uh... hey, sis." Connor sheepishly began.
 			She stood there, pale as a ghost, as if she'd seen one. Then, she pounced forward, and hugged him as tight as she could.
 			Connor returned the hug, and sighed.
-			She pulled back, and hit his arm.
+			She pulled back, and hit his arm hard.
 			"Where the FUCK have you been?! What the hell happened?"
 			Connor bit his tongue. "I, um... I don't know. I blacked out... I've not long come out of it."
 			Amy tilted her head - not fully believing it, but absent of any other explanation, accepted it.
@@ -2078,7 +2106,7 @@ VOLUME - Wolves Among Sheep
 			"This didn't end so well for me last time." Connor snarked.
 			"Last time, you couldn't bench press a car." Tommy shrugged. "I've heard there's a unit in Belson. You remember the Disciples?"
 			"The has-been biker gang? Yeah, I remember. They're not Skinners." Connor tilted his head.
-			"No - but they're one of the biggest smuggling outfits in the city. Only the Grins have more reach; and the Disciples supply to the Skinners. This unit I've found - it's where they store ketamine. You go in, beat up his goons, and burn the ket. I'll be there for backup."
+			"No - but they're one of the biggest smuggling outfits in the city. Only the Grins have more reach; and the Disciples supply to the Skinners. This unit I've found - it's where they store Stoker's ketamine. You go in, beat up his goons, and burn the ket. I'll be there for backup."
 			"Will they be armed?"
 			"Unlikely. But if they are..." Tommy hesitated, before opening a drawer, and pulling out a handgun. "Take this."
 			Connor hesitated too, but took the gun. He held it, and allowed his senses to scan it. It was a decent gun, despite its workshopping. He ejected the magazine and checked the chamber - it was empty. He sighed, and took a full magazine from the desk.
@@ -2760,6 +2788,31 @@ VOLUME - Wolves Among Sheep
 			"Indeed!" he chuckled. "Don't worry, Ms. Derrington - the point of this exercise is not to break biology itself. I just want to see how you all think!"
 			Chloe smiled, and nodded. "Right, of course - sorry to bother you."
 			"Not at all - it's what they pay me for!" he laughed. Chloe returned to her desk, and thought deeply - googling, writing notes, and chewing her pencil absent-mindedly.
+
+			"Come all you young sailor men, listen to me!
+			I'll sing you a song of the fish in the sea,
+			And it's windy weather, boys, stormy weather, boys,
+			When the wind blows, we're all together, boys,
+			Blow ye winds westerly, blow ye winds, blow,
+			Jolly sou'wester, boys, steady she goes!
+			Up jumps the eel with his slippery tail,
+			Climbs up aloft and reefs the topsail,
+			And it's windy weather, boys---oh, 'ello, love!"
+			Eliza's guitar made a jarring noise as she immediately stopped playing.
+			"Sorry." Connor scratched the back of his head. "Didn't mean to interrupt."
+			"Ah, no bastard's actually giving me anything." she grinned. "What's up?"
+			"Just checking if you've heard any movement from the Skinners."
+			"Maybe I have, maybe I haven't." she grinned.
+			He chuckled, and handed her a £20 note.
+			"There's a stir, after one of Stoker's boys in the Disciples got shot the other night." she began shiftily. Connor forced a pang of guilt to hide away.
+			"Anyway, I heard he's meeting with those Americans you was asking about. Tonight. You heard of Donovan?"
+			"Eric Donovan? He's small fry, last I heard."
+			"Well, then you ain't heard recently." she chuckled. "He's rising in the ranks. Word on the street is, he's trying to stage a coup against Stoker. Some of his boys are meeting with the yanks as well - on the DL. I reckon, they're gonna make a move tonight."
+			"Let me guess - Donovan's people are gonna meet the mercs at a depot on King Road?"
+			"Hah. I guess I owe you a refund." she grinned. "Does this mean you're gonna get involved?"
+			"Who, me? Nah - total boy scout, you know that." he winked, rising.
+			She laughed, and got back to fruitless busking.
+
 			After 30 minutes had passed, Lowenthal stood, and clapped his hands together, startling her.
 			"Okay, class! Let's hear it. Who'd like to go first?"
 			The room fell silent. Finally, one man stood up.
@@ -2805,7 +2858,7 @@ VOLUME - Wolves Among Sheep
 		SCENE
 			That night, in Belson, a group of men in Skinner leathers were rifling through some boxes. A man in a military uniform oversaw them.
 			"And this'll make us like you?" one of the men asked.
-			"More than that." the uniformed man replied. Bulging black veins jotted his eye sockets. "It'll bring our leader's vision to this city."
+			"More than that." the uniformed man replied in his Texan accent. Bulging black veins jotted his eye sockets. "It'll bring our leader's vision to this city."
 			Suddenly, the sound of glass shattering was heard. One of the Skinners drew out his knife. "Who's there?!"
 			Then, the lights cut out.
 			The Skinners gasped and looked around, frantically flicking on flashlights.
@@ -4691,14 +4744,6 @@ VOLUME - Wolves Among Sheep
 		Terror at the Docks
 		______________________________
 		SCENE
-			Rain, now. Inside the police station, a pair of tired, diligent officers sat, writing up reports.
-			"Do you suppose it's a coincidence that Dobel sent hitmen after Vince Barrett's kids, and then the 'Werewolf' takes him down?" she pondered.
-			"Coincidence, my arse." Naismith grinned. "This Werewolf... he works for Crane, I'll bet my life on it."
-			"Nolan, though..." Nina sighed. "There *has* to be a connection."
-			"Whatever made the Werewolf, must've made Nolan, too." Naismith nodded. "It's a damn shame we can't talk to him."
-			"It wasn't your fault, sir." Nina smiled softly.
-			"I know." Naismith shrugged. "Still... sometimes I hate this fuckin' job."
-
 			"Well, well, well..." Stoker grinned, leaning out from the bars. He was wearing a prisoner's uniform - and his wounds had mostly healed. "The super-prick got you, too?"
 			"Eat shit." Dobel scoffed, walking past and carrying his toiletries. The guard led him to his cell.
 			"Get comfy." the guard nodded, pushing him in.
@@ -5403,6 +5448,27 @@ VOLUME - Wolves Among Sheep
 			"And if the 'rookie and the has-been' end up finding something?"
 			"Then I'll take action."
 			"You'd better." the Commandant growled, before hanging up.
+
+			"Spare any change?" Eliza called out over her music - then rolled her eyes as people passed her by.
+			It wasn't even the fact they didn't give her money - not really. Of course, she needed cash - but it was the fact they pretended they couldn't see her. *That* was the most annoying bit.
+			"Hey!" Connor called out, approaching.
+			"Well, well, well--oh, hello!" she beamed, seeing Sparky.
+			"Hi! Connor says you have information. I have information too! Did you know that you're not allowed to pee at the entrance to your den, even if it would scare off rival wolves? Crazy, right?"
+			"Haha! He's a chatty one, eh?" she smiled. "What's his name?"
+			"Sparky." Connor chuckled. "Sparky, this is Eliza."
+			"'Ello, Sparky..." she cooed, as he licked her face. "Fancy seeing you out here. This a social call?"
+			Connor smirked, handing over some cash.
+			"Any updates?"
+			"Some of Stoker's old crew are gonna meet with Donovan's lot tonight, at the Hog and Hounds." she began. "Now, call me crazy... but I reckon that you could crash that party. Be careful though - this 'Werewolf' business is getting 'em all twitchy."
+			"Thanks." Connor smiled. "I'll bear that in mind."
+
+			Rain, now. Inside the police station, a pair of tired, diligent officers sat, writing up reports.
+			"Do you suppose it's a coincidence that Dobel sent hitmen after Vince Barrett's kids, and then the 'Werewolf' takes him down?" she pondered.
+			"Coincidence, my arse." Naismith grinned. "This Werewolf... he works for Crane, I'll bet my life on it."
+			"Nolan, though..." Nina sighed. "There *has* to be a connection."
+			"Whatever made the Werewolf, must've made Nolan, too." Naismith nodded. "It's a damn shame we can't talk to him."
+			"It wasn't your fault, sir." Nina smiled softly.
+			"I know." Naismith shrugged. "Still... sometimes I hate this fuckin' job."
 
 			The shop bell rang as the twin Werewolves sauntered in. Sparky looked around in awe.
 			"Oh wow! This place is amazing! So many smells, and food, and plenty of other animals..." he beamed.
@@ -7394,6 +7460,27 @@ VOLUME - Wolves Among Sheep
 			"Hey!" Connor's text read. "Just making sure you're okay after last night. I had a good time! Also, you drink like a fuckin trooper, lol. You're definitely Drackhill material."
 			She grinned, and relaxed a little.
 
+			"Here he is." Eliza grinned at Connor's approach.
+			"Hey." he smiled, sitting with her. "No music today?"
+			"Ah, some cunt smashed my guitar." she sighed.
+			"Shit. Who?"
+			"Someone I've already fucked up." she laughed. "Don't worry about it, love. Anyway, how's it going?"
+			He slid her a couple of notes.
+			"Warehouse in Belson - there's a bunch of Disciples moving drugs." she nodded. "You should go in there, and, uh... well, let your mate handle it."
+			"My mate?"
+			She looked into his eyes. "I told you about the Hog, and he shows up. Told you about Stoker meeting the yanks, and he shows up. Notice what I'm noticing?"
+			"I--"
+			"You're his sidekick, aren't you?" she cut in. "That's what you are, right?"
+			"...y-yeah, that's right."
+			"Good." she nodded, before winking. "Well... your friend's crusade has been lucrative for me, so don't worry - I'll keep shtum."
+			"Thanks." he nodded, shaking a little. "Listen, I--"
+			"Ah ah ah!" she interrupted. "Less I know, the better."
+			He half-smiled, and rose.
+			"Hey, Connor?"
+			"Yeah?"
+			"Give 'em hell - Redbridge style."
+			He nodded, and pulled his hood up as he left.
+
 			"Amy! Need toilet! Need toilet!" Sparky barked. Amy groggily forced herself to wake.
 			"Ugh..." she groaned, her head pounding. "You need toilet, bud?"
 			"Yes! Toilet! Now please!" he begged.
@@ -8080,6 +8167,18 @@ VOLUME - Wolves Among Sheep
 			Tommy stood there for a moment - worried he'd be sending his protege-turned-superhero into a trap.
 			He sighed, and pulled out his phone.
 
+			"Look who it is." Eliza grinned, as her red-hooded buddy approached, wallet already out.
+			"At this rate, you can get a new guitar." Connor smiled.
+			"At *this* rate, I can stop being homeless." she grinned, taking the cash. "Alright - rumours are, there's some kind of organ trafficker network out there. All hush-hush, like. They nab anyone who won't be missed - runaways, homeless people, junkies, immigrants... you name it."
+			"Anyone gone for you?"
+			"Not yet." she shuddered. "I'm keeping my eyes open, just in case. You know the camp on Henwich Green? Right by the river?"
+			"The tent-town?" Connor cocked an eyebrow. "The one with all the street dogs?"
+			"No, some other camp on Henwich Green." she quipped. "Anyway, there's safety in numbers. Apparently, the spooks take people at night - luckily I busk in the evenings, so I'm in public - but I've been taking the odd sleep out in Henwich. The dogs alert us if anyone's come to give us shit."
+			"Nice one." Connor nodded, stroking his chin. "Keep your ear to the ground there - any motion, you let me now."
+			*Bzz! Bzz! Bzz!*
+			"Hold on." he said, taking his phone. "Hello?"
+			"Connor." Tommy began. "Got a lead for you."
+
 			Judi stood in the cold air at the roof, shivering and pulling her coat tighter. Then, she gasped as something hit the ground, before black smoke hissed out of it. She coughed and covered her eyes, before the cloud faded away.
 			Before her, the Werewolf stood tall, his eyes aflame. A puff of fire swam out of his mouth, and he rolled his shoulders slowly.
 			"You---You came..." she stammered.
@@ -8128,7 +8227,7 @@ VOLUME - Wolves Among Sheep
 			"They didn't take us far, when they dumped us." she said. "I think it was just outside the lab."
 			"So, it's gotta be in the bay. Torbrook's Underhill is too small - they'd need enough space for a lab, storage, and for supply intake. So, it's gotta be in Caldermouth." he nodded. "Do you know what they were doing to you?"
 			"We were drugged... but I know they were taking things out of our bodies."
-			"Organ harvesting, then. Probably something Hox-related... I guess we'll learn that later." he smiled. "Thank you, Nabira. I promise, I'll stop them."
+			"Organ harvesting, then - that confirms it. Probably something Hox-related... I guess we'll learn that later." he smiled. "Thank you, Nabira. I promise, I'll stop them."
 			"Wait..." she said weakly. "My family, back home. Can... can you tell them what happened to me?"
 			He paused, before nodding. Nabira wrote out their address back home in Oromia, and handed it to him.
 			He hesitated, before taking her hand, and closing her eyes, as did she. His consciousness brushed against hers, and they took a look into each other.
@@ -8750,6 +8849,38 @@ VOLUME - Wolves Among Sheep
 		Who did this to you?
 		______________________________
 		SCENE
+			"In the merry month of June, from my home I started,
+			Left the girls of Tuam, nearly broken hearted,
+			Saluted Father dear, kissed me darling mother,
+			Drank a pint of beer, my grief and tears to smother,
+			Then off to reap the corn, leave where I was born,
+			Cut a stout blackthorn, to banish ghosts and goblins,
+			A brand new pair of brogues, rattling o'er the bogs,
+			Frightening all the dogs, on the rocky road to Dublin,
+			One, two, three, four---ah, fuck it."
+			Eliza leaned back, before picking up her empty cap, and putting it over her head.
+			Eh. Some nights, you went back to camp with nothing. It happens. That was *why* you had a camp.
+			Before she could set off though, she spotted a familiar sight.
+			"There he is." she grinned. "What's up, love?"
+			"Where's Paul Jennings?" Connor asked quickly.
+			"What?"
+			"Oh, sorry." he shook his head, handing over her money.
+			"Not that - but thanks." she smiled. "Why d'you ask?"
+			"Because he hurt Trey."
+			"Trey? Not that lovely lad you hang out with?"
+			"Yeah. He hurt him, and I wasn't there to help, so... I'm doing the best I can."
+			"Connor..." she said softly. "What are you gonna do when you find him?"
+			"Does it matter?"
+			"I'm helping you track the cunt. Damn right it matters."
+			He looked away. "I'll figure it out. Right now, I've gotta know where he is."
+			She frowned. "If I tell you what I know, promise you won't kill him."
+			"I... promise."
+			"Once more, like you mean it."
+			"I promise."
+			She half-smiled. "I don't know. But Clive Pollock will. He's a dealer in Belson - works for Jennings's crew. You'll find him by the old dry cleaners."
+			Connor nodded. "Thanks, Eliza. Really, thank you."
+			"Don't thank me yet. You made a promise. Remember that." she said firmly. "Night, love."
+
 			Belson was a different beast after midnight.
 			The streetlights flickered. The air *stank.*
 			Connor's nostrils flared, as his steel eyes darted around. He pulled his red hood tighter, and walked forwards.
@@ -10433,7 +10564,7 @@ VOLUME - Wolves Among Sheep
 			Connor looked up. "So what do we do? Where's the fight?"
 			"Hah. I love your revolutionary spirit, tovarishch - and you can start by doing us both a favour." Ivan smiled, pulling out a photo. "Alan Hughes. Real scum. He doesn't sell drugs, no - he sells kids. But he's so connected, he's untouchable - he's beaten every court case he's had to sit in. Got blackmail on everyone in high society. My contact in the Directorate is convinced he's part of a larger conspiracy to traffic people - and that said conspiracy is connected to the Optimates. And he's here - presumably, to help trade people to them. My contact wants him gone - we'll seize his blackmail and go after anyone involved, while also punching a hole in the trafficking network. That's a hundred birds with one stone."
 			"What do you mean?"
-			"First, that's your debt to the government paid in full. Second, they'll manipulate the police investigation against you - throw spanners in works, make evidence go missing, etc. And third, I have good evidence he's working with the Skinners - taking him out will weaken their chain."
+			"First, that's your debt to the government paid in full. Second, they'll manipulate the police investigation against you - throw spanners in works, make evidence go missing, etc. And third, I have good evidence he's working with the Skinners - taking him out will weaken their chain. Oh, and fourth as a cherry on top - a fat payout. MI5 aren't footing the bill - I took the liberty of using your money from Hattab to take a short position on Cobb Industries - once Hughes is down, the company will be belly-up."
 			Connor thought for a moment. "Why would the Optimates want a child trafficker?"
 			"A couple reasons." Ivan grimaced. "First... well, a lot of them are just degenerates. Second... we've found evidence that they're using kids for... experiments."
 			"You said my government is compromised. Why would they send me after a puppet of these 'Optimates?'"
@@ -10450,8 +10581,7 @@ VOLUME - Wolves Among Sheep
 			"That could work..." Ivan pondered. "Try it. But if he doesn't cooperate, kill him."
 			Connor paused. He took a deep breath.
 			"I'll do it. And if it doesn't work... he's dead. I promise."
-			Ivan nodded. "Good man. Take this."
-			He handed over a small device. Connor took it, and smiled.
+			Ivan nodded. "Good man."
 
 			"One more thing." Connor sighed. "My little mauling session - it was because my friend Chloe was attacked outside her work by them."
 			Ivan raised an eyebrow.
@@ -10491,6 +10621,27 @@ VOLUME - Wolves Among Sheep
 			"Oh..." Amy nodded. "Well, try not to get your hand chopped off again." she grinned.
 			"No promises." he snarked back.
 
+			The afternoon sun was slowly starting to drown in the sea, painting the sky a brilliant orange.
+			Eliza looked up at the unusually-dry weather, and smiled.
+			The city wasn't *completely* horrible.
+			The street dog by her tent growled at an approaching man - before immediately bowing its head in submission.
+			"Moxie? What's wrong--oh, hey love!" she beamed.
+			"Hey." Connor smiled. "Not bothering you, am I?"
+			"Not at all. What's up?"
+			"What's always up?"
+			She grinned. "What do you need?"
+			"Alan Hughes."
+			"The paedo?"
+			"The very same." Connor cleared his throat. "Where does he move his victims?"
+			"Mainly through Dunston port." she shrugged.
+			"Can you keep an eye on the place? Let me know if there's any big movements there? Just text this number, here."
+			"Yeah, sure." she nodded, adding Ivan's burner to her contacts. "On the house - glad to see that scumbag go down."
+			Connor shook his head. "If this goes the way I want it to - I'll have a windfall. I'll speak to Tommy - get the community centre in a better place. You and all your friends here can have somewhere to stay. The dog shelter on Skye Road, too - I'll give it a donation, take care of the mutts here."
+			"You--you'd do that?" she gasped.
+			"I'm... trying to do some good. Real good." he nodded. "I've been trying to punish this city into being better... it needs someone to help nurture it, too."
+			She smiled proudly. "You're a hero, love. I don't give a shit what anyone says - you're a hero."
+			He looked away. "Not yet. First, I need to save Hughes's victims. Everything else follows."
+
 		Ivan reveals the Optimates
 		______________________________
 		SCENE
@@ -10513,8 +10664,6 @@ VOLUME - Wolves Among Sheep
 			"OKAY! Okay, I'll talk. I'll talk."
 			Connor felt it again. That void where a conscience should be. Just like Dobel and Hattab.
 			That confirmed it. Psychopaths, narcissists, consummate liars... there was a type of human-shaped monster that his telepathy couldn't read.
-			If he'd seen deceit, he would've killed him. If he'd seen honesty, he would've left him.
-			Instead, he slipped a tiny device into Hughes's pocket, while the monster cried in pain.
 			He turned and exited the room. The door clicked shut behind him.
 			Hughes caught his breath, clutching his arm in agony. He grabbed a large first-aid kit, and placed it in a sling, before pulling out his phone.
 			"Commandant? I need a favour."
@@ -10550,7 +10699,7 @@ VOLUME - Wolves Among Sheep
 			"Privet, tovarishch!" Ivan began.
 			"Hey, boss. I'm out for a drink with my friends, do you need me to come back to work?" Connor said, looking around nervously.
 			Ivan laughed jovially. "Haha! We need to work on your covert tactics. Next time, act like I'm your girlfriend."
-			He laughed again. "Anyway, to business - Hughes is skipping town. He's meeting up in a warehouse tonight with Super-Agents, and bringing gunmen, and slave-girls. Kill the bastard - that tracker I gave you is reading at 14 Rudyard Street, Belson."
+			He laughed again. "Anyway, to business - Hughes is skipping town. Your informant said there's been movement at the port. He's meeting up with Super-Agents, and bringing gunmen, and slave-girls. Kill the bastard."
 			Connor nodded. "He's a dead man." he growled, and hung up. He returned to Trey's table.
 			"All good?" Trey asked.
 			"Yeah, all good..." Connor sighed. "I've--"
@@ -10597,7 +10746,7 @@ VOLUME - Wolves Among Sheep
 			"Because I heard the way you hissed his name. We share an enemy."
 			He struggled against Connor's iron grip. "Nah... there's no way I'm doing you a fav--"
 			Connor cut him off by lifting him up, and slamming him back down, winding him.
-			"LISTEN TO ME! It'll be in Belson - Rudyard Street. I'm killing him tonight either way - if you wanna miss the party, that's on you. Detective, I'm trying to do things the 'right way.' I can't keep his victims safe on my own. If you've ever cared about justice - you'll be there."
+			"LISTEN TO ME! It'll be in Belson - Dunston Port. I'm killing him tonight either way - if you wanna miss the party, that's on you. Detective, I'm trying to do things the 'right way.' I can't keep his victims safe on my own. If you've ever cared about justice - you'll be there."
 			At that, Nina arrived, and immediately drew her gun.
 			"ARMED POLICE! STAY RIGHT THERE!" she barked.
 			Connor spun around, and shoved Naismith right at her - then threw a smoke bomb down at his feet.
@@ -10622,13 +10771,13 @@ VOLUME - Wolves Among Sheep
 		______________________________
 		SCENE
 			Connor stood perched on a rooftop, overlooking a warehousing unit. He motioned his hand forward, and Sparky revealed himself.
-			"How many?" Connor asked.
+			"How many?" Connor asked. "Eliza said there was some tough-looking goons coming in - military types."
 			"15 men, all armed. 1 Super-Agent, guarding Hughes. 5 women and girls, captive. Also, a funny smell. Not sure what it is - some kind of bleach."
 			"I gave him his chance - now it's time for action." Connor growled, his face hard as stone.
 			"Why even bother? Why not kill him before?" Sparky asked - in genuine curiosity.
 			"I wanted to tell myself I was picking the path of least violence. Offering a choice, even if I knew he wouldn't take it." Connor admitted. "And... well, I was hoping I'd spook him enough into overplaying his hand like this. Now, the Optimates have gotten directly involved."
 			"This way, we get to take them all down." Sparky nodded, his fur blowing in the wind. "What about the armed humans?"
-			Connor's face turned to a scowl. "Being merciful was a mistake... you and Ivan were right. It's time we indulge our instincts."
+			Connor's face turned to a scowl. "Being merciful was a mistake... you and Ivan were right. These men are slavers just as much as he is. It's time we indulge our instincts."
 			"Good." Sparky growled excitedly.
 			"Kill them all. Let's get those girls home." Connor motioned.
 
@@ -10982,6 +11131,24 @@ VOLUME - Wolves Among Sheep
 			"Sure thing - any reason?" Jones tilted his head.
 			"I think I can do some maths. Figure out specific things - punch force, impact resilience, et cetera..." she shrugged.
 			Jones smiled. "Sounds good."
+
+			Eliza yawned as she rose from her bed. It was pretty spartan - a thin mattress over a cold metal frame - but compared to sleeping rough in Torbrook, it was paradise. She sauntered into the Community Centre's kitchen, and spotted him.
+			"There he is!" she cheered, rushing over and hugging the city's hero.
+			"Hah, hey Eliza." Connor smiled. "Liking the place?"
+			"It's brilliant, love." she beamed. "Way better than the shithole the Resolution Brigade used to squeeze us in."
+			"And unlike the Brigade, we accept gay people too." Connor quipped. "Anyway, I need--"
+			"Yeah, yeah. One day we'll just meet up for a drink." she grinned.
+			He chuckled, and grabbed his wallet.
+			"Don't you dare." she smiled. "After what... 'our mutual friend' did with Hughes, don't you dare."
+			He chuckled, forcing her to take the notes anyway. "Got anything for me?"
+			"Those weird steroids everyone's been talking about?" she began. "Apparently, Casale's making moves, trying to get a supply line."
+			"That is *very* foolish." Connor growled.
+			"But on the flipside - he's meeting Donovan to do it. Tomorrow night."
+			"I've been looking everywhere for that bastard, same as you." Connor tilted his head.
+			"Yeah." Eliza grinned. "So, our 'friend' tails Casale, he can find the Skinner-in-Chief."
+			"I owe you big-time." Connor grinned, pulling up his hood and heading out.
+			She smiled, counting the cash and grabbing a bowl of soup.
+			"No, love. I don't think you do."
 
 			Hours passed, as Chloe ran calculation after calculation on her lab computer.
 			Upstairs in the CEO office, Gregory Morland nervously sat in anticipation. His heartbeat quickened as his desk phone rang. He took a deep breath, and answered it.
@@ -12148,6 +12315,23 @@ VOLUME - Wolves Among Sheep
 			Connor grimaced under his mask, turning to leave. "Go fuck yourself, Casale."
 			"Yeah, nice seeing you too, Lupo." he chuckled, sipping his drink.
 
+			Eliza smiled as she sipped her hot cappuccino.
+			"Nice, isn't it?" Connor smiled, drinking his own mocha.
+			"What, the coffee, or hanging out without buying gossip off me?" she grinned.
+			"...about that."
+			"Dick." she snorted, before giggling. "What's up?"
+			He looked over his shoulder, and saw Raj clean the coffee machine while Amy took some orders. "Heard anything about some woman with a whip, making a mess in Belson?"
+			"A little." she began. "Rumour is, she's one of those mutants. Weird kind. You know of any mutants who can make things move mid-air?"
+			"That's... gotta be bullshit." Connor stroked his chin. "What, some kind of telekinetic?"
+			"I don't know. You're meant to be the one who knows about this shit, love." she grinned. "Given what 'our mate' can do, is it that far-fetched?"
+			Connor shrugged. "I'll look into it. Thanks, Eliza."
+			"Any time, hero." she beamed.
+			He rose, and pulled up his hood.
+			"Off so soon?" Amy snarked. "You're the worst brother ever."
+			"You're the best sister in the world. I love you." he said softly.
+			"Eugh..." she shuddered. "Alright, you win. God, the mushy stuff... gross..."
+			He giggled, and headed outside.
+
 			Bea slowly stepped down from the bus, deep in thought. She took a breath, and looked into the fancy restaurant ahead.
 			Charlie spotted her, and waved. She gave an awkward one back, and headed inside.
 			Immediately, he rushed over to her, hugging her tightly.
@@ -12164,7 +12348,7 @@ VOLUME - Wolves Among Sheep
 			He looked up at her, his eyes glistening. "Thank you... that means so much."
 			She smiled, squeezing his hand.
 
-			Connor stood in the cold afternoon air, morphing his clothes back and taking a deep breath. He pulled out his burner phone, and dialled a number.
+			Connor stood in the cold afternoon air, taking a deep breath. He pulled out his burner phone, and dialled a number.
 			"Privet, tovarishch!" Ivan answered jovially.
 			"Hey, Verdict. I've got some news..."
 			"Da, I thought as much..."
@@ -12179,7 +12363,11 @@ VOLUME - Wolves Among Sheep
 			"So, she's a potential ally?" Connor tilted his head.
 			"No. It's more likely she's taking out defectors." Ivan shrugged. "Still... there are only ten humans in the world who are badass enough to kill Super-Agents. I was two of them."
 			"So she's augmented." Connor nodded. "If she was anything like you, her ego would have her telling us otherwise."
-			"Very funny, chuvak." Ivan laughed. "In any case, she's here for a reason - and we need to know why."
+			"Very funny, chuvak." Ivan laughed.
+			"Eliza said there were rumours she had some kind of psychic power." Connor began hesitantly.
+			"There's rumours you can teleport between shadows." Ivan grinned.
+			"Damn. Wish I could, that'd be fuckin' sick."
+			Ivan chuckled. "In any case, she's here for a reason - and we need to know why."
 			Connor stroked his chin. "So we've gotta draw her out somehow. Any ideas?"
 			"Da - a few." Ivan nodded, handing Connor a small flare gun. "Shoot this into the sky from a rooftop."
 			"You wanna use me as bait?"
@@ -14616,6 +14804,22 @@ VOLUME - Wolves Among Sheep
 			Tommy sat there for a long moment, staring at the empty glass. Then he picked up his phone and dialled.
 			"Pawel? We're gonna have guests. Make sure the rooms upstairs are ready."
 			He hung up, and poured himself another drink.
+
+			"Thought I'd see you by now." Eliza sighed, sitting down on the community-centre sofa next to a red-hooded young man.
+			"Hey..." Connor nodded, deflated.
+			"You look like shit, love."
+			"And you are beautiful as ever." Connor grinned, leaning back.
+			"Before you get your wallet out... I'm sorry." she began. "I've got nothing."
+			"Don't be sorry, it was a long shot." he nodded. "I just... I'm tired of losing. Failing to catch this guy."
+			"You'll get him." she said firmly. "You will."
+			She hesitated. "You didn't get this from me, but... the Skinners are a dead end here."
+			"Really?"
+			"Yeah. All my sources agree, whoever this creep is, he's a lone wolf."
+			Connor stroked his chin. "No connection to the... others?"
+			"You mean the black-veined freaks?" she cocked an eyebrow. "Nah."
+			"That narrows it down." he nodded. "Thanks. Really."
+			"Don't mention it." she smiled. "Just... when you find this bastard, and you will - make him feel it. Lydia was a mate - she looked out for me once, and now I'll never repay the favour. So, repay it for me. Choke this bastard's lights out."
+			Connor's lip curled, and he nodded.
 
 		Vixen Aftermath
 		______________________________
@@ -17847,6 +18051,26 @@ VOLUME - Wolves Among Sheep
 		Conscription
 		______________________________
 		SCENE
+			"As I was a goin' o'er, the far famed Kerry mountains,
+			I met with captain Farrell, and his money he was countin',
+			I first produced me pistol, and I then produced me rapier,
+			Saying stand and deliver, for I am the bold deceiver!
+			Musha-ring dumma-do-damma-da,
+			Whack for the daddy-o,
+			Whack for the daddy-o,
+			There's whiskey in the jar!"
+			As Eliza belted out a certifiable classic, she nodded gratefully when clinking coins were dropped into her hat.
+			This was a surprisingly good day for it. Maybe it was pity for the poor on such a cold winter; maybe it was festive cheer and goodwill to all; or maybe it was the Cork City F.C. versus the Drackhill Devils - and all the Irish fans who had drowned their sorrows at such a loss, and were in a mood to appreciate such a ballad. Either way, their money spent as well.
+			Connor kept to the shadows this time - it was one of his favourites, and he was glad to hear it rendered with such beauty. Finally, once the jig calmed down, he approached.
+			"Hey, love!" she beamed. "What's up?"
+			"I have a feeling you might know." he said awkwardly.
+			"Oh, the shotgun-toting hottie who's been stealing your job?" she grinned.
+			"Something like that." he shrugged, handing her a twenty.
+			"I don't know much - but apparently, she left a survivor. He's being treated in the hospital now."
+			"Then the Detective will be there sooner or later..." Connor mused. "Thanks, Eliza. Oh, and, I'll double your going rate if you play that more often."
+			She laughed, and started playing another Irish folk tune.
+			Connor cursed the gods that he had to leave - it was a good one, too.
+
 			Naismith sat in the hospital room, arms folded. On the bed was a young Disciple - pale, sweating, both legs in casts. His hands shook as he held a paper cup of water.
 			"What did she look like?"
 			He stammered. "Tall. Lean. Black veins round the eyes."
@@ -20115,7 +20339,7 @@ VOLUME - Gods Among Men
 			"How does that help us?" Tommy cocked an eyebrow.
 			"You can't interrogate Super-Agents - they're conditioned to choose death over capture." Ivan explained clinically. "Humans can be... coerced."
 			"Slight problem..." Shannon sighed. "The only way we could realistically get an idea who works there would be by running a search on the national database. I can't access that without tripping, like, a bazillion different alarms, and getting us in deep, deep shit."
-			"I'll dig around for the shell company." Connor nodded. "It's been too long since Il Lupo paid someone a visit."
+			"I'll dig around for the shell company." Connor nodded. "It's been too long since Il Lupo paid someone a visit. Tommy, you hit up Eliza - see if she's got anything. Oh, and her going rate for intel has gone up. Cost of living."
 			Tommy chuckled. "As for searching the database?"
 			"I bet a detective inspector would have access, right?"
 			"You're not suggesting..."
@@ -23101,7 +23325,7 @@ VOLUME - Gods Among Men
 
 			A few hours had passed, and Connor sat in the prison yard, mind elsewhere.
 			Tommy and Vince came over.
-			"I, uh... I got some bad news." Tommy began. "I heard through the grapevine that the Vixens have been arrested, too. Good job Chapman's not on the case, but..."
+			"I, uh... I got some bad news." Tommy began. "I heard through the grapevine that the Vixens have been arrested, too - and so has Eliza. Good job Chapman's not on the case, but..."
 			"Fuck. They're in the women's block?" Connor asked.
 			"No, worse. They've created a 'Special Housing Unit' where anyone and everyone getting caught up in their sweeps is being tossed. 'Seditionists,' that's what they're calling them. Gives Dorsey a blank check."
 			"What about the mayor? Can't she do anything?"
@@ -23907,7 +24131,7 @@ VOLUME - Gods Among Men
 			"Shut the fuck up and die." Connor spat, before headbutting him.
 			The Agent's nose shattered, and he roared. Then, he drove a knee into Connor's gut, then another, then a third, each blow landing with enough force to crack concrete. Connor felt his ribs groan. He shoved the Agent back, but the second one was already up, broken arm hanging useless, and launched a kick at Connor's knee that buckled it.
 			These were no amateurs. They knew what they were doing - they were killing him.
-			"Werewolf, look out!" Lexi howled through the chaos.
+			"Look out!" Eliza howled through the chaos.
 			Connor took a machete slash across the chest, the blade carving through his armour and into the flesh beneath. He roared, morphed his wristblades into something heavier - a pair of calcified gauntlets - and swung.
 			The first Agent caught the blow on his machete. The blade shattered. The gauntlet kept going, crushing the man's jaw and sending him sprawling. The second Agent lunged at Connor's back, blade aimed at his spine.
 			It missed. Barely. Connor screamed as it impaled him.
@@ -24473,7 +24697,8 @@ VOLUME - Gods Among Men
 			A nurse walked over, and removed the tube. Chloe coughed, and took a deep breath.
 			"Hi, Chloe." the nurse began. "How are you feeling?"
 			Chloe closed her eyes, and tears rolled out of them.
-			"I-I'm c-c-cold." she stammered.
+			"I-I'm c-c-cold." she stammered. "A-and my st-stomach hurts."
+			She shifted, as a cramp in the abdomen ripped into her brain.
 			The nurse smiled sympathetically, and pulled the blanket up for her. She held out her finger.
 			"Can you follow my finger?" she asked. Chloe did so.
 			The nurse shook her head. "Are you struggling to see?"
@@ -24506,7 +24731,8 @@ VOLUME - Gods Among Men
 			"W-what?"
 			"I saw the pregnancy test, Chloe." she scowled.
 			Chloe cried. "I-I h-had t-t-t--"
-			"You're a baby-killer." Catherine snarled. She stood.
+			"You're a baby-killer." Catherine snarled. "That pain in your tummy? That's your baby, dying. Never mind *him* - that's what *you* did."
+			She stood.
 			"Mum... p-please..." Chloe begged.
 			Catherine paused, before storming away. Chloe sobbed deeply, her whole body shaking in pain.
 
@@ -24673,13 +24899,12 @@ VOLUME - Gods Among Men
 			Charlie rolled his eyes. "Didn't you say that place got ransacked because it was owned by the gang?"
 			"Well, the Hoods, yeah..." Bea meekly protested.
 
-			Outside, the rest of the gang walked towards Infernus. As they walked, a homeless woman called over asking for spare change.
-			"One sec." Connor said, reaching into his pocket. The woman looked up, and pulled down her hood.
-			"No way! Connor?" she asked.
-			"Eliza?!" Connor grinned. "How have you been?"
-			"Yeah, well, still homeless, love." Eliza quipped. Connor chuckled.
-			"Here - I've got a tenner." he said, handing it to her.
-			Eliza smiled, and pulled out her flute.
+			Outside, the rest of the gang headed towards Infernus. As they walked, a familiar tune wandered through the air.
+			"There he is!" Eliza called out.
+			"Haha, hey!" Connor smiled. "How've you been?"
+			"Yeah, well, still homeless, love." Eliza quipped.
+			Connor chuckled. "Here - I've got a tenner." he said, handing it to her. "For the busking - I'm not working tonight."
+			Eliza smiled, and pulled out her guitar.
 			"Eliza, you don't have to..." he began, only for her to begin playing a familiar tune.
 			Before long, Connor found himself singing.
 
@@ -24700,12 +24925,12 @@ VOLUME - Gods Among Men
 			Eliza laughed heartily.
 			Amy snickered, punching Connor's arm. "Don't quit your day job, bro."
 			The group laughed. Trey dropped some loose change into her cap, as did Amy.
-			Chloe pulled out a £20 note. "I'm sorry, I normally use my card. Is this enough?"
+			Chloe pulled out a £50 note. "I'm sorry, I normally use my card. Is this enough?"
 			Eliza was stunned. "I--It's alright, love, you don't need to--"
 			Chloe raised her hand. "Hey, you've given us all something to tease Connor over. That kind of work deserves reward." she grinned.
 			Eliza laughed. "Well then, thank you very much!"
-			Connor paused. "How come you're out this time of year? I thought you had a place in the hostel?"
-			"It closed down." she shrugged. "Bloody Skinners smashed the place up, and now the Hoods can't afford the repairs."
+			Connor paused. "How come you're out? I thought you had a place in the community centre?"
+			"It closed down." she shrugged. "Bloody Skinners smashed the place up, and now the Hoods can't afford the repairs. Still, it was good while it lasted. Tommy says they should be reopening by the spring."
 			Connor stroked his chin, pensively. His mind flashed back to Ivan's offer on Ramon Murillo.
 			"I can't promise it'll be soon..." he began. "But keep your ears open. I'll talk to Tommy. Until then, you can crash round the old motel, in Riverside. I've not got any tenants in at the moment, so you're more than welcome to it."
 			"You--you're sure?" she asked. "I don't wanna be a bother."
@@ -27327,7 +27552,7 @@ VOLUME - Gods Among Men
 			"That's so good of you to give her a room here." Chloe smiled proudly.
 			"Eh, to be honest, it's that or the rooms go empty." he grinned.
 			"Is business struggling?"
-			"No, not really. We're still in the black." he smiled. "Anyway..."
+			"No, not really. We're still in the black." he smiled. "Besides, Eliza's practically family. She, um... she's something of an informant, to the Hoods. So, we go way back. Anyway..."
 			He smirked, and held up a DVD of Red Rebellion. "You wanted to watch this?"
 			"Hell yeah!" Chloe grinned.
 			She sat down on the sofa, making herself comfortable.
@@ -28885,7 +29110,7 @@ VOLUME - Gods Among Men
 			"You guys didn't hear him, but he kept whispering 'Harder, daddy!'" Trey quipped. The gang burst into laughter.
 			"Fuck you!" Connor snickered. "Anyway... how are you guys finding the place?"
 			"It's amazing!" Chloe beamed. "I saw Eliza earlier."
-			"Oh yeah!" Connor smiled. "She didn't play a flute tune, did she?"
+			"Oh yeah!" Connor smiled. "She didn't play a tune, did she?"
 			Chloe smirked. "I'm proud of you guys. You're doing such a good deed."
 			"What inspired you guys to start this class, by the way?" Bea asked.
 			"Well... these kids, they've not got much going for them." Connor shrugged. "Public services are shot to pieces, school's are a load of crap for them, the only interaction they have with the state is when their mums get arrested for battery... that's a breeding ground for resentment. And resentment is what the Skinners feed off of."
@@ -30012,7 +30237,7 @@ VOLUME - Gods Among Men
 			"That's good." Shannon smiled. "So... what are you doing today?"
 			"Sorting things out." Connor nodded. "First, I've gotta go to the hospital - long story, I'm checking in on Naismith. After that, I'll be running Sparky's mission this afternoon."
 			"What's that?" Trey tilted his head.
-			"Sparky was gonna be smashing up this cache of weapons that the Disciples were keeping. Now he's on bodyguard duty, it falls to me."
+			"Eliza told me the Disciples were moving some guns through Dart Road. Sparky was gonna be smashing it up - now he's on bodyguard duty, it falls to me."
 			"Connor..." Amy began. "Maybe take a break? That's a job Stunlocke can do."
 			"No. I need you patrolling. I'll handle the guns - Slamshot's not shown his face for a while, so I'd better go as him. After that, I'm gonna go to Chloe's labs, see if I can dig up any more intel before the police close it all off."
 			"Bro..." Trey began. "You must be knackered. You look exhausted."
@@ -30901,7 +31126,7 @@ VOLUME - Gods Among Men
 			As she said this, Ivan spotted Connor's lifeless, impaled corpse.
 			"VANGUARD!" he roared, rushing over to him.
 			"FUCK!" Naismith shouted.
-			Ivan gripped the spear and, using all his superhuman strength, pulled it from the ground. The Judge thrusted it into the ground *hard.*
+			Ivan gripped the spear and, using all his superhuman strength, pulled it from the street. The Judge thrusted it into the ground *hard.*
 			Connor's limp body flopped onto the ground. Naismith turned him over.
 			"Take his arms, I'll take his legs." Ivan commanded.
 			"Mr. Sokolov... he's... he's dead." Naismith replied sombrely.
@@ -30990,7 +31215,12 @@ VOLUME - Gods Among Men
 			"Hah... in Russian, please?" Ivan jested.
 			"[Connor's cells can go into a low-energy mode when they don't have enough oxygen. It's like putting them into sleep - they can still function, but not at full speed. They use a backup system to keep things running, but it's inefficient. The downside is that it leads to a build-up of toxins that can eventually kill the cells.]" she said nonchalantly.
 			Ivan looked at her, surprised. "[You speak Russian?]" he asked.
-			"Da."
+			"Da." she shrugged. "My mother's a Romanov."
+			"Bozhe moy..." Ivan cocked an eyebrow. "You know, of all the crazy shit I've been through lately... putting my faith in a Romanov might just be top of the list."
+			"Cadet branch. And hey, Lenin was minor nobility." she half-grinned.
+			He let out a laugh - one he savoured. "You pull this off, I'll personally go to Moscow and get your family jewels back."
+			"*If* I pull this off." she sighed, looking back at the screen.
+			The commissar gave her a sad look, before pulling into the car park.
 
 			In the hospital, Judi looked at Connor's body, confused. Naismith was with her.
 			"So... he's healing?" she asked.
@@ -32456,6 +32686,10 @@ VOLUME - Gods Among Men
 			"I'm almost a year old! I... yeah, I enjoy cuddles." he finally admitted.
 			Chloe grinned giddily, and Molly wagged her tail in amusement.
 			Connor rose to his feet. "So... what do you wanna do today? We don't have to head back until late."
+			"I was gonna say we take Bucey for a ride, but Victor's already taken him." she sighed. "I'd love to see you on a horse."
+			"God, I hope cousin Mickey's lessons are still in here, somewhere." he grinned, pointing at his head.
+			She laughed. "You know, I've started calling the King 'cousin Mickey' too. I guess it works, right?"
+			"I'll tell Mickey. He'll either jump for joy at being compared to royalty... or blow a gasket at being compared to *English* royalty." Connor chuckled. "Anyway, plans?"
 			"Well, Bea and I were talking..." she began. "You guys were so lovely, showing us all around Drackhill - maybe it's time we showed you around our home town?"
 			"That'd be really sweet." Connor smiled. "After that, I'll take you to go see your grandad, if you like?"
 			"Oh, yes please." Chloe nodded quickly. "I know Sveta and dad said he's fine, but..."

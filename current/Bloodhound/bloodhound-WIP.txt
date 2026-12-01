@@ -206,7 +206,7 @@ VOLUME - Wolves Among Sheep
 			They dragged their prizes out to the front - where a black aircraft hovered lowly.
 			Captives were thrown aboard, as Zhao was hauled in.
 			As the chopper took off, the lead gunman put his fingers to his ear.
-			"Command, this is Delta Five-One. Package secure."
+			"Command, this is Zulu Five-One. Package secure."
 			The engines screamed as their afterburners kicked in, and the craft tore on through the skies.
 
 			The room was dark. An imposing man, with greying hair and a cropped beard, was illuminated by a blue screen that flickered into white. Ink-black veins jutted and tore down his cheeks, like running mascara. A nexus of these clustered around his eyes, whose steel irises glimmered in the shadows.
@@ -4900,7 +4900,7 @@ VOLUME - Wolves Among Sheep
 			"What, so I can pronounce 'couscous' correctly as I kill him?" Connor quipped.
 			The man couldn't help but crack a smile. "Algeria - officially, the People's Democratic Republic of Algeria. Historically part of various Muslim empires, including a 300-year stint as a mostly-independent tributary of the Ottoman Empire. That is, until the French rocked up in 1830. The process of colonisation wasn't any different to most empires - mass killings, ethnic cleansing, establishment of settlements... unusually for most African nations under European rule, the country was annexed by the French, and integrated as a province of France - not that the locals got citizenship."
 			"Sounds familiar." Connor nodded grimly, his mind flashing back to his childhood in Ireland.
-			"Of course." the man bowed his head. "Preaching to the choir, I know. Anyway, it remained a province of France through both world wars - but after the second, Algerian nationalism became a more significant force. A 7-year war kicked off in the 50s, culminating in a failed coup by pro-war generals in France itself. After this, the French cut their losses. The country carried on like most post-colonial regimes until the 90s, when an Islamist political party called..." he flipped through his notes, "...the Islamic Salvation Front. They were on track to win the 1992 elections, so the army launched a coup d'etat, kicking off a decade-long civil war."
+			"Of course." the man bowed his head. "Preaching to the choir, I know. Anyway, it remained a province of France through both world wars - but after the second, Algerian nationalism became a more significant force. A 7-year war kicked off in the 50s, culminating in a failed coup by pro-war French generals. After this, Paris cut its losses. The country carried on like most post-colonial regimes until the 90s, when an Islamist political party called..." he flipped through his notes, "...the Islamic Salvation Front. They were on track to win the 1992 elections, so the army launched a coup d'etat, kicking off a decade-long civil war."
 			"Who's in power now?"
 			"The army won the war, but not without several atrocities. Not that the Islamists weren't brutal too, but they were by all rights the legitimate government. After the war, new elections were held, and president Ibrahim Sifi consolidated his control. He resigned in 2009 - the elections that year led to the Socialist Party of Algeria, or SPA, taking power. Terms in Algeria are 5 years long ever since Sifi's constitution, so in the recent elections, the SPA's current leader, Abdal Mohammed el-Bennani, spoke of impartial investigations into atrocities committed by both sides in the war. This unsettled the chiefs of staff - Hattab being the figurehead of this movement."
 			"So they're carrying out a coup, just to cover up the crimes they committed in the last coup." Connor noted grimly.
@@ -4988,7 +4988,7 @@ VOLUME - Wolves Among Sheep
 			"NOW!" Connor roared.
 			Sparky pounced. In moments, he made it to the last remnant of soldiers, and before they could even fire back, he took them down.
 			Finally, a young, pimply soldier, who accidentally dropped his gun, tried desperately to crawl away. Sparky advanced, his eyes glowing deep blood-red. The soldier frantically kicked out, but Sparky grinned, baring his teeth.
-			"Istaslim! Istaslim! Ana 'astasilim! ʿAfak, ma t-'adarnish!"
+			"[I surrender! I surrender! Please!]"
 			Sparky, undeterred, advanced, possessed by his inner demons.
 			"SPARTACUS!" Connor roared, grabbing his scruff. Sparky replied by snarling viciously, turning his head to face Connor. The two locked eyes for a moment, before Sparky's red glow faded, and he looked away, calmed and in control again.
 			Connor looked around frantically. He had made sure that nobody escaped during the chaos...
@@ -5155,7 +5155,7 @@ VOLUME - Wolves Among Sheep
 			People were hungry, and there was fresh chicken couscous to be eaten.
 			Connor and Sparky approached the vendor, their stomachs growling stronger as they arrived. The smell was so good, they had to stop themselves from simply upturning the stall and eating the lot.
 			Connor approached. "Heya! Uh, salam alaykum!"
-			"Ah, salam! Masa l-khir, khouya! Wach hab t'kul?" the vendor smiled, gesturing at his menu - written in both Arabic and French.
+			"Ah, wa alaykum salam! Masa l-khir, khouya! Wesh tebghi takul?" the vendor smiled, gesturing at his menu - written in Arabic, Amazigh, and French.
 			Connor took a moment, before nodding. "Um..." he said, before pointing at some chicken.
 			The vendor smiled. "Tu veux du poulet?"
 			Connor pulled out his phone, and opened an online translator. "Oui! Deux portions, s'il vous plait."
@@ -6629,28 +6629,34 @@ VOLUME - Wolves Among Sheep
 		______________________________
 		SCENE
 			The final notes of the organ faded into silence. Father Declan stood at the altar, watching the last few parishioners filter out into the cold night air.
-			Danny, a boy of perhaps twelve, moved through the pews with practiced efficiency, collecting hymn books and straightening kneelers.
-			"Come now, Danny." an older woman began. "I'm sure our dinners have already gotten cold."
-			"Oh, I--" Danny stammered. "I offered to help Father Declan close up."
-			"Did you, now?"
-			"Yes." he smiled. "If I'm going to be a priest when I'm older, I'd better get used to this kind of work."
-			"Well, the best priests always listen to the nuns." Declan smiled, approaching. "Don't worry, Mary - I shan't keep him long."
-			She chuckled. "Well, I'm here anyway. I'll sort the collection money in the office."
-			"You'd better not pocket any!" Danny grinned cheekily.
-			"Wicked boy!" Mary gasped, before giggling. "A good priest never makes unsubstantiated accusations."
+			Two stayed, however, A young woman, and a boy of twelve.
+			Ethan, a boy of perhaps twelve, moved through the pews with practiced efficiency, collecting hymn books and straightening kneelers.
+			"Come on, Ethan." a young woman - his mother - began. "I'm sure our dinners have already gotten cold."
+			"Oh, I--" Ethan stammered. "I wanted to help Father Declan close up. If I'm going to be a priest when I'm older, I'd better get used to this kind of work."
+			"Well, the best priests always listen to their mothers." Declan smiled, approaching.
+			Holly chuckled. "Alright. We can stay, as long as Father Declan says it's okay."
+			"Oh, as if I'd turn down the help." Declan chuckled.
+			She grinned. "Anything I can do to help?"
+			"Would you mind sorting the collection money in the office?"
+			"You'd better not pocket any!" Ethan grinned cheekily.
+			Holly gasped, before giggling. "A good priest never makes unsubstantiated accusations, especially not against their own mother!"
 			"Also, don't think this gets you out of homework." Declan smirked.
-			"Aww!" Danny groaned, before heading off to put out the candles.
-			The church fell quiet. The only sound was the faint hum of the heating system and the soft squeak of Danny's shoes.
+			"Aww!" Ethan groaned, before heading off to put out the candles.
+			"Thanks for doing this." Holly smiled. "And, well, everything you've done for us both over the years."
+			"Oh, don't be silly." he chuckled. "Besides, Ethan will make a fine priest one day."
+			She bowed her head, and went into the sacristy.
+			The church fell quiet. The only sound was the faint hum of the heating system and the soft squeak of Ethan's shoes.
 			"Father? Can I ask you something?"
-			Declan hung his sermonal vestments on a hanger, before turning to the boy. "Clearly, you can. You just did."
-			Danny rolled his eyes. "May I, then?"
+			Declan hung his sermonal vestments on a hanger, before turning to the boy.
+			"Clearly, you can. You just did."
+			Ethan rolled his eyes. "May I, then?"
 			"Of course you may." Declan smiled.
 			"The man in the confessional. The one who... you know."
 			He gestured vaguely at the refurbished confessional booth.
-			"Danny..."
+			"Ethan..."
 			"Was it true? Was it really a demon in there?"
-			"Daniel." Declan said firmly. "You know full well, anything that happened in that booth was between the penitent and God. And all of it is protected by the Seal of the Confessional."
-			"I know..." Danny sighed. "But... does that happen often? When I become a priest, will it happen to me, too?"
+			"Ethan." Declan said firmly. "You know full well, anything that happened in that booth was between the penitent and God. And all of it is protected by the Seal of the Confessional."
+			"I know..." Ethan sighed. "But... does that happen often? When I become a priest, will it happen to me, too?"
 			Declan took a breath, before kneeling down.
 			"Listen... sometimes, people who are... deeply troubled, will come to the booth seeking help; from you, or from God. And sometimes, sadly, deeply troubled people can lash out. It's not for us to sit in judgement on that - only to help them, to the best of our ability."
 
@@ -6659,7 +6665,7 @@ VOLUME - Wolves Among Sheep
 			Declan's blood went cold.
 			The leader pulled down his balaclava, and smiled savagely.
 			"Father Declan. We need to talk."
-			Two of his men grabbed Danny. Another dragged Sister Mary from the sacristy, her hands bound.
+			Two of his men grabbed Ethan. Another dragged Holly from the sacristy, her hands bound.
 			"Take your hands off him!" she shouted.
 			The leader ignored her. "The Werewolf came to you. He told you things. I want to know what."
 			Declan gulped. "I---I can't. The Seal--"
@@ -6670,9 +6676,10 @@ VOLUME - Wolves Among Sheep
 			"Yes, sir?"
 			"On the count of three, shoot the boy."
 			"Sir."
-			"NO! No, please don't!" Mary screamed, as Danny froze in terror.
+			"NO! No, please don't!" Holly screamed, as Ethan froze in terror.
 			"Her next. One."
 			"Please! Please don't do this."
+			"ETHAN! Please, take me instead!"
 			"Two."
 			"ALRIGHT! I'll talk." Declan barked, ashamed.
 			"Thank you." the leader grinned. "So?"
@@ -6705,7 +6712,7 @@ VOLUME - Wolves Among Sheep
 			The Agents' guns erupted in a hail of fire, as bullet after bullet dug into the rafters and ceiling.
 			"Cease fire! Cease fire!"
 			The Agents frantically searched with their flashlights, looking for their prey.
-			Declan had knee-walked over to the others - and, like true Catholics, it seemed he and Mary were competing for who would be the human shield.
+			Declan had knee-walked over to the others - and, like true Catholics, it seemed he and Holly were competing for who would be the human shield.
 			"Circle formation! Back to back! Don't let him get the drop on us!"
 			The Agents quickly moved into position, searching through panicked breaths.
 			In the middle of the circle, a large metal grate stood. Its purpose was to drain mopwater from the church floor, as well as provide easy maintenance access to the supply pipes.
@@ -6729,14 +6736,15 @@ VOLUME - Wolves Among Sheep
 			Connor huffed. Heaved. He pulled out his Coagulator, and quickly sprayed his neck with it.
 			Then, he breathed properly again.
 			"Are... are you..." Declan gasped, pale. "Are you alright?" he finally spluttered.
-			"You mean, apart from the unwanted tracheotomy?" Connor would've quipped. Instead, he let out a rasp, before sighing - well, "sighing," and putting a thumb up.
+			"You mean, apart from the unwanted tracheotomy?" Connor quipped.
+			Well, would've. Instead, he let out a rasp, before sighing - 'sighing' - and putting a thumb up.
 			"I... I'm sorry, I... I'm so sorry." Declan cried.
-			Connor put a gentle hand on Declan's shoulder, then patted it. He turned, and saw Mary and Danny looking up at him.
-			Mary was pale as a sheet. All her knowledge of theology couldn't prepare her for this.
-			Danny, however, looked up in awe.
+			Connor put a gentle hand on Declan's shoulder, then patted it. He turned, and saw Holly and Ethan looking up at him.
+			Holly was pale as a sheet. All her Sundays in that building couldn't prepare her for this.
+			Ethan, however, looked up in awe.
 			"Are you... Azrael?" he asked.
-			Connor chuckled. The Angel of Death. Incidentally, not recognised as such by the Catholic church - Danny was a heretic in the making, it seemed.
-			And yet, it was clear the child meant no harm by it. To Danny, his saviour was a monster - a holy, righteous monster. A guardian devil - a demonic protector.
+			Connor chuckled. The Angel of Death. Incidentally, not recognised as such by the Catholic church - Ethan was a heretic in the making, it seemed.
+			And yet, it was clear the child meant no harm by it. To Ethan, his saviour was a monster - a holy, righteous monster. A guardian devil - a demonic protector.
 			A Werewolf. A sheepdog.
 			Connor heaved a bloody breath, stepping forwards.
 			The wounds from Pig Head's wrath had reopened in the carnage. He was supposed to be dead.
@@ -8568,7 +8576,7 @@ VOLUME - Wolves Among Sheep
 			"Less than ten years, now."
 			Declan's heart quickened, as Connor raised his hand.
 			"Don't worry. I'm not... I'm not gonna go all mutant again."
-			"I... I am so sorry for what happened the other week. I swear, if that man hadn't been threatening Danny--"
+			"I... I am so sorry for what happened the other week. I swear, if that man hadn't been threatening Ethan and Holly--"
 			"I'm not here for that, either." Connor smiled softly. "Just... I need to vent. Is that okay?"
 			"Y-yes, of course."
 			A deep breath.
@@ -8645,7 +8653,11 @@ VOLUME - Wolves Among Sheep
 			He shot a globule of thick, sticky gel, which coated Ms. Pilton's mouth.
 			"There. That's better, isn't it?"
 			Abigail smiled, and ran over, hugging him. He hesitated, but gently hugged her back.
-			"Spartacus, let's roll." Connor nodded. The twin Werewolves scaled back to their flat.
+			"Spartacus, let's roll." Connor nodded.
+			Sparky did so - that is, he rolled over onto his back.
+			"No, I--I meant..." Connor sighed, pinching the bridge of his nose.
+			"I know what you meant." Sparky winked.
+			Abigail's giggled made Connor smile under his mask. The twin Werewolves took off, and scaled back to their flat.
 
 			Trey took a deep breath as he rolled out of the bed. Within, a man and a woman were laid, fast asleep. He chuckled, and stumbled out of the house.
 			He yawned, stretching his arms. It had been a good night. For him, sure - but especially for them.
@@ -9354,8 +9366,8 @@ VOLUME - Wolves Among Sheep
 			"It's not normally me who receives absolution in this church." Declan chuckled. "Still... thank you for that. I appreciate it."
 			Declan paused.
 			"You know... when it happened, I thought you were a demon."
-			"Who says I'm not? I mean, if the glove fits..."
-			"Demons are evil. You are many things... but you're not evil. Also, you're corporeal."
+			"Who says I'm not? I mean, fire breath, red eyes, claws... if the glove fits."
+			"Demons are evil. You are many things... but you're not evil."
 			"Angel of Death, then?"
 			"Guardian Devil sounds cooler." Declan quipped.
 			Connor chuckled, then sighed softly. "I have bad days. Times when I'm cruel."
@@ -9465,6 +9477,12 @@ VOLUME - Wolves Among Sheep
 			"Nice to see you too, dickhead." Connor quipped.
 			"Next time, just send the dog." she snarked back. She stood, and pulled him in for a hug.
 
+			"Thanks for coming in at such short notice." Naismith nodded, throwing on a tactical vest.
+			"No problem, sir." Nina smiled. "What's the op?"
+			"Raiding a Skinner depot. We got an anonymous tip-off, and for once, the chief is giving us the go-ahead." he explained, heading towards the armoury. "He's even assigned some armed backup, thank God."
+			"About time, too." she said, requisitioning a service pistol. "Any signs of our lupine friend?"
+			"None so far. But there's reports that the drug we've been searching for is there. We get that... it's the missing piece of the puzzle, I'm sure of it."
+
 			Connor finished tinkering away at the now-fixed wristwatch on his bedroom desk, and came into the living room. There, Amy was making a fuss over Sparky, as usual.
 			"Who's a good boy? Whosagoodboyyy?" she asked in a baby voice.
 			"Me, so I've been told." Sparky grinned. "Can I have the bloody treat now, or what?"
@@ -9504,6 +9522,20 @@ VOLUME - Wolves Among Sheep
 			"What were you doing there?"
 			Before he could answer, his ears pricked up - his burner phone was ringing.
 			"One sec." he said, rushing into his room.
+
+			"Alright, all units, this is Romeo Golf 4-1." Naismith began, driving his cruiser through the traffic. Behind him was a convoy of armed officers in their vans. "Left here."
+			The vehicles pulled in outside an old-looking depot, and the officers poured out.
+			"Safeties on." Naismith whispered. "Charges ready?"
+			"Charges ready." Nina nodded, placing plastic explosives on the door.
+			"Okay, 3, 2, 1... BREACH! BREACH! BREACH!"
+			The charges detonated, and the doors came off their hinges. The officers swarmed in.
+			"ARMED POLICE!" Naismith roared, running his rifle's flashlight over the empty space. "SHOW YOURSELVES!"
+			A moment of silence, as the officers fanned out. Then...
+			*RATATATATAT!*
+			A hail of gunfire from the rafters above, as Agents unloaded their machine pistols. Then they descended, and drew their machetes - slowly, sadistically.
+			Naismith groaned as he dragged himself from the carnage, towards Nina. She was breathing, but unconscious. The body armour took the worst of it, protected their vitals... but they were vulnerable.
+			The Agents grinned gleefully on the approach.
+
 			"Hello?"
 			"Hi, Connor."
 			"Commandant..." Connor snarled, his face going white.
@@ -9553,11 +9585,149 @@ VOLUME - Wolves Among Sheep
 		Commandant Calls
 		______________________________
 		SCENE
+			In his better moments, Connor would cheer as he swung from tower to tower.
+			This was not a better moment.
+			His eyes burned bright as he shot through the sky, flanked by his wolf-brother.
+			Then, his earpiece crackled.
+			"All units, repeat, all units - status zero at Braxton Hill! Multiple officers down! Armed assailants - some kind of super-freaks! Request immediate backup--AAAGH!"
+			He skidded to a halt on a rooftop.
+			"What's wrong?" Sparky asked.
+			"Th-that was Naismith." Connor began. "Broadcasting on the all airwaves. Something's happening in Braxton, with Agents."
+			"And?!" Sparky barked impatiently. "We don't have time! The Commandant is on Marsh Road! We can't be in two places at once!"
+			"People will die if we don't help!"
+			"THE COMMANDANT WON'T DIE IF WE DON'T!"
+			Connor took a breath, running his hands through his hair.
+			"Alright, you go. Scout the place out, but do not engage. I'll sort the pigs out, and rendezvous."
+			"You think you can kill those Agents and get back to me in time?"
+			Connor's eyes flared. "These Agents are fucking with my revenge. I've got plenty of Rage for 'em."
+			Sparky nodded. "Be quick."
+
+			Naismith's ears were ringing.
+			The first thing he felt was the cold concrete against his cheek. The second was the boot on his back, pinning him down. His rifle was gone, and so was his radio.
+			"Tie them up." a voice ordered. "Kneel them in a row. I want them to see."
+			Rough hands hauled him upright. His vest was stripped away, and his wrists were zip-tied behind his back. Around him, the surviving officers were dragged into line, bloodied and groaning. Seven, he counted. Seven out of twenty.
+			Thirteen bodies were strewn across the grounds. Well, it had to be thirteen, logically. The forensic team would have to put them back together like jigsaw pieces.
+			Nina lay at the end of the row, unmoving. Her chest rose and fell.
+			The Agents moved among them like sharks in a reef. The one who'd given the order - their point man, it seemed - stood in front of Naismith. His armour was scratched from the detective's counter-fire. He was older than the others, with grey in his stubble and a scar through one eyebrow, lost in a constellation of black veins. He wiped a machete clean on a rag.
+			"Detective Inspector Naismith." he said. "Yes?"
+			Naismith spat blood onto the floor. "Go to hell."
+			"Hm."
+			*CRACK!*
+			The Agent's knuckles caught Naismith across the jaw. His vision flashed white. When it cleared, they were already dragging the next officer forward.
+			They started with fingers.
+			Naismith had heard men scream before, but never like this. The officers cried out for their mothers, for God, for anyone.
+			Naismith's lip was split, and one of his eyes had swollen shut. They'd cut a slow line across his ribs, shallow enough to bleed but not to kill. He bit his tongue until it tore, so he wouldn't beg.
+			No. He wasn't going to give them that, at least.
+			The Agent crouched in front of him, and tilted his head. There was something almost like respect on his face.
+			"You know, Detective, I've done this a great many times." he smiled. "Most men are crying by now. Offering me anything. Names, addresses, their own children."
+			"Fuck... you."
+			"And yet you don't. You sit there, bleeding, and stare at me like I'm the one on my knees." The Agent smiled. "That's rare. That's admirable."
+			"Piss off."
+			"Tell me, what do you serve? This police force? I'll tell you a secret - it sent you here to die."
+			The Agent stood, and began to pace. "Your Chief Constable is a frightened little man, and he has been playing both sides. Did you not wonder why the tip-off came so easily?"
+			Naismith's stomach dropped. "You're chatting shit."
+			"You have a strong will, Detective. A mind that sees patterns. We could use that." the Agent continued. "You see... this magic, it's not for the faint of heart."
+			He pulled out a syringe, filled with thick black fluid.
+			"Super-Serum. Blood of God, whatever you wanna call it."
+			Naismith scowled, looking up.
+			"Imagine... one little jab, and *poof!* You'll be stronger than ten men. Think of all the scum in this city - you could clear them out. You could go toe-to-toe with that Werewolf, just like we're trying to. You could be a God."
+			"I'd rather eat my own gun."
+			"Mm. I thought you might say that."
+			The Agent reached to his hip, and pulled out a revolver. He flipped open the cylinder, and let five rounds patter to the floor. One remained. He snapped it shut, and spun it. The whirring seemed to fill the whole depot.
+			"Then we'll try persuasion by proxy."
+			*Click.*
+			"No..." the officer whimpered. A young constable, no older than twenty-five. "Please, please, I've got a daughter..."
+			"Join us, Detective." the Agent said. "Say the word, and he lives."
+			Naismith's jaw trembled. "Let him go."
+			"That isn't the word."
+			"I--"
+			*BANG!*
+			The man's body slumped sideways. Warm red peppered Naismith's face, and he squeezed his eyes shut.
+			"Oh. Shit, you know I thought that would take longer!" he laughed. "Pity."
+			He thumbed in a round, spun the cylinder again, and moved down the line. "Sergeant Fowler, isn't it?"
+			"Fuck you." Fowler spat. "Do it. Go on, you coward."
+			"Brave." the Agent nodded. "Detective?"
+			Naismith couldn't speak.
+			*Click.*
+			Fowler let out a shaking laugh. "Is that all you've g--"
+			The Agent spun again, and fired without a pause.
+			*Click.*
+			"Gagh..." Fowler breathed out. "Fuck... Sir, please..."
+			Naismith closed his eyes. "Look, you wanna kill me, just kill me. Let them go!"
+			"Oh, no no. This only ends one way." the Agent grinned. "Join us, Detective."
+			"Fuck you!"
+			*BANG!*
+			Silence, as Fowler's body hit the ground.
+			The Agent stopped at the end of the line. He looked down, and smiled.
+			"Ah. Our sleeping beauty."
+			"Don't." Naismith choked. "Please. Don't."
+			"Join us."
+			"I..."
+			The Agent reloaded, spun, and pressed the barrel into Nina's temple. His thumb drew back the hammer.
+			"Nina..." Naismith whispered.
+			"...sir." she mumbled.
+			"Nina, don't move--"
+			"Don't..." she coughed, blood bubbling at the corner of her mouth. "Don't... give in."
+			"Touching." the Agent smirked. "Last chance, Detective."
+			Naismith's lip quivered. He looked at Nina. She stared back, steady even through the haze.
+			*CRASH!*
+			The glass came first.
+			Then, the howl.
+			"*GRAAAAAAAAGH!*"
+			A stream of fire tore across the depot, right out of the Werewolf's maw. Two eyes burned in the dark, bright, blazing red. His blades shot out with a *SHIK,* and he hunched like his namesake monster.
+			"Kill it! KILL THE TRAITOR!" the Agent barked, tossing the revolver aside and drawing his machetes. "KILL IT!"
+			*RATATATATAT!*
+			The machine pistols opened up, and Connor charged straight into them. Rounds sparked off his armour, and some punched through. Blood sprayed, leaving a trail behind him. A trail, of course - because he was moving like the wind.
+			He reached the first Agent, and the wristblade went through his visor.
+			One down.
+			The second swung his machete, and it bit deep into his side. He snarled, and seized the Agent's arm. There was a wet snap, and a scream, and then he drove his other blade up under the jaw.
+			Two down.
+			Naismith watched, frozen. It was like watching a car crash in slow motion. Then he shook his head, and rubbed his zip-tied hands over a fallen blade.
+			*SHIK! SHIK! CRUNCH!*
+			Three down. Four down. Five down.
+			The leader came in low, and his blades crossed in an X over Connor's chest. Another strike. Another.
+			*SQUELCH!*
+			The blade made a popping noise as it buried into Connor's gut. The Agent grabbed the hilt, and yanked--no. The blade didn't budge.
+			Connor coughed. Blood spilled from beneath the mask.
+			Then, he let out a wet, gurgling noise.
+			Naismith went pale. He was fucking *laughing.*
+			He grabbed the Agent by the wrists, and headbutted him. Once. Twice. A third time, until the helmet cracked and there was nothing left to hold.
+			*SLAM!*
+			Connor brought two calcified gauntlets inwards, smashing either side of the Agent's head.
+			It caved in. A seam ran from chin to crown, and the eyes turned inwards. Perhaps, in his last moments, the Agent got a good look at his own brain.
+			Then, Connor tore the blade from his abdomen, and swept it out.
+			The Agent convulsed like a freshly-slain pig. Then, his top half slid slowly from the waist, before crumpling.
+			Six down.
+			Connor huffed, blood pouring from him and mingling with the gore below.
+			This was gonna be a long fuckin' night.
+			"St-stay right there."
+			Naismith's ears were still ringing. He couldn't quite remember picking up the gun - the Agent's revolver. He checked - the round was chambered. One shot.
+			Connor swayed on his feet.
+			"You gonna shoot me, Detective? After this?"
+			"I--I'm bringing you in."
+			"Why?"
+			"THEY'RE DEAD! MY COLLEAGUES, MY COMRADES, ARE DEAD! BECAUSE OF FREAKS LIKE *YOU!*"
+			"You're alive... because of freaks like *me.* I'm killing freaks like *them* - and I am far from done tonight." Connor snarled.
+			Naismith's finger tightened. His eyes flicked to the officers' bodies, and then to Nina, still groaning to life.
+			The Werewolf's red eyes flared.
+			"Pick a side, Detective. Law, or justice?"
+			Naismith's breath hitched. Slowly, the gun lowered.
+			Connor held his gaze for a long moment. Then he nodded once, and turned away, hobbling towards the broken skylight.
+			Naismith stood there, the gun hanging at his side. His heart was pounding in his ears.
+			"Sir?" Nina whispered.
+			He turned, and crouched beside her, and gently cut the ties on her wrists with a machete from the floor.
+			"Can you walk?"
+			"I think so." she grunted, wincing as he helped her up.
+			"Good. Then we're getting everyone out of here." Naismith said, his voice thick. He looked at the other survivors, shivering and bloodied, and swallowed hard.
+			"Fucking monsters..."
 
 		Police Massacre
 		______________________________
 		SCENE
-			Across the city, Connor and Sparky perched atop an industrial unit. Sparky's fur flowed in the cold breeze, and their eyes flashed red as they scanned the fourth unit below.
+			Sparky's fur flowed in the cold breeze, and his eyes flashed red as his packmate approached.
+			"All good?" he asked, as Connor coughed blood.
+			"Yeah. Nice little appetiser - now the main course." he nodded. "What have you got?"
+			Their eyes flared again, and they scanned the unit below.
 			"Electromagnetic signals." Sparky noted. "Some electrical equipment in the walls."
 			"Probably just wiring. Though, I'm not sure - that there looks like a radio receiver." Connor pointed.
 			"Smells like WiFi." Sparky shrugged. "I doubt it's anything important. Can you get that plastic smell?"
@@ -9714,8 +9884,15 @@ VOLUME - Wolves Among Sheep
 			"Tell you what, the fire-breath thingy is a little weird, but it's better than trying to light it one-handed." he chuckled, inhaling.
 			"Why do you burn those stinky sticks?" Sparky asked.
 			"Honestly? Not much use to me these days. Downside of being a super-powered mutant is you can't get anything out of nicotine." he shrugged. "Still, the ritual of it... calms me down, I guess."
-			Sparky nodded, and sat down with his packmate. "What happens now?" he asked.
-			"Now? Now we see if I can grow back limbs." Connor laughed and coughed. "If I can't... we may need to rethink our operation."
+			Sparky nodded, and sat down with his packmate.
+			"Stupid traps..." he groaned.
+			"My fault. I should've known there was C4 in the walls." Connor shrugged.
+			"I should've paid closer attention to the heartbeats. Each creature back there only had one heart - I was stupid for not noticing."
+			"We were both blinded by Rage. It happens." Connor sighed. "I'd've probably killed Weiss on my own if I hadn't rescued the pigs."
+			"They've been coming after us..." Sparky sighed. "But... I get why you did it. Saving people is why we're not like *them.*"
+			Connor coughed, spitting out some ash. "You never know. Maybe they'll cut us some slack. Hah, not fuckin' likely..."
+			Sparky looked away. "What happens now?" he asked.
+			"Now? Now we see if I can grow back limbs." Connor laughed, wheezing. "If I can't... we may need to rethink our operation."
 			He leant back. "I've been putting off asking you... maybe because I'm scared about what you'll say. But... this whole thing with the Commandant..."
 			"He was... he was right." Sparky said, nearly gagging on the words. "We thought we were better, but all it took was one phone call, and it's like we're back in the cages again."
 			Connor looked away for a minute, before turning back.
@@ -9726,7 +9903,7 @@ VOLUME - Wolves Among Sheep
 			"I kept hearing them talking about programming. I think they wanted to train you. They kept saying these specific words - 'Listen and Obey.'"
 			Connor flinched at the words. Even hearing them telepathically from a wolf didn't soften their blow.
 			"Every time they did, they hurt you." Sparky continued. "One day, your screaming was louder than ever before. I heard you thrashing and smashing about, and you burst out of the door they held you in. You came running out, and I knew you were different. You looked at me, and I didn't see cruelty, just sadness. I begged you to let me out, and you heard me, and you saved me."
-			Connor rubbed his temples with his intact hand, processing. "So... we broke out, together?"
+			Connor rubbed his eyes with his intact hand, processing. "So... we broke out, together?"
 			"Yes. We ran for miles and miles." Sparky nodded. "But they caught up to us. They overwhelmed us, and dragged us away. They separated us - I never knew what happened to you afterwards."
 			Connor looked downwards. "And... they brought you back to the place I found you?"
 			"No. They brought me back to where we first met." Sparky explained. "But they were worried you might come back for me. So they moved me to the other place - the one where you and Ivan saved me."
@@ -9775,17 +9952,29 @@ VOLUME - Wolves Among Sheep
 			Sparky nuzzled his face into Connor's chest.
 			"You're right. We're the only things like us. Which means we can get through this pain... together."
 
-			At the same time, Naismith was overlooking the smouldering ruins. Nina approached him.
-			"Good news, sir. We were able to shift the wreckage. We've recovered the hand." she said.
-			"In what condition?" Naismith asked.
+			Naismith stood in front of the smouldering ruins. His arm was in a sling, and his breathing was still ragged. No matter - he had a job to do.
+			Nina hobbled over to him.
+			"Go home, Nina." he said softly. "You need rest."
+			"You don't?" she half-quipped. "Sir... I wanna catch these bastards, now more than ever."
+			He smiled. "Alright. What have we got?"
+			"We were able to shift the wreckage. We've recovered the hand." she said.
+			"In what condition?"
 			"Pristine, sir." she replied. "I've already called the FIs to prep for immediate analysis. Though it's missing a lot of bone, they should still be able to extract prints and DNA."
 			"Missing bone?" Naismith tilted his head.
 			Nina nodded. "I'm no FI, but it looked to me as though he'd cut the flesh around the bone, and then just pulled until the wrist popped off. As a result, there's the flesh from the wrist, but no forearm-bone. Well, either that, or he doesn't have forearm bones." she chuckled.
 			Naismith smirked. "The man's a bloody alien, I'll tell ya."
+			She paused. "It wasn't your fault, sir."
+			"Try telling that to their families."
+			"Gladly. I'll tell the world and his wife if I have to."
+			Naismith looked away. "This monster... saved us. What the fuck?"
+			"I know." she sighed. "There's something else going on. Bigger than him."
+			"We already knew that. But..."
+			"Sir?"
+			"Nah." he shook his head. "That spook at the lead was chatting shit, I'm sure of it."
 			As he said this, the hand was brought past them in a container. Nina yelped, as did an FI - the hand was *twitching.*
 			"Jesus..." Naismith muttered. "What the fuck?"
 			"The techs will have a field day, sir." Nina nodded, shuddering.
-			"Well then." Naismith smiled. "Let's get to work."
+			"Well then." Naismith sighed. "Let's get to work."
 
 		Trauma-dumping
 		______________________________
@@ -9940,12 +10129,21 @@ VOLUME - Wolves Among Sheep
 			"This is... quite the development, Naismith." Dorsey sighed.
 			"If I may, sir..." Naismith began. "This is way beyond our capabilities. I think we need outside assistance."
 			"I know just who to call." Dorsey muttered. "And, pair of you... treat this as top secret information. No one outside this room learns of this. Give me the names of those FIs."
-			"Sir." Nina and Naismith nodded. They left.
+			"Sir." Nina and Naismith nodded. They went to leave.
+			"I'll be out in a moment." he said quietly. Nina smiled, and walked off.
+			"What is it, Naismith?"
+			"We got sent into a death trap last night." he growled.
+			"I know. It's a horrible shame, truly. We'll be organising a memorial service for--"
+			"Cut the bullshit." Naismith snapped. "Those weren't Skinners. Who the hell was our source on this?"
+			"Watch your tone, *DI* Naismith." the Chief Constable spat. "Show some fucking respect."
+			"Who was our source?"
+			"That's confidential, as well you know." Dorsey said, his lip curling. "Now, unless you have anything else, you should get back to work. Unless you'd like to take some medical leave?"
+			"No, sir." he scowled, walking away.
 
 			As soon as his subordinates were out of earshot, Dorsey made a phone call.
 			"Commandant. I fear the investigation has found something sensitive."
 			A pause.
-			"Commandant, with respect, I am trying to keep a lid on things, but I--"
+			"Commandant, with respect, I am trying to keep a lid on things, but I thought the Traitor would be--"
 			Shouting came over the phone.
 			"Yes, Commandant. I will call Vitalis immediately. Do not worry, I will not fail. No one will know about Progeny."
 			Muttering was then heard from the phone.
@@ -9981,11 +10179,11 @@ VOLUME - Wolves Among Sheep
 			His skin rippled, as he morphed makeup onto his face. Specifically, half-healed claw marks, just like what 'the Werewolf' had done. He gingerly opened the door.
 			"Morning, Connor." Naismith began softly. "May I come in?"
 			"I--I'd rather not, if that's okay." he said, feigning nerves.
-			"No problem." Naismith smiled. "Listen, I'm just here to make sure you're okay."
+			"No problem." Naismith smiled, wincing a little. "Listen, I'm just here to make sure you're okay."
 			"Yeah, I--I'm fine."
 			"No, it... you're not." Naismith sighed. "Listen, I'm sorry. You were my CHIS, and I had a duty of care to you. I let my focus on the case blind my judgement."
-			"Don't worry about it." Connor nodded.
-			Naismith smiled deferentially. "Listen, all those charges have been dropped. We'll leave you in peace. Just... if the Werewolf tries to contact you again, make sure you let us know. For *your* safety, I mean. I have a feeling he's the kind of man who holds a grudge."
+			"Don't worry about it." Connor nodded. "Looks like you've been through the wars as well."
+			"You have no idea, mate... "Naismith looked away, before shaking his head. "Listen, all those charges have been dropped. We'll leave you in peace. Just... if the Werewolf tries to contact you again, make sure you let us know. For *your* safety, I mean."
 			"Thanks, Detective."
 			Naismith nodded, and left.
 			Connor took a deep breath, and un-morphed the wounds.
@@ -10020,13 +10218,15 @@ VOLUME - Wolves Among Sheep
 
 			The Commandant sat in his office, taking a sip of water. His hands shook slightly, as his visitor came in.
 			"Lord Oxford." he nodded.
-			"Oh, George..." Oxford began, in tranquil fury. "You *have* made an error, haven't you?"
+			"Oh, George..." Oxford began, in tranquil fury. His eyes were glowing violet, and he cast no shadow as he hovered a hair's breadth off the floor. "You *have* made an error, haven't you?"
 			"S-sir, it's under control."
 			"Is it? It certainly doesn't seem that way. I thought I made myself clear, George." Oxford scowled. "Your purpose was to kill him *quietly.*"
 			"For killing one of us, that *is* quiet, sir." the Commandant began. "The data we collected in the attack will also be invaluable to future operations."
-			"You blew up a warehouse." Oxford snarled. "No. No more. Continue operations in Drackhill, and defend sites from his attacks where possible, but do not seek to directly engage. I'll contact ODIN, and see if we can arrange a... lighter touch."
+			"And the ambush in Braxton Hill?"
+			"...it should've worked." the Commandant sighed. "The boy must be insane! How soft, to rescue the same officers who've been on his case--"
+			"You mean you underestimated his resolve." Oxford folded his arms. "The boy's greatest strength is his attachment to humanity. It allowed him to resist your conditioning attempts, it has him worshipped as a saviour by many in this godforsaken city... as long as you fail to understand that, it will be your undoing. Actually, no... your undoing is your unfailing tendency to disobey my orders. No more. Continue operations in Drackhill, and defend sites from his attacks where possible, but do not seek to directly engage. I'll contact ODIN, and see if we can arrange a... lighter touch."
 			"But sir, he'll bleed us dry of operatives--"
-			"I. Do. Not. Care." Oxford snapped, his eyes flaring violet. "Do as you are told, or be replaced with one who will."
+			"I. Do. Not. Care." Oxford snapped, his eyes flaring. "Do as you are told, or be replaced with one who will."
 			"Y-yes sir." the Commandant nodded hurriedly.
 			Oxford growled. "It seems you're in need of some education in the consequences of disobedience. Come, we have much to... 'discuss.'"
 			"I--"
@@ -10083,7 +10283,7 @@ VOLUME - Wolves Among Sheep
 			Connor looked up, as the undertakers left. Declan walked over to his side.
 			"How are you holding up, Connor?"
 			"Well, I've got the Catholic guilt again."
-			"Don't we all..." Declan smiled softly. "Eileen saw me a few times, between you meeting her and her passing. She spoke fondly of you, you know."
+			"Don't we all..." Declan smiled softly. "Eileen saw me a few times, between your first meeting and her passing. She spoke fondly of you, you know."
 			Connor chuckled. "She was the opposite of two-faced. Lovely behind your back, but if you were in the room..."
 			"She had an angel's heart... but the Devil's tongue." Declan grinned. "Dare I ask, how things are going in your... mission, at the moment?"
 			"I chopped my hand off last night." he shrugged. "Don't worry, it... it grew back."
@@ -10511,7 +10711,7 @@ VOLUME - Wolves Among Sheep
 			"Well, when the Nazis were being pushed back, some soldiers in the Red Army... they acted towards the civilian populace in a manner unbecoming of socialist militants. It became common knowledge that, if a woman was being... violated, by Russian soldiers, she should shout 'Commissar!' and the offenders would be shot. When the Cold War came around, this reputation was twisted to make the Soviet Army seem so cartoonishly incompetent that we needed a special rank to kill our own troops."
 			Connor nodded his head in understanding. "But you... did you ever shoot your own men?"
 			Ivan paused, before taking a deep puff once more.
-			"Once." he finally said. "Grozny, Chechen ASSR. See, I was fairly high-ranking. Divisional Commissars aren't there to keep an eye on the troops, they're there to keep an eye on the general. A commanding officer was running away, leaving us soldiers to die. So, I shot him in the head, and rallied our troops. We drove the rebels back. After that, my time as a Commissar was finished - no way in hell any general would willingly work with me. So, the KGB approached me, recruited me into the Task Force - and the rest, as they say, is history."
+			"Once." he finally said. "Tambov City, the day my homeland went mad. See, I was fairly high-ranking. Divisional Commissars aren't there to keep an eye on the troops, they're there to keep an eye on the general. A commanding officer was running away, leaving us soldiers to die. So, I shot him in the head, and rallied our troops. We drove the rebels back. After that, my time as a Commissar was finished - no way in hell any general would willingly work with me. So, the KGB approached me, recruited me into the Task Force - and the rest, as they say, is history."
 			Connor leant back in awe.
 
 			"Anyway, enough backstory." Ivan grinned, before turning serious. "I've got some bad news."
@@ -10980,7 +11180,7 @@ VOLUME - Wolves Among Sheep
 			"Clean slash to the neck. Based on the way he's laid, I'm guessing he was pinned to the wall by his left hand. And the gut stab... I'm guessing our killer wanted him to suffer."
 			He paused. "Serves the bastard right."
 			Nina smiled sympathetically.
-			"You know..." he said, talking more to himself than to Nina, "Obviously we're gonna catch this guy... but, well... I can't fault him for taking down Hughes."
+			"You know..." he said, talking more to himself than to Nina, "Obviously we're gonna catch this guy... but, well... I can't fault him for taking down Hughes. And, well, he *did* save our lives the other night."
 			"Sir?"
 			"No... nothing." Naismith paused for a moment. "The girls who were being held here. What'll happen to them?"
 			"Well, Immigration will want to take over their cases... they'll probably be sent back to Eastern Europe." she replied, a hint of sadness in her voice.
@@ -11672,13 +11872,17 @@ VOLUME - Wolves Among Sheep
 			"Shh, sir, don't speak." she said, rushing to his side. "You're okay. Just a broken rib, minor concussion, and some bruises."
 			Naismith chuckled, then winced in pain.
 			"You're lucky, sir." she said, with an anger borne of worry. "Pulling a stunt like that... on your own, no less!"
-			"I know..." he shamefully nodded. "But I had to know."
+			"I know..." he shamefully nodded. "After Braxton, I couldn't get armed backup even if I wanted to."
+			"Why didn't you want to?"
+			"I... had to know."
 			"Know what?" she asked, sighing.
-			"He's not human." Naismith groaned, sitting upright. "I shot him in the face. I beat him half a dozen times with a stun baton. I used tear gas and flashbangs. 4 different ways he could have broke, and he just... didn't. It was as if he genuinely didn't know how to quit. Baiting him using Barrett didn't work. Going in all guns blazing didn't work. We needed to catch him at his weakest. And even that... didn't work."
+			"He's not human." Naismith groaned, sitting upright.
+			"We knew that. The man spits fire and regrows limbs." she cocked an eyebrow.
+			"More than that. I shot him in the face. I beat him half a dozen times with a stun baton. I used tear gas and flashbangs. 4 different ways he could have broke, and he just... didn't. It was as if he genuinely didn't know how to quit. Baiting him using Barrett didn't work. Going in all guns blazing didn't work. I managed to catch him at his weakest. And even that... didn't work."
 			"You admire him?" Nina asked.
 			Naismith paused. "Game recognises game."
 			"Still, sir..." she paused. "Don't ever pull a stunt like that again. You could have been killed."
-			"No I couldn't've." Naismith retorted. "He doesn't kill cops. He barely kills gangsters. He basically only kills these... these fuckin' 'superhumans.'"
+			"No I couldn't've." Naismith retorted. "He doesn't kill cops. He barely kills gangsters. He saved out lives, even. He basically only kills these... these fuckin' 'superhumans.'"
 			"He's still a murderer, sir. He could have made an exception for you."
 			Naismith closed his eyes, and nodded. "I know..."
 
@@ -11866,7 +12070,7 @@ VOLUME - Wolves Among Sheep
 			"Except you."
 			"*Alleged.*" Tommy stressed. "Besides, our lot wouldn't *be* here if there were any public services out here."
 			"I know..." Naismith sighed, surprised at the agreement. "Your mutant buddy, though... he's got a hell of a body count."
-			"Says the bloke who shot him in the face." Tommy countered.
+			"Says the bloke who shot him in the face." Tommy countered. "*After* he saved your life, to boot."
 			"Yeah, well, he's fine, ain't he? Better state than I'm in."
 			"Look..." Tommy sighed. "I know you ain't gonna believe it from me, but... you're on the wrong side. And I can tell that part of you knows that."
 			Naismith went to argue back, but he just... couldn't.
@@ -12643,8 +12847,8 @@ VOLUME - Wolves Among Sheep
 
 			"Sir, we've got a call-out." Nina reported, slinging on her bulletproof vest.
 			"Werewolf sighting?" Naismith asked, likewise suiting up.
-			"Yes, sir. Reports of an attack in Belson - Skinner territory. Gunshots, smoke bombs, and screams."
-			"Let's roll." Naismith nodded.
+			"Yes, sir. Reports of an attack in Belson - Skinner territory. Gunshots, smoke bombs, and screams. We couldn't get much backup, as per usual."
+			"Fuck it - he doesn't kill cops. Let's roll." Naismith nodded.
 
 			Three armed response vans pulled in outside the Belson warehouse. It had gone eerily quiet.
 			"Alright team!" Naismith barked. "Suspect is vulnerable to sensory attacks like flashbangs, as well as tasers. He's never killed a cop yet, but he *will* break your bones - be careful. We've seen him use these smoke bombs before - so keep your gas masks on, and use thermals when needed. His body temperature is higher than a normal man - use that to your advantage."
@@ -12715,15 +12919,15 @@ VOLUME - Wolves Among Sheep
 			"There." he said. "Now we can talk like grown ups. Never liked guns, anyway."
 			"What, not visceral enough a method of killing for your tastes?" Naismith snarled in an accusatory tone.
 			"Hm? No, I just don't want you to shoot me in the face again. Besides, it's the opposite." Connor chuckled grimly. "With your hands, it's much easier to subdue someone without killing them. You can be deliberate. Guns... it's hard to shoot someone non-lethally. The way I see it, if I use my hands, I make sure everyone I kill, I did it on purpose. My conscience can be clean."
-			"A clean conscience?! Did you see the man you mutilated at the Hog and Hounds? He's gonna spend the rest of his life in a care home, eating through a straw and shitting into a bag, because of *you!*"
+			"A clean conscience?! Did you see the man you mutilated at the Hog and Hounds? He's gonna spend the rest of his life eating through a straw and shitting into a bag, because of *you!*"
 			"After he shot me in the face. People have a habit of doing that, it seems. Tell me, Detective - would you be in control of yourself after that?"
 			"I wouldn't be anything, I'd be dead - because I'm not some freak of nature!"
 			"Oh, I'm a freak all right - but nature had nothing to do with this." Connor chuckled. "Someone else did. And to find out who... I need your help."
 			"What?!" Naismith laughed incredulously. "That's a new one. Never had a criminal come to me for help."
-			"I came to you *with* help. With Hughes - and last night." Connor cut in. "You enjoyed your present? Gift wrapped and everything."
+			"I came to you *with* help. With Braxton, with Hughes - and last night." Connor cut in. "You enjoyed your present? Gift wrapped and everything."
 			"You're not the law." Naismith scowled.
 			"Damn right I'm not." Connor leaned back. "I read your file, Naismith. Seems you're well known as the office rat - you've arrested 5 other officers in your career. And, you made it to Detective Inspector, which means you're clever. So, a clever man with morals. If you can't see there's something bigger going on, no one can."
-			"I see two things - right and wrong. The law." Naismith inhaled. "And criminality. And I know which side I'm on. What I want, what I support, is the law. Rule by order. You... you're an anarchist. An insane malcontent."
+			"I see two things - right and wrong. The law." Naismith inhaled. "And criminality. And I know which side I'm on. What I want, what I support, is the rule by order. You... you're an anarchist. An insane malcontent."
 			"Well, I'm definitely a malcontent." Connor chuckled. "And I couldn't agree more - there's right and wrong. Black and white. Where you are wrong..." he continued, his mask hiding his smirk, "Is which side the law's on. The law is the arm of power. And power has a name. Optimates."
 			"What are you talking about?!" Naismith sighed, exasperated.
 			"No. If I tell you, you won't believe me. You need to see it for yourself." Connor replied. "I'm going to attack somewhere tonight. I won't tell you where, so you don't crash the party too early - but it's in Marsh Road. Have yourself and your people on standby, and listen out for sounds of a fight. It'll begin at 10 PM. Try not to shoot me in the face again."
@@ -12732,13 +12936,13 @@ VOLUME - Wolves Among Sheep
 			Naismith thought for a moment. "It sounds like I'm doing your dirty work for you."
 			"No. You're responding to a threat from a serial killer, right?" Connor interjected. "A known, wanted criminal told you where he plans to strike. So, you have a duty to arrive on the scene, no? Also, you kind of owe me. And besides - there's some Super-Agent bodies in it for you."
 			"Super-What?!" Naismith asked incredulously.
-			"Super-Agents. Not like me - the men I've been killing. You would have seen loads by now." Connor explained clinically. "They have black veins on their eyesockets. Donovan was one. Super-Agents are humans who have been given a serum that changes them, somehow. You've been sending their bodies to Vitalis, right?"
+			"Super-Agents. Not like me - the men I've been killing." Connor explained clinically. "They have black veins on their eyesockets. Donovan was one, so was the psycho who killed your men. Super-Agents are humans who have been given a serum that changes them, somehow. You've been sending their bodies to Vitalis, right?"
 			"How do you know about that? Our work with them is top-secret..."
 			"Hello? Anarchist malcontent?" Connor jeered. "Safe to say, I know you've been working with Vitalis. And there'll be more to send them tonight. Are you in, or not?"
 			He looked away, lip curled.
 			"How many people would've died, if you'd taken that warehouse without me?" Connor asked.
 			"What?"
-			"You heard. How many? How many bodies would've been dropped last night, if it weren't for my intervention. Would Russell be in your cells, facing trial? Or would he be on a mortuary slab, an officer's bullet where all his intel used to be? Come on, Naismith - you know it's true. I'm a force for good - just like you wanted to be. Help me to help you - to help this city."
+			"You heard. How many? How many bodies would've been dropped last night, if it weren't for my intervention. Would Russell be in your cells, facing trial? Or would he be on a mortuary slab, an officer's bullet where all his intel used to be? How many of your friends died because I *wasn't* there in time? Come on, Naismith - you know it's true. I'm a force for good - just like you wanted to be. Help me to help you - to help this city."
 			"Fuck you." he growled. "I don't work with criminals, let alone ones that can carve up a young man's face!"
 			"What?"
 			"Barrett! Connor Barrett! Let me guess, you already forgot about the poor lad, didn't you?!"
@@ -12749,7 +12953,7 @@ VOLUME - Wolves Among Sheep
 			Naismith looked away, his eyes pained.
 			"Ah. That's why you came at me on your own, when I killed Donovan. That's the real reason, isn't it?"
 			"Shut up."
-			"Oh, I'm sure you told yourself plenty of good lies. But deep down... you couldn't stand to be the reason anyone else got hurt. It *sickened* you."
+			"Oh, I'm sure you told yourself plenty of good lies. But deep down... you couldn't stand to be the reason anyone else got hurt. It *sickened* you. Oh, is that why you keep refusing backup? Why you didn't bring Nina to the party? You don't wanna lose her, too?"
 			"I said SHUT UP!"
 			Connor grinned. "There. That fire. That's what Drackhill needs. You know that, as well as I. Now, I'm gonna go and get ready to kill some people. You can get a little bit closer to the truth as a result, or not."
 			Naismith sighed. "...fine. I'll be there."
@@ -12847,8 +13051,10 @@ VOLUME - Wolves Among Sheep
 			That night, Naismith and Nina sat in the car, parked up in Marsh Road. Nina was sipping a coffee cup, as Naismith looked out the window, deep in thought.
 			"So..." she began. "Do you want to tell me why we're here, sir?"
 			"I got a tip off from a CHIS I've been working with." Naismith shrugged. "Supposedly, the Werewolf plans to hit somewhere here tonight. We're always arriving late to these, so... if we get there as it happens, maybe we can catch the bastard."
-			Nina smiled and nodded. "It's a shame we couldn't get armed backup."
-			"Yeah... budget cuts. Not to mention every officer aside from us is shitting their britches at the thought of facing this prick." Naismith sighed. "Dorsey's putting all the pressure on us to catch him, but he's not giving us anything to work with..."
+			Nina smiled and nodded. "It's a shame we couldn't get the armed backup."
+			"Yeah... budget cuts. Not to mention every officer aside from us is shitting their britches at the thought of facing this prick." Naismith sighed. "Especially after Braxton..."
+			"It wasn't your fault, sir."
+			"I know." he smiled slightly. "I blame the brass. Dorsey's putting all the pressure on us to catch him, but he's not giving us anything to work with..."
 			"Between you and me, sir... I think Dorsey was appointed Chief Constable because he knows how to please the politicians, rather than any actual competence."
 			She anxiously awaited Naismith's reaction, scared of seeming unprofessional. Naismith chuckled, causing her to relax.
 			"You got that right..." he replied, grinning. "Anyway... we've just gotta sit on our arses until something goes down. So, in the meantime..." he shrugged, "Uh... tell me about yourself?"
@@ -13166,7 +13372,7 @@ VOLUME - Wolves Among Sheep
 			"What the fuck is 'Columbo?'"
 			"...Well, at least I can add 'Born after 1987' to your suspect profile." he grinned. "What is it?"
 			"There was a laptop - I used it to bluff my way into finding Zack. In it, they mentioned 'Dorsey's men.' Sounded like whoever this Dorsey is, he's in on it."
-			Naismith shuddered. "Dorsey's my boss. The Chief Constable."
+			Naismith shuddered. "Dorsey's my boss. The Chief Constable. It was him who sent us into Braxton half-cocked. I thought it was just a fuck-up, not..."
 			Connor's eyes flashed red. "Which fits in neatly with you lot ignoring Zack's case. I hope for your sake he's not involved - because if he is, a lot of shit is about to come your way."
 			"Bring it." Naismith sighed. "About time we saw some change around here."
 
@@ -13638,7 +13844,7 @@ VOLUME - Wolves Among Sheep
 			Nothing.
 			"What..." he croaked. "What the..."
 			"You're awake."	Ivan's voice came from somewhere to his left. "Good. I was starting to worry."
-			Connor turned his head slowly, and saw his Commissar. The safehouse was small, barely furnished.
+			Connor turned his head slowly, and saw his Commissar. The safehouse was small, and barely furnished.
 			Ivan looked exhausted. There was a bandage wrapped around his ribs, visible through the tear in his shirt.
 			"What happened?" Connor asked, trying to sit up. His arms gave out almost immediately, and he collapsed back onto the bed with a groan. "Where's--"
 			He stopped, and looked down at himself.
@@ -17046,12 +17252,15 @@ VOLUME - Wolves Among Sheep
 			They both felt the impact behind them, as Connor dropped from his glide onto their rooftop perch.
 			"Evening, tovarishch." Ivan nodded. "You see them?"
 			Connor's eyes flashed, and he grimaced.
-			"Fifteen Super-Agents, all armed. And the big fucker in the middle, guarding the serum."
+			"Ten Super-Agents, all armed. Five Fenrirs. And the big fucker in the middle, guarding the serum."
 			"They're expecting us." Sparky noted. "They're on edge. If we strike now, we'll be overwhelmed."
 			"You're right..."
 			"Translation?" Ivan grinned.
 			"We can't attack head-on." Connor sighed. "There's too many of them. We need to take out the gunmen first, and then focus on the Jotunn."
-			"15 gunmen. That's 5 each." Ivan stroked his beard. "Then we can triple-team big guy."
+			"10 gunmen, five dogs. That's 5 each." Ivan stroked his beard. "Then we can triple-team big guy. I brought these."
+			He revealed some off-smelling bullets - almost floral.
+			"Neocurare?" Connor cocked an eyebrow.
+			"Exactly. Hopefully, they'll soften up big guy, make him easy work."
 			"Speaking of..." Sparky began, focusing his eye. "The Jotunn has some kind of... 'fuzz' about him."
 			"That's electricity, isn't it?" Connor tilted his head. "He's got some tech on him."
 			"I don't like the sound of that..." Ivan grimaced. "So, how do you think we proceed?"
@@ -17059,10 +17268,19 @@ VOLUME - Wolves Among Sheep
 			Ivan nodded, pointing. "The roof is pretty weak. We should attack through there. I'll shoot from the rafters while you two jump down."
 			Sparky rose, stretching. "I'll take left, you'll take right."
 			"Sounds like a plan."
+			Ivan hesitated. "What about the dogs?"
+			"I hate killing them." Sparky sighed. "Is there any alternative?"
+			"We don't have time to subdue them, *and* kill the Jotunn..." Connor stroked his chin. Then, his face lit up.
+			"Ivan, use your Snakebite rounds on the dogs. We'll extract them after the fight."
+			"Ty chto?! The Jotunn will be at full strength! What will we even do with them?"
+			"Keep them sedated, until we can find a long-term treatment." Connor shrugged. "You got a better idea?"
+			Ivan sighed. "One day, those big hearts of yours will get us killed, tovarishch... okay, fine."
+
 			The three heroes pounced over to the roof, and threw their weight downwards. Ivan caught himself on the rafters, and hung upside down, pulling back Isabella's bolt.
 			"CONTACT!" a Super-Agent roared, as Connor landed down, flattening him. Shards of glass rained down, embedding into the bloody mess.
-			The Werewolves tore through the Agent ranks, sprinting as fast as possible while they planted blades into chests. Meanwhile, a hail of bullets popped into their skulls.
+			The Werewolves tore through the Agent ranks, sprinting as fast as possible while they planted blades into chests. Meanwhile, a hail of bullets slammed into the Fenrir mutts' hides.
 			Connor caught a Super-Agent's rifle barrel, bent it upward, and drove the man's own bayonet through his throat. Beside him, Sparky ripped a leg from another Agent and used it to sweep a third off his feet. Ivan's rifle cracked twice. Two heads snapped back.
+			A jaw gripped onto Connor's calf like a vice, before a neocurare-laced bullet dug into the dog's backside. Blood sprayed out, before it went limp.
 			It was a hard push, but it worked. All Agents were down.
 			Connor turned to face the Jotunn, but before he could...
 			*SHH-SHIK!*
@@ -17231,9 +17449,9 @@ VOLUME - Wolves Among Sheep
 			The monster twitched, and fell. Gwen rolled away, as the impact cracked the ground.
 			Connor collapsed, and rose again.
 			"Jesus..." Gwen whispered in awe. "You really are hard to kill."
-			"Keep that in mind next time you take a contract against me." Connor quipped, before spitting out a globule of blood. He stumbled over to Sparky, and hoisted him over his shoulders.
+			"Keep that in mind next time you take a contract against me." Connor quipped, before spitting out a globule of blood. He stumbled over to Sparky, and hoisted him up onto his feet.
 			"We've gotta go, now. The cops'll be here any second."
-			Gwen nodded, and rushed over to Ivan. She took his grappling hook, then drew her own. She tied one around his waist, and fired both into the rafters.
+			Sparky groaned, before scooping up a pair of flaccid dogs, and strapping them to his back. Connor did the same, while Ivan held the third in his arm. Gwen nodded, and drew her grappling hook.
 			Connor watched, and focused his eyes. His crossbow re-formed, and he fired his grapple at the ceiling. It reeled back into his body.
 			Now at the edge of the building, he dug his heels, and pounced. The team sailed over the gap, and made their way through the rooftops of Angleport Harbour.
 
@@ -17245,7 +17463,7 @@ VOLUME - Wolves Among Sheep
 			Belson Clock Tower.
 			An old building, standing tall above the tenements and industrial units, yet dwarfed by Caldermouth-style high-rises that were slowly infecting the borough.
 			The tower hadn't been in use since the 90s, and its clock was stuck at 10:32:14. Morning or evening was lost to the fog of old memory.
-			Connor sailed down the hatch, holding Sparky gently. Gwen had laid Ivan down on a makeshift bed, where he stirred slightly. Connor set the wolf on top of him, and they snuggled.
+			Connor sailed down the hatch, holding the Fenrirs gently. Ivan dropped his Fenrir quarry, and collapsed down on a makeshift bed, where he stirred slightly. Connor set the Fenrirs down, while Sparky passed out amongst them, and they snuggled. Ivan's hand flopped from the bed onto Sparky's ears, and his fingers instinctively ruffled the wolf's fur.
 			"Cute." Connor grinned, before snapping a picture on his phone. "Ivan's gonna kill me when he sees this."
 			She chuckled, peeling off her domino mask and taking off her cowl. "Anyway, make yourselves comfortable. I'm not expecting company."
 			Connor grinned, and turned to her.
@@ -17324,10 +17542,7 @@ VOLUME - Wolves Among Sheep
 			"Don't be. Anyway, I know he was pining after me. But truth be told, I was never particularly interested in him - regardless of my 'castration.'"
 			"Hey, it was that or 'spayed.'" Connor quipped. She looked at him like she wanted to be angry, but instead let out a chuckle.
 			Then, Connor's ears pricked up, as Sparky's eyes fluttered open weakly.
-			"Did we... did we win?" he asked.
-			Connor chuckled, stroking his packmate's ears.
-			"Yeah, buddy. We won."
-			"Where are we?"
+			"Ugh... I feel like death. Where are we?"
 			Ivan's eyes shot open, as he sat upwards. He coughed, and forced himself to his feet.
 			"Oh, yeah. Gwen, meet Ivan and Sparky. Guys, meet Gwen." Connor shrugged. "AKA, Whiplash."
 			Ivan looked her up and down, then nodded. "Thank you." he said curtly.
@@ -17345,12 +17560,16 @@ VOLUME - Wolves Among Sheep
 			The four rose, and ascended to the rooftop.
 			"A monster like that would cost millions..." Ivan muttered. "We won't see anything like that again for a while."
 			He turned to his comrades. "I'll speak to my guys, get some new earpieces - this time, ones that they can't hack to make us deaf."
-			"That'd be nice." Connor snarked. "Gwen?"
+			"That'd be nice." Connor snarked.
+			"As for the dogs - there's a facility in Karelia that the Task Force operates. We'll take them there." Ivan shrugged.
+			"You're not going to hurt them, are you?" Sparky asked.
+			"Of course not, volchonok." Ivan said softly.
+			Connor bowed his head, before looking up. "Gwen?"
 			She looked up. "Yes?"
 			"If you need me, you know where to find me."
 			"And now, likewise." she smiled. "Listen... I'll think about it, okay? I just need some time."
 			"No pressure." Connor nodded. "See you around."
-			She watched as Ivan grappled off, while the Werewolves glided away.
+			She watched as the Werewolves glided away. A van pulled in at the base of the tower, and Ivan headed down, ferrying the limp mutts into it.
 			"Yeah... see you around." she whispered.
 
 			It was late, now. Midnight wasn't far.
@@ -19584,7 +19803,7 @@ VOLUME - Wolves Among Sheep
 			For the first time, she didn't see Sveta, the timid nurse who fled her home from war.
 			She saw Sergeant Popova, of the 9th Motor Rifles division.
 			The woman who single-handedly held off a platoon of rebels.
-			The Saviour of Sukhumi.
+			The Saviour of Sevastopol.
 			She shuddered slightly, her blood rushing. Sveta smiled, nodded, and grabbed her bag.
 
 			Chloe laid on her bed face down. A knock at the door shook her.
@@ -19612,13 +19831,13 @@ VOLUME - Wolves Among Sheep
 			"[But how did you manage to escape from your parents?]" asked Chloe, her tears starting to dry and be replaced by deep engagement.
 			"[Well, physically I just left in the middle of the night, taking nothing with me except my toothbrush and a spare nightgown.]" Sveta smirked, eliciting chuckles from both. "[But emotionally, I think I decided that I was not going to let people who didn't want me to be happy dictate how I found happiness.]"
 			Chloe smiled warmly. She hesitated. "[You, um... you never really talk about them. Sergei and Alexei, I mean. Um... what happened to them?]"
-			Sveta sighed. "[Well... when the war began, I was on deployment in the Caucasus. Do you remember the story I told you?]"
+			Sveta sighed. "[Well... when the war began, I was on deployment. Do you remember the story I told you?]"
 			"[The one where you fended off an entire platoon of rebels?]" Chloe asked.
-			Sveta grinned. "[That one. We were fighting insurgents led by Zamaldayev.]" she said, nearly spitting the name.	"[But when we finished the evacuation, we learned Moscow had fallen. Most of the army left for Tbilisi, to regroup. I left for home. I decided we had to leave Russia, at least until things calmed down. And my boys...]" Sveta answered, her eyes welling up with tears. "[Sergei couldn't leave his dogs to starve. So he brought little Alexei to the shelter with him for one last trip, and... rebel forces captured some heavy artillery, that night. The shelter just so happened to be on the same block as an army depot. When they shelled it, the munitions inside caught fire. The shelter... my family...]"
+			Sveta grinned. "[That one. We were fighting insurgents led by Voronin, back in Tambov.]" she said, nearly spitting the name. "[God, seeing mine and Sergei's home be desecrated by that monster... anyway, when we finished the evacuation, we learned Moscow had fallen. Most of the army left for Volgograd, to regroup. I left for home. I decided we had to leave Russia, at least until things calmed down. And my boys...]" Sveta answered, her eyes welling up with tears. "[Sergei couldn't leave his dogs to starve. So he brought little Alexei to the shelter with him for one last trip, and... rebel forces captured some heavy artillery, that night. The shelter just so happened to be on the same block as an army depot. When they shelled it, the munitions inside caught fire. The shelter... my family...]"
 			Chloe's face turned white. "[I... I'm so sorry.]"
 			Sveta smiled sadly. "[It's in the past. And besides... I think I paid them back in kind.]"
 			"[What do you mean?]" Chloe tilted her head.
-			Sveta let out a long breath. "[When they died, I was a mess. Revenge was the only thought in my head. So I went back to the army in Tbilisi. I wanted payback. When I was in Sukhumi, I got it. They nicknamed me 'the Red Widow.' That's where I got my scars.]" she explained, pointing at the criss-crossed lines on her right arm and near her neck. "[I was lucky to keep my life, let alone my arm. I think, deep down, I wanted to go out in a blaze of glory.]"
+			Sveta let out a long breath. "[When they died, I was a mess. Revenge was the only thought in my head. So I went back to the army in Volgograd. I wanted payback. When I was in Sevastopol, I got it. They nicknamed me 'the Red Widow.' That's where I got my scars.]" she explained, pointing at the criss-crossed lines on her right arm and near her neck. "[I was lucky to keep my life, let alone my arm. I think, deep down, I wanted to go out in a blaze of glory.]"
 			"[That's why you had those bandages when we first met?]" Chloe asked.
 			"[Yes, that's right. You have such a good memory, dorogaya.]" Sveta beamed.
 			"[What changed? What made you leave the army and come here?]"
@@ -20211,26 +20430,30 @@ VOLUME - Gods Among Men
 			Connor sat on a park bench overlooking the river, while Sparky was enjoying a new ball-throwing machine. Ivan approached, and sat next to him.
 			"Privet, tovarishch." he announced himself with. "Good work last night!"
 			"Hah, thanks. Any news on your side?"
-			"Our friends in the Task Force are happy. We have a new mission as well - wetwork again." Ivan said matter-of-factly.
+			"Our friends in the Task Force are happy. Oh, and the pups in Karelia are doing well. We've been using a blend of low-dose neocurare and ketamine - same drugs She-Wolf is on. Keeps 'em docile. We're working on resocialising the poor volchata - maybe Sparky could visit them, have a little chat."
+			"He'd like that." Connor smiled. "A lot. How is Clara, by the way?"
+			"She's... getting there. They're trying to find a good dose of antipsychotics, last I checked." he said carefully. "I'd say you could check in on her, but..."
+			"No, that'd just make her delusions even worse." he sighed. "She'd think I came for her because I love her, and it'd all come rushing back."
+			"We have a new mission as well - wetwork again." Ivan cleared his throat.
 			"Contract killing?"
-			"Da. This one's a favour for Leningrad specifically." Ivan replied. He opened his briefcase and handed Connor a photo. It was of a man in army fatigues, addressing a crowd of soldiers.
-			"Vadim Zamaldayev. Chechen warlord. He's been responsible for repeated killings of Soviet loyalists - and any ethnic minorities or gay people he can get his hands on." Ivan said, barely masking his disgust.
+			"Da. This one's a favour for Leningrad specifically." he replied. He opened his briefcase and handed Connor a photo. It was of a man in army fatigues, addressing a crowd of soldiers.
+			"Bronislav Voronin. Warlord of Tambov. He's been responsible for repeated killings of Soviet loyalists - and any ethnic minorities he can get his hands on." Ivan said, barely masking his disgust.
 			"You have history with him?" Connor asked.
-			"Da. I was a Commissar in the army when he took Grozny. I was there, during the evacuation. That's where I met Isabella."
+			"Da. I was a Commissar in the army when he took the city. I was there, during the evacuation. That's where I met Isabella."
 			"Well, if he's responsible for you being an ammosexual, I'm definitely killing him." Connor grinned.
-			Ivan laughed, before turning more serious. "There's more. Look at this..." he turned the page, revealing a letter sent from Zamaldayev to the Commandant.
+			Ivan laughed, before turning more serious. "There's more. Look at this..." he turned the page, revealing a letter sent from Voronin to the Commandant.
 			"Him..." Connor growled.
-			"Indeed." Ivan grimly nodded. "Zamaldayev has a direct line to Paladin's leader."
-			In the letter, Zamaldayev thanked the Commandant for his provision of Super-Serum to the Chechen Secret Service - and detailed how he used these new super-soldiers to wipe out a village of Kumyk people. His fist clenched.
+			"Indeed." Ivan grimly nodded. "Voronin has a direct line to Paladin's leader."
+			In the letter, Voronin thanked the Commandant for his provision of Super-Serum to his army - and detailed how he used these new super-soldiers to wipe out a village of Roma people. His fist clenched.
 			"What's the Task Force offering in return?" Connor asked. Ivan smirked.
 			"They've offered to dig up dirt on Vitalis." Ivan answered. "That's right, they'll find out why your Chloe was put on the case."
 			Connor smiled. "Well, I would have killed this piece of shit either way, but if you insist..."
-			"One small thing." Ivan added. "We're only supposed to kill his Super-Agents. We need to bring Zamaldayev to Leningrad - I'll handle that part. Leningrad wants to have a few words before they bury him."
+			"One small thing." Ivan added. "We're only supposed to kill his Super-Agents. We need to bring Voronin to Leningrad - I'll handle that part. KGB wants to have a few words before they bury him."
 			Ivan sighed and looked out into the horizon. He removed his sunglasses, revealing his black-veined eyes. The cost of Connor's salvation by serum was more than just physical.
 			"Ivan?" Connor asked, concerned.
-			"We're so close." he replied. "Soviet loyalists have been moving further and further east from our strongholds in Belarus and Leningrad. Loyalists further east have made gains in Siberia, and Kazakhstan is close to rejoining. Killing Zamaldayev means we can start making motion in the Caucasus, and it means Volgograd can begin supporting us on its own. We take this man... we're one step closer to getting Moscow back. And from that, we can begin to rebuild." he explained wistfully.
+			"We're so close." he replied. "Soviet loyalists have been moving further and further east from our strongholds in Belarus and Leningrad. Loyalists further east have made gains in Siberia, and Kazakhstan is close to rejoining. Killing Voronin means we can take some heat off of Volgograd, and make some gains in Ukraine - which gives Sevastopol some breathing room, too. We take this man... we're one step closer to getting Moscow back. And from that, we can begin to rebuild." he explained wistfully.
 			"The Soviet Union, reborn..." Connor mused. "It's been 7 years now since it all went wrong."
-			"Nyet." Ivan replied. "It all went wrong when that idiot Kruglov took over. The day he was beheaded by rebels was a day of celebration for both loyalists and separatists."
+			"Nyet." Ivan replied. "It all went wrong when that idiot Kruglov took over. The day he was beheaded was a day of celebration for both loyalists and rebels."
 			"It's been so long..." Connor noted. "What will the new Union look like?"
 			"I don't know." Ivan admitted. "We've been on a war footing for too long. Ever since the Cold War, we've been in a siege mentality."
 			He sighed. "What is obvious is that we cannot just allow unelected bureaucrats to run the place like Kruglov did. Otherwise we're no better than the capitalist nations we fight against."
@@ -20258,7 +20481,7 @@ VOLUME - Gods Among Men
 			Connor smiled. "Al-Dhib?" he asked.
 			"The Wolf." Ivan replied. "Seems your Werewolf nickname is growing on people."
 			Connor thought for a moment. "Paladin is stepping up, and we are too. This whole thing could blow up in a bad way. You know... it's probably not a bad idea to bear in mind his offer of sanctuary."
-			"Indeed." Ivan nodded. "We'll take down Zamaldayev soon - it'll take a while for the Task Force to get us an opening."
+			"Indeed." Ivan nodded. "We'll take down Voronin soon - it'll take a while for the Task Force to get us an opening."
 			Connor bowed his head. "Anything else? Any new locations to hit?"
 			Ivan stroked his beard. "Maybe. I heard rumours of some human trafficking ring - but we don't have the surveillance for that. I'd ask your friend Tommy if he's heard anything. Other than that... how are you for cash?"
 			Connor tilted his head.
@@ -21937,7 +22160,7 @@ VOLUME - Gods Among Men
 			"Alright, here's the plan." she said, before grinning widely. "Sorry, I've always wanted to do that."
 			"Me too." Connor nodded, chuckling.
 			"I've done it before." Tommy grinned. "Me and Vince, right before the Rexton job."
-			"Me, too." Ivan smirked. "My first assignment in the Task Force - me and some comrades in the Spetsgruppa Vympel blew up a separatist depot."
+			"Me, too." Ivan smirked. "Sevastopol. My first assignment in the Task Force - me and some comrades in the Spetsgruppa Vympel blew up a separatist depot."
 			"Great, so I'm the superhero here, and I've not done it yet." Connor snarked. "Let's hear it."
 			Shannon grinned, and revealed her document - a blueprint floorplan.
 			"This is the layout of the Gambit field lab." she began. "Like our now-hospitalised friend Jimmy said, it's a barn conversion."
@@ -21972,7 +22195,10 @@ VOLUME - Gods Among Men
 			"On it, boss." Connor nodded, and the group headed in.
 			"Frank? *That's* your alias?" Shannon snarked in his ear.
 			Connor grinned, entering the facility.
-			"So, the livestock pens can be found here." their blackshirt-turned-tour guide began, gesturing at a row of cages that could hardly fit small dogs, let alone children.
+			A pair of Fenrir-augmented Drackhill Mutts snarled on the approach - then cowered as Connor stared them down.
+			"S-sorry about them." the leader shivered.
+			"Don't be. They're meant to be like that." Ivan replied coolly, as they headed inside.
+			"So, the livestock pens can be found here." their blackshirt-turned-tour guide began, gesturing at a row of cages that could hardly fit dogs, let alone children.
 			"Capacity?" Ivan asked, masking his disgust.
 			"30 - though if enough show as compatible, we can replace the cages with a collective enclosure, and pack them tightly."
 			Connor's lip curled, and he forced his eyes not to burn red. "What exactly are we testing them for?"
@@ -22080,7 +22306,12 @@ VOLUME - Gods Among Men
 			Ivan squeezed the grips of the Hushpuppies, and grinned. He raised them up, and blew away the smoke.
 			"Oh, you think you're such a badass, don't you?"
 			"Nyet, bratan. I *know* I'm a badass." he laughed.
-		 	"Well, at least *one* of us is immune to laughing gas." he grinned. "Base, this is Vanguard - threats eliminated."
+		 	"Well, at least *one* of us is immune to laughing gas." he grinned, before looking down.
+		 	"What's up?" Ivan asked.
+		 	"I killed humans." Connor shivered. "Not gonna mourn these child-slaving cunts, but..."
+		 	"I get it." Ivan smiled softly.
+		 	Connor nodded, then put his fingers to his ear.
+		 	"Base, this is Vanguard - threats eliminated."
 			"I hate to rain on your superhero parade, but we have a really, really big problem." she chimed in.
 			"They got the call out?" Connor asked, worried.
 			"No - I'm not seeing any alerts on the system. But I've just read their files - Paladin are expecting the kids tonight. If they get here and see what I can only assume is quite a mess..."
@@ -22100,7 +22331,7 @@ VOLUME - Gods Among Men
 			"They're selling the 'incompatibles.'" Connor gasped. "Holding them up on a stage, and bidding on them..."
 			"If that happens while I'm there, then the police can eat my tail." Sparky snarled.
 			"Agreed."
-			He turned. "Verdict, you stay here. Base, keep an eye on their comms. If anyone comes here, hold them off until backup arrives."
+			He turned. "Verdict, you stay here. Sedate the dogs upstairs, and get them to Karelia with the others. Base, keep an eye on their comms. If anyone comes here, hold them off until backup arrives."
 			"Sir, yes sir." Ivan nodded proudly. "Give 'em hell."
 
 		Infiltration
@@ -23995,7 +24226,7 @@ VOLUME - Gods Among Men
 			"I need a safe place for the others." Connor explained. "I'm sorry, I know it's short notice, but I didn't know where else to go."
 			"Don't apologise. The Church has been hiding people for hundreds of years." Declan smiled. "I'll say there's been a burst pipe, and we have to close the church for maintenance. I'll offer services in the Catholic Hall for the time being."
 			"Thanks, Father." Connor nodded. "I owe you one."
-			"You saved mine, Danny's, and Sister Mary's lives." Declan cut in. "It's the least I can do. Besides, I believe someone once said 'Love thy neighbour,' or something."
+			"You saved my life." Declan cut in. "It's the least I can do. Besides, I believe someone once said 'Love thy neighbour,' or something."
 			Connor chuckled. "Still... I appreciate it."
 			"I'll pop out in the morning, and get you all some proper sleeping bags." he smiled.
 			"You can save mine." Shannon nodded. "Connor, if your plan's gonna work, you'll need a hacker."
@@ -24596,7 +24827,7 @@ VOLUME - Gods Among Men
 			"Oh, thanks!" Trey grinned. Chloe laughed.
 			"I mean, the pair of you." she blushed.
 
-			The door swung open. Vince stood in the doorway, still in his prison-issue clothes, a duffel bag slung over one shoulder. He looked tired, but he was grinning.
+			The door swung open. Vince stood in the doorway, still in his prison-issue clothes, and a duffle bag slung over one shoulder. He looked tired, but he was grinning.
 			"Room for one more?"
 			Amy was on her feet before anyone else could react. She crossed the room in three strides and wrapped her arms around him, burying her face in his chest.
 			"Hey, darlin'." Vince hugged her back, his voice soft. "Missed you too."
@@ -24742,7 +24973,7 @@ VOLUME - Gods Among Men
 			Troll had never seen a place like this before.
 			Well - he'd seen cellars. He'd seen a lot of cellars, actually, and most of them had been cold and dark and far too small for him. But this one was different.
 			It had shelves, jars, and stinky barrels. Books, wafers, and brass objects.
-			The daylight hummed through the windows on the ceiling - windows that led out to the church grounds above. He'd passed through here, as he climbed out of the catacombs beneath - but now, he really got a chance to take a look. After all, 'Mr. Dad,' as the blueskin knew him, was working upstairs with Sister Mary - so he and his beloved brother had to hide, just for a moment.
+			The daylight hummed through the windows on the ceiling - windows that led out to the church grounds above. He'd passed through here, as he climbed out of the catacombs beneath - but now, he really got a chance to take a look. After all, 'Mr. Dad,' as the blueskin knew him, was working upstairs, meeting with one of his superiors.
 			Declan took great pains to explain that this was not a shameful hiding - rather, he wanted his fellow children of God to meet them properly, rather than stumbling across them without preparation.
 			Despite that, Goblin was sitting on a stool, sulking.
 			"Haha! This metal funny. Why is there a tiny man on it?" Troll asked, holding up a Crucifix.
@@ -24795,12 +25026,12 @@ VOLUME - Gods Among Men
 			Declan read it, and smiled.
 			"Matthew 5:7. 'Blessed are the merciful, for they will receive mercy.' Who said anything about 'mysterious ways,' eh?"
 			Troll crouched down, and Goblin stepped a little closer.
-			"I was going to come downstairs anyway." Declan began. "The churchyard's been a mess for years, the cemetery is getting overgrown, the cellar is... well, the cellar. I'm not as young as I used to be, and I'm certainly not as strong as either of you. Sister Mary is of a similar age to me, and little Danny is too small to do it by himself."
+			"I was going to come downstairs anyway." Declan began. "The churchyard's been a mess for years, the cemetery is getting overgrown, the cellar is... well, the cellar. I'm not as young as I used to be, and I'm certainly not as strong or as flexible as either of you."
 			He looked at them both. "I could use a groundsman. Two groundsmen, really. The job comes with a room in the rectory, meals included, and a very understanding employer who won't get upset when things get broken."
 			Troll stared. "You... you want we's to stay?"
 			"I would be absolutely honoured if you decided to stay."
 			"Why?" Goblin tilted his head. "Why are you being so nice to us? We're freaks!"
-			"I... I understand that compassion may, sadly, not be something you're used to." Declan nodded. "But you're two young men who've had a very bad lot in life. I've met plenty of those in my thirty years in the cloth - like Connor, for example. When I first met him, he demolished my confessional booth in a fit of rage. I feared him because he wasn't human. Then I met him again, and he saved my life, along with Mary and Danny. In that, I remembered the most important part of serving God - compassion. Loving thy neighbour as yourself."
+			"I... I understand that compassion may, sadly, not be something you're used to." Declan nodded. "But you're two young men who've had a very bad lot in life. I've met plenty of those in my forty years in the cloth - like Connor, for example. When I first met him, he demolished my confessional booth in a fit of rage. I feared him because he wasn't human. Then I met him again, and he saved my life. In that, I remembered the most important part of serving God - compassion. Loving thy neighbour as thyself."
 			Goblin shuffled uncomfortably. "What's the job?"
 			"Well, primarily maintenance. The garden needs doing, for starters." Declan chuckled. "And I'll be honest, it's been a long time since I had anyone to cook for. It'd be nice to have a reason to use the good plates."
 			Troll was crying now. Big, fat tears sliding down his blue cheeks.
@@ -24858,10 +25089,10 @@ VOLUME - Gods Among Men
 			"Everything alright?" he asked, eyebrow raised.
 			"Just a little accident." Declan smiled. "All sorted, now."
 			Connor looked at Goblin, then at Troll.
-			"I was passing through anyway," he said, leaning against the wall. "Wanted to check in on you both, see how you're doing."
+			"I was passing through anyway." he said, leaning against the wall. "Wanted to check in on you both, see how you're doing."
 			"We're... we're staying," Goblin said, voice a little hoarse. "Declan said we could stay. Long-term."
 			"Troll broke Mr. Dad's spellbook, but him not angry at we's." Troll smiled warmly. "Him given us jobs!"
-			"That's good." Connor smiled. "That's really good. I was actually coming to tell you something about that."
+			"That's good." Connor smiled. "That's really good. Declan mentioned he was gonna offer. I was actually coming to tell you something about that."
 			He pulled a chair over, and sat down.
 			"I've been in touch with my contact in the KGB. He's spoken to his friends in the government, and they've made some arrangements. Your names have been flagged as 'confidential informants' to the intelligence services."
 			He saw their confused looks, and leaned in.
@@ -25689,10 +25920,21 @@ VOLUME - Gods Among Men
 			"Hey, bud." he smiled, stroking Sparky's head. "You're getting better at walking bipedally."
 			"I've had practice." he smiled. "Anyway, I've finished scouting it out."
 			"What did you find?"
-			"There are 27 people in there. 15 Super-Agents, 3 normal humans in lab coats, administering syringes, and 9 other humans. I think they're waiting to be injected."
-			Connor's eyes narrowed, a flicker of impatience in his gaze. "No time like the present, then."
-			With that, he leapt off the edge of the building, Sparky following closely behind, landing in a fluid roll before springing into action.
+			"There are 37 heartbeats in there. 15 Super-Agents, 3 normal humans in lab coats, administering syringes, 9 other humans, and 10 dogs. I think the
+			9 humans are waiting to be injected. At least four of the Agents are fresh - less than 24 hours old."
+			"The dogs?"
+			"Already done. They're Drackhill Mutts - must've been picked up from the street. There's a few dead ones too - they must've not reacted well to the serum."
+			"Poor little mites." Connor sighed. "The dogs are already caged?"
+			"Yeah. I smelled some sedatives too - ketamine, and neocurare. They must be using them on the dogs."
+			"Well, that's awful, but it saves us having to worry about them, too." he looked up. "I'll tell Naismith to leave 'em for our lot - Ivan can get them to Karelia."
+			"I hope the Karelian mutts are safe." Sparky mused. "Maybe when we end up finding this 'Voronin' guy, we can stop by."
+			Connor chuckled softly. "Tambov's pretty far from Karelia, bud. About 700 miles."
+			"But... they're both in Ivan's home?"
+			"Russia is fuckin' *big.*" Connor chuckled. "Anyway, let's roll. These Agents aren't gonna decapitate themselves, are they?"
+			Sparky grinned, and nodded.
+			With that, Connor leapt off the edge of the building, Sparky following closely behind. They landed in a fluid roll before springing into action.
 			The old urge whispered, eager for blood.
+
 			As they entered the facility, a heavy metallic door slammed open ahead of them. Super-Agent sentries, already on high alert, opened fire the moment they spotted the intruders. Bullets slammed into Connor's body, as he dived into cover.
 			"Yeah, keep shooting at me. It'll definitely work eventually, right?" Connor taunted.
 			Sparky's fur rippled as he darted forward, avoiding the barrage. He was covered by a hail of crossbow bolts.
@@ -25715,9 +25957,14 @@ VOLUME - Gods Among Men
 			Sparky trotted over and inspected. "You okay?" he asked.
 			"I don't know." Connor whispered. "I still... I still get the shakes, sometimes. I don't regret killing these fuckers, but it's... it's not always as easy as I'd like."
 			With the last of the Super-Agents neutralised, Connor and Sparky made their way to the lab's exit. The sound of sirens grew louder in the distance.
-			"All Super-Agents dead. Just the humans left." Sparky barked.
-			"Time to go." Connor nodded. "The Detective can handle them."
-			Sparky nodded, and the pair left. The police arrived just as the duo disappeared into the night.
+			"All Super-Agents dead. Just the humans and dogs left." Sparky barked.
+			"Time to move." Connor nodded, grabbing some vials of sedative from a metal cabinet. "The Detective can handle his kind - we'll sort the Fenrirs."
+			He formed some sharp darts out from his hand, and laced them with the drugs. The pair headed down below, and saw snarling, feral mutts - each with ink-black veins around their eyes.
+			He took a deep breath, and loaded the darts into an air gun. Then, he raised it.
+			*phit! phit! phit!*
+			The dogs yelped with each shot - and not long after, went limp and started snoring.
+			"Sleep well, guys." Sparky said softly. "See you in Karelia."
+			Connor nodded, and the pair left. The police arrived just as the duo disappeared into the night.
 
 			Meanwhile in Belson, Chloe made a grand discovery.
 			She peered into a sample of the Werewolf's blood through a microscope.
@@ -25756,7 +26003,7 @@ VOLUME - Gods Among Men
 			*BANG!* went his gun. The bullet pinged off, and buried itself in the floor.
 			Amy's gauntlets crackled with electricity, as she stepped forwards.
 
-			Bea stood nervously at the exact spot Connor had told her too - the top of her apartments. She wore a thick jacket, and sipped at a hot chocolate.
+			Bea stood nervously at the exact spot Connor had told her to - the top of her apartments. She wore a thick jacket, and sipped at a hot chocolate.
 			And then--there.
 			A black-and-red mass landed a few feet ahead, and its membranous glider reformed into its body.
 			Connor pulled his trenchcoat's hem, and rolled his shoulders, as his eyes flashed.
@@ -26854,20 +27101,20 @@ VOLUME - Gods Among Men
 	EPISODE - Odin's Eye
 		______________________________
 		SCENE
-			Grozny, Chechen ASSR. 18th of February, 2009.
-			Separatist forces led by Islamist warlord Vadim Zamaldayev had captured the city. Recognising their position was untenable, Soviet Loyalists had organised a convoy to escape into Russia proper. But Zamaldayev's forces had spotted them, and mobbed nearby.
+			Pikhtilyai Fields. Tambov Oblast, Russian SFSR. 18th of February, 2009.
+			Rebel forces led by warlord Bronislav Voronin had captured the city. Recognising their position was untenable, Soviet Loyalists had organised a convoy to escape into Russia proper. But Voronin's forces had spotted them, and mobbed nearby.
 			The evacuation would have been doomed - were it not for the 9th Motor Rifle Division's timely arrival, backed up by the 7th Airborne troops, or 'VDV.'
-			This was going to be the Battle of Grozny.
+			This was going to be the Battle of Tambov.
 
 			The group commander, Lieutenant General Iosef Tarkovsky - an older man, with a nervous disposition - was surveying some maps, alongside his aides.
 			"[It's a mess out there.]" Tarkovsky noted dryly.
-			"[Yes, sir.]" an aide nodded. "[Our current strategy is to have Makharadze and Lebedev's groups reinforce Ahmadov - the de facto leader of the Chechen Loyalist forces. From there, general Trepov's VDV will come in from the north, and close in on the insurgents. Once they are put to rout, we will complete the evacuation.]"
+			"[Yes, sir.]" an aide nodded. "[Our current strategy is to have Makharadze and Lebedev's groups reinforce Oleinik - the de facto leader of the Tambov Loyalist forces. From there, general Trepov's VDV will come in from the north, and close in on the insurgents. Once they are put to rout, we will complete the evacuation.]"
 			"[Is there any hope of us taking the city?]" Tarkovsky asked wearily.
-			"[I'm afraid not, sir. Even if Zamaldayev died here, the city is effectively lost to us. Our only hope is to cross back over the mountains, and pray Moscow hasn't fallen when we get there.]"
+			"[I'm afraid not, sir. Even if Voronin died here, the city is effectively lost to us. Our only hope is to cross back over the steppe, and pray Moscow hasn't fallen when we get there.]"
 			"[So be it.]" Tarkovsky sighed. "[Begin the operation.]"
 
-			An hour had passed. In Lebedev's brigade, the fighting was intense. Separatist forces anticipated the manoeuvrer, and intercepted before Lebedev could reach the convoy.
-			In the 3rd Company, Svetlana Popova was staff nurse. She hurriedly tried to stop the bleeding of a young, pimply Lance Corporal. His eyes widened in terror, and she desperately closed his wound.
+			An hour had passed. In Lebedev's brigade, the fighting was intense. Rebel forces anticipated the manoeuvrer, and intercepted before Lebedev could reach the convoy.
+			In the 3rd Company, Svetlana Popova was staff nurse. She hurriedly tried to stop the bleeding of a young, pimply yefreitor. His eyes widened in terror, and she desperately closed his wound.
 			"[You'll be okay, dorogaya.]" she said softly, trying to calm him.
 			He tried to speak, but blood spat from his mouth.
 			She nearly finished stitching him, and then--BOOM!
@@ -26875,7 +27122,7 @@ VOLUME - Gods Among Men
 			She stood there for a moment, unable to think. Her brow furrowed, her pupils constricted, and then...
 			She marched over, and grabbed the man's rifle. She tore off her medic patch - not that it had stopped them already. She clicked her shoulder back into place, readied the gun, grabbed a drum magazine, and charged.
 
-			Meanwhile, just north of the AO, Trepov's VDV forces were intercepted by separatists, and were stuck in a bloody battle with them, unable to support the convoy. Their choppers were grounded, unable to take flight in the chaos.
+			Meanwhile, just north of the AO, Trepov's VDV forces were intercepted by rebels, and were stuck in a bloody battle with them, unable to support the convoy. Their choppers were grounded, unable to take flight in the chaos.
 			Trepov ducked as a bomb went off near him. He looked around, and sprinted to his armoured car.
 			Across the battlefield, Divisional Commissar Ivan Sokolov spotted him running.
 			"[TREPOV!]" he roared. "[GET BACK HERE, YOU COWARD!]"
@@ -26883,9 +27130,9 @@ VOLUME - Gods Among Men
 			"[We're doomed! We have to retreat!]" another cried.
 			Ivan closed his eyes, tensed, and then opened. He looked through his rifle's iron sights, squinted, and fired a single bullet.
 			Trepov's car spun out, crashed, and caught fire.
-			Ivan leapt atop a tank hull, using the vantage point to take out separatist soldiers. He made himself a target, and got two bullets in the gut for his trouble. Undaunted, he kept firing.
+			Ivan leapt atop a tank hull, using the vantage point to take out rebel soldiers. He made himself a target, and got two bullets in the gut for his trouble. Undaunted, he kept firing.
 			"[NOT ONE STEP BACK!]" he barked to his men. "[ONWARDS! FOR SOCIALISM! FOR DEMOCRACY! FOR THE SOVIET UNION!]"
-			"[FOR THE UNION!]" his men roared back, renewed and wrathful. In moments, the separatists were the ones retreating.
+			"[FOR THE UNION!]" his men roared back, renewed and wrathful. In moments, the rebels were the ones retreating.
 			Ivan clambered atop the lead APC, and raised his gun in the air.
 			"[Soldiers! Brothers and sisters of the USSR!]" he began. His comrades listened in to every word.
 			"[A few miles from here, thousands of our comrades are being slaughtered by these traitors. We are their last hope of seeing the Red Dawn. NOW WHO'S WITH ME?!]"
@@ -26911,8 +27158,8 @@ VOLUME - Gods Among Men
 			The Agent fell to the ground, headless. Through Isabella's scope, Ivan looked in horror.
 			"[How the fuck did she not kill him...]" he whispered, aghast. "[What kind of animals are these traitors?]"
 			He was shaken from his stupor by a familiar noise above.
-			The VDV's gunships strafed the separatists with bullets, before parachutes unfurled like flowers in bloom.
-			Finally, the tide of battle turned. The separatist forces turned and ran back to fortified positions in Grozny, while the Soviet troops made it to the mountains. The evacuation had been a success.
+			The VDV's gunships strafed the rebels with bullets, before parachutes unfurled like flowers in bloom.
+			Finally, the tide of battle turned. The rebel forces turned and ran back to fortified positions in Tambov, while the Soviet troops made it to the Volga. The evacuation had been a success.
 			Ivan clambered atop a wrecked vehicle - it wasn't clear if it was Soviet or rebel - and addressed his comrades-in-arms.
 			"[Comrades!]" he shouted. "[Today, we gave these traitors a bloody nose. I know - I *know* we have suffered, as well. We have lost too many. Now is the time to rest, and to heal. Tomorrow, we return to Moscow. And from there, we pay these rebel scum back, with interest! Long live the Soviet Union! On with the Red Dawn!]"
 			The soldiers cheered and roared for their Commissar-Commander. "[Long live the Soviet Union! On with the Red Dawn!]"
@@ -26954,9 +27201,9 @@ VOLUME - Gods Among Men
 			"[We were saddened to learn of the heroic death-in-service of colonel Trepov.]" Lebedev noted sourly.
 			"[Perhaps you could enlighten us about the details of his sacrifice, comrade?]" Makharadze added.
 			"[Comrades.]" Morozov interrupted. The two colonels flared their eyes, but relented.
-			Tarkovsky continued. "[With Moscow's fall, returning home may be... dangerous. Comrade Morozov here has informed me that Tbilisi remains loyal. Therefore, we will march to Georgia instead, and seek reinforcements, before retaking the capital.]"
-			Ivan shook his head. "[General, with respect, we cannot hope to take Moscow, even if the entire Transcaucasian Military District was at our side. The 9th and the VDV alone? That's suicide.]"
-			"[He's right, Tarkovsky.]" Morozov nodded. "[Get your men to Tbilisi, let them rest, and do what you can here in the Caucasus. As much as I weep for the Motherland... this will be a long, long war.]"
+			Tarkovsky continued. "[With Moscow's fall, returning home may be... dangerous. Comrade Morozov here has informed me that Volgograd remains loyal. Therefore, we will march to Saratov, travel down the Volga, and seek reinforcements, before retaking the capital.]"
+			Ivan shook his head. "[General, with respect, we cannot hope to take Moscow, even if the entire Military District was at our side. The 9th and the VDV alone? That's suicide.]"
+			"[He's right, Tarkovsky.]" Morozov nodded. "[Get your men to Volgograd, let them rest, and do what you can here. As much as I weep for the Motherland... this will be a long, long war.]"
 			Tarkovsky looked like he wanted to say something, but instead merely saluted, and left. Makharadze and Lebedev rose and left, without saluting. Lebedev made sure to bump his shoulder against Ivan's as he walked past.
 			"[That was some very good shooting, comrade.]" Morozov began.
 			"[What can I say? The rifle did the work.]" Ivan shrugged.
@@ -26970,18 +27217,18 @@ VOLUME - Gods Among Men
 			"[Vympel? You want me to join a Spetsnaz force?]"
 			"[Oh, not at all. We are beyond Spetsnaz, comrade. According to the KGB's own documents, we do not exist. On paper, you're Vympel - in truth, I am asking you to join Task Force Null.]"
 			Ivan stroked his beard. "[What are you planning?]"
-			"[First things first - we will accompany the soldiers to Georgia. From there, you will focus on eliminating rebel groups in Abkhazia and Ossetia. Soften them up, and the Motor Rifles and VDV should be able to roll on into Sukhumi.]"
+			"[First things first - we will accompany the soldiers to Volgograd. From there, you will focus on eliminating rebel groups in Rostov-on-Don. Soften them up, and the Motor Rifles and VDV should be able to roll on into Sevastopol. Fortress Crimea, like in all of our nation's wars, is the key.]"
 			"[Why me?]"
 			"[Two reasons. First, you're clearly a better sniper than you let on - that's a rare talent. Second, you're a Commissar - that is, one of the few people we can count on to be absolutely loyal to the Socialist cause. Now, comrade, I ask you - are you in?]"
 			Ivan hesitated - and then, he shook Morozov's hand.
 			"[I'm in, comrade.]"
 
-			As the combined group prepared for its slow march to Tbilisi, the Commandant smiled viciously in his office. He was in a Georgia, too - in a former plantation house, with a statue of Robert E. Lee in the driveway, and the Stainless Banner fluttering in the warm breeze.
+			As the combined group prepared for its slow march to Volgograd, the Commandant smiled viciously in his office. He was in a Georgia - not the one in the Caucasus. He was in a former plantation house, with a statue of Robert E. Lee in the driveway, and the Stainless Banner fluttering in the warm breeze.
 			"Sir." an aide entered.
 			"I heard about Moscow." the Commandant grinned. "Tell our proxies to expect more operatives in the coming months. How did the field test go?"
-			"The Agent in Grozny performed well, sir." the aide began. "We have over 130 confirmed kills to its name. However... it was killed by a sniper."
-			"A pity." the Commandant shrugged. "If it had survived, then the Caucasus would have fallen already. Alas."
-			"I... I have to ask, sir." the aide began, nervously. "Why are we supporting the Chechens?"
+			"The Agent in Tambov performed well, sir." the aide began. "We have over 130 confirmed kills to its name. However... it was killed by a sniper."
+			"A pity." the Commandant shrugged. "If it had survived, we could have made even more inroads."
+			"I... I have to ask, sir." the aide began, nervously. "Why are we supporting the rebels?"
 			"You... you have to ask?" the Commandant growled, rising. "Why is that? What, you believe you have the right to know?"
 			"I--Commandant, sir, I--" the aide stammered.
 			"You think you should know the ins-and-outs of our operations? Why? Do you believe you should be in charge?"
@@ -26992,9 +27239,9 @@ VOLUME - Gods Among Men
 			The aide took a deep breath, perplexed.
 			"Do you know where the word 'slave' comes from?" he asked, holding up a bust of Nathan Bedford Forrest.
 			"N-no, sir." the aide shook his head.
-			"It comes from the Slavs. The ancient Romans used to capture the Slavs and make them submit. Eventually, 'Slav' became the byword for servile folk, regardless of their true race. When our founding fathers came to this great country, we brought Africans with us. They performed the same function as the Slavs did to Rome, so we called them Slaves."
+			"It comes from the Slavs. The Byzantine Empire used to capture the Slavs and make them submit. Eventually, 'Slav' became the byword for servile folk, regardless of their true race. When our founding fathers came to this great country, we brought Africans with us. They performed the same function as the Slavs did to Rome, so we called them Slaves."
 			"Sir." the aide nodded, still confused.
-			"'Divide et Impera.' Divide and Conquer. The Chechens are fighting the Bolsheviks. That makes them allies of convenience. The same rings true for the other anti-Soviet forces. The Chechens, like the Slavs, are tools, to be used and discarded."
+			"'Divide et Impera.' Divide and Conquer. The rebels are fighting the Bolsheviks. That makes them allies of convenience. They are tools - to be used, and discarded."
 			"I see, sir." the aide nodded.
 			The Commandant put the bust back down. "You may leave, now."
 			"Of course, sir. Hail Victory." the aide saluted, before quickly leaving.
@@ -27002,7 +27249,7 @@ VOLUME - Gods Among Men
 			Then his eyes turned, and looked over at the UK. He drew a circle over Drackhill.
 			"You're next, my boy."
 
-		Battle of Grozny
+		Battle of Tambov
 		______________________________
 		SCENE
 			It was the morning after their date, and Connor stood nervous outside Chloe's door. He hesitated, before knocking.
@@ -27083,26 +27330,34 @@ VOLUME - Gods Among Men
 			Connor nodded, grinning. "I have a few ideas."
 			"We'd ask that you keep casualties to a minimum, but as long as Murillo is dead, you'll get your payout." the man shrugged.
 			"Look at my record on Hattab." Connor smirked. "Right, let's get to it."
-			The man nodded, and slid a dossier across the table. "Murillo's a wildcard. A rogue element. His little slice of Baja California is turning into a fiefdom. And worse... his men hit a PaladinCorp depot in Texas last month. We know they stole *something* - Paladin won't tell us what."
+			The man nodded, and slid a dossier across the table. "Murillo's a wildcard. A rogue element. His little slice of Baja California is turning into a fiefdom. In fact, he's basically a modern-day Saturnino Cedillo."
+			"Who?"
+			"A corrupt governor and Caudillo of San Luis Potosi, who rose to power under the hegemonic shadow government of Plutarco Calles."
+			"...wait, you're saying there was a Caudillo called Cedillo, who rose to power under a plutocrat called Plutarco?" Connor grinned.
+			"Circling back..." the OMEGA man tutted, apparently unappreciative of Connor's comedic genius, "Murillo's men hit a PaladinCorp depot in Texas last month. We know they stole *something* - Paladin won't tell us what."
 			"Super-Serum." Connor grimaced.
-			"We believe so. That's why OMEGA has taken an interest. Your job is to stop that in its tracks - to send a message that wildcards won't be tolerated."
-			Connor scanned the file. "So this isn't about justice. It's a hostile takeover."
-			"The market doesn't like new entrants." the man shrugged. "He's making a product we can't control. That's bad for business."
-			"Tell me honestly, because I'll know if you're lying." Connor began, his voice low. "You seem to know an awful lot about Paladin, when me and the KGB had to dig for all the intel we have. And now, you're sending me after on of their competitors. So be honest - where is this coming from?"
-			"From OMEGA. Honest." the man nodded, a bead of sweat forming on his brow. "You're fighting the good fight here. Don't think that just because he's not a fascist means he can be trusted with super-goons."
+			"We believe so. That's why OMEGA has taken an interest. Your job is to stop that in its tracks - to send a message that wildcards won't be tolerated. Once Murillo's dead and his men are eliminated, the Federales - the Mexican police - will swarm in and secure the compound. We've got some OMEGA agents embedded within the specific strike team on the ground - so we can make sure things are all accounted for."
+			"I thought the Federales weren't able to mount an assault against Villa del Lobo." Connor cocked an eyebrow.
+			"They aren't. We can't mobilise that many men without Murillo finding out and taking countermeasures. You, my friend - you're the blunt instrument."
 			"Off the record..." Connor began. "What's Uncle Sam's interest in this? No offence, but you lot don't seem particularly interested in Central American prosperity."
 			The man chuckled grimly. "Well, I'm not CIA. Besides, the State Department still has a vested interest in taking down Murillo. You're right, Mexico is our back yard - and Murillo doesn't wanna play ball. Instability like that is bad for business."
 			"So, it comes down to the Almighty Dollar after all."
 			"Damn right."
 			Connor leant back. "So, let me get this straight. The State Department doesn't like him because he's not playing ball with *your* cartels, only his own. You're not sending me to stop the drug trade; you're sending me to enforce a monopoly. Have I got that right?"
-			"We're replacing a chaotic variable with a predictable one, yes. That's good for stability."
+			"We're replacing a chaotic variable with a predictable one, yes. That's good for stability, and good for the people of Mexico."
+			"This is starting to sound less like justice, and more like a hostile takeover."
+			"The market doesn't like new entrants." the man shrugged. "He's making a product we can't control. We want that stopped."
+			"Tell me honestly, because I'll know if you're lying." Connor began, his voice low. "You seem to know an awful lot about Paladin, when me and the KGB had to dig for all the intel we have. And now, you're sending me after on of their competitors. So be honest - where is this coming from?"
+			"From OMEGA. Honest." the man nodded, a bead of sweat forming on his brow. "You're fighting the good fight here. Don't think that just because he's not a fascist means he can be trusted with super-goons."
 			Connor sighed, conflicted. "I don't know... it just feels like I'm being played, here."
 			"Look, Murillo getting his hands on super-serum isn't something any of us want. Is it?"
 			Connor shook his head, then changed the subject. "Anyway, isn't this the part where we go over the regional history?"
 			"I'm OMEGA. My expertise extends to 'Some of the drugs the FBI caught the CIA selling originated here.'"
 			"Riveting." Connor smirked.
 			The man laughed, and they arrived on a private airfield in Baja California. They disembarked, and the man showed Connor to an ATV.
-			"Buena caza, mi amigo." he grinned. Connor smirked, and drove onwards.
+			"Alright, for comms, my callsign is Diamondback."
+			"Your callsign is shit. Vanguard is way better." Connor snarked, mounting.
+			"Buena caza, mi amigo." the OMEGA man grinned, as a dust cloud formed where Connor once was.
 
 			Over in Belson, Chloe began looking over the lab rats they'd been applying serum to.
 			"By the way, Jones..." she began, her brow furrowed. "Where are we getting all this from?"
@@ -27129,7 +27384,16 @@ VOLUME - Gods Among Men
 			Women, drug dealers, and other civilians rushed out the gateway, as Connor continued through. Each shot of slam rounds sent another gunman down. Finally, the room went quiet, save the grunts and struggles of half-conscious gunmen.
 			If the Rage had a voice, it'd whine at the lack of slaughter. Connor took a breath, chuckling.
 			He looked down, and realised his costume had gone thin - very thin. He used up most of its material making ammo, and would need time to regrow. Time he didn't have.
-			He shrugged, and un-morphed the shield, pushing it back under his skin to help him recover. He headed down to the basement.
+			He shrugged, and un-morphed the shield, pushing it back under his skin to help him recover. He headed on into the villa.
+			A sharp snarl shook him, and he raised his airguns. Ahead, a row of cages - each one containing a growling, black-veined canid.
+			"Holy fuck..." he grimaced. "Super-Coyotes? Seriously?"
+			He pulled out his phone, and took a breath.
+			"Hey, Diamondback. Found some coyotes that have been augmented - tell the Federales to keep a wide berth."
+			"Received. Are we able to come in yet?"
+			"Have I said Murillo's dead?"
+			"Well, no---"
+			"Then leave this to the professional, aye?" Connor grinned, heading down into the basement.
+
 			There, Murillo sat, holding his hands together. Not praying, but waiting. Two bodyguards opened fire, but Connor was a blur - taking both down in moments.
 			"Ramon Murillo?" Connor asked, grinning.
 			"Si." he nodded, rising. "Let me guess. La Cia's attack dog."
@@ -27325,7 +27589,9 @@ VOLUME - Gods Among Men
 			The man cowered downwards. "Listen, you do that, we'll..."
 			"What? WHAT?! YOU'LL DO WHAT?!" Connor barked like a rabid dog. "Something no-one in power seems to get - I'm different. I'm an army. That serum is poison. NO-ONE GETS TO USE IT! Not Murillo, not the Optimates, not OMEGA, not the KGB, fuckin' no-one! Do I MAKE MYSELF CLEAR TO YOU?!"
 			"Okay... we'll send the interrogation logs to the KGB. I promise."
-			"Fuckin' better. And where's my money?"
+			"Fuckin' better. The coyotes, too - we have a facility for them. Don't worry, I counted the poor little mites - if any are missing, I'll hold you responsible."
+			"We already sent those off to Karelia." the man nodded quickly. "We have no interest in housing rabid little mutts--"
+			"Don't call them that." Connor snapped. "They're sentient beings who deserve your respect. And where's my fucking money?"
 			"Look who cares about Almighty Dollar now." the man smirked, before faltering. "Yeah, the money's been wired. Don't spend it all at once."
 			Connor grunted ferally, and they landed in DC.
 
@@ -27377,9 +27643,11 @@ VOLUME - Gods Among Men
 			"Of course they do. Greedy, capitalist pigs..." Ivan muttered. Connor wasn't sure if he was playing a stereotype, or being genuine there.
 			"Anyway, Murillo had Jotunns, too. Homemade ones. My advice? Keep your eyes on him. If OMEGA makes him vanish, tell me. I can make good on some earlier threats."
 			Ivan grinned. "Busy day, then."
-			"He knew about one of my weaknesses too - the sonic one." Connor sighed. "Murillo's dangerous."
+			"He knew about one of my weaknesses too - the sonic one." Connor sighed. "And he had his own Fenrirs - super-Coyotes. Your people been notified of those?"
+			Ivan checked his phone. "Ah, yes. Plane's landing in Karelia as we speak. Twelve canids - that correct?"
+			"Good. The Americans are taking me seriously." Connor sighed. "I'm worried, Ivan. Murillo's dangerous."
 			"You're a lot more." Shannon chimed in.
-			"Hah. Thanks. Anyway - how's your day been?"
+			"Hah, thanks. Anyway - how's your day been?"
 			"Oh, so-so." she shrugged. "Trey had to head off early to go see his dad, so I've been working on our systems. Currently troubleshooting one of our scanners."
 			"Hah... trouble-shooting." Ivan grinned. "I shoot trouble, too."
 			"'Troubleshooter' would make a good codename. You know, if we ever hire any more snipers." Amy mused, grinning.
@@ -27595,7 +27863,7 @@ VOLUME - Gods Among Men
 			"Then you'll have 30 seconds to get dressed." he quipped.
 			"You sure make a girl feel special..." she rolled her eyes - before kissing him.
 
-			Connor grinned. "Anyway, how have you been while I've been away?"
+			Connor shuddered, before trying *very* hard to switch off his super-hearing. "Anyway, how have you been while I've been away?"
 			"You were only gone for a day." she chuckled. "Yeah, not bad. Work was tough today."
 			Connor gently brushed her shoulder. "I'm sorry. Wanna talk about it?"
 			She smiled softly. "You remember the Hox project I told you about?"
@@ -28314,7 +28582,7 @@ VOLUME - Gods Among Men
 			"Working with those designs was a dream come true." she beamed. "I've heard OKB-4 was advanced, but the Jetwing design is something else..."
 			"Well, they couldn't get it to work. But you... that drone was a gold mine in your hands." Ivan smiled proudly. "Nice work, Agent Jinx."
 			"Thanks, Verdict." she chuckled. "It's no use for long-range, but you can use your grappling hook to gain altitude when you're in the city."
-			"That's all I'll need." he grinned, holding the sleek metal harness aloft. "Zamaldayev's not gonna know what hit him."
+			"That's all I'll need." he grinned, holding the sleek metal harness aloft. "Voronin's not gonna know what hit him."
 
 			Gwen chuckled. "See you back at base. Bubo - you ready?"
 			Again, Connor could've sworn the owl nodded. He dived down with Sparky, and she turned southwards.
@@ -28332,25 +28600,26 @@ VOLUME - Gods Among Men
 			Maybe, just maybe, a date that would be remembered fondly by students of history.
 			Liberation Day.
 			The day a tyrant died.
-			The day that the Chechen National Legion fell, and the Chechen ASSR was reborn.
-			All that was certain, in the early hours of the morning though, as a covert plane rode over the skies of the Caucasus, was that two Werewolves were hungry.
+			All that was certain, in the early hours of the morning though, as a covert plane rode over the skies of Russia, was that two Werewolves were hungry.
 			Connor and Sparky sat on their seats, furiously scarfing down some pre-battle snacks. Ivan had a whiteboard with several notes on it. He stood and addressed the pair.
 			"Another briefing?" Connor snarked.
-			"Blah blah, Chechnya, blah blah, Russians, blah blah." Ivan jested back. "To summarise, Chechnya was conquered by the Timurids - a Turco-Mongol state in Iran - before Ivan the Terrible--"
-			"You're not that bad!" Sparky barked, confused.
-			"Thanks, tovarishch." Ivan grinned. "Anyway, the region wasn't fully annexed by the Russians until the rule of Peter the Great - that's when we expanded into the Caucasus. Typical colonial practices ensued - most notably, a mass deportation of over 80% of the Chechen and Ingush population during the 1860s and 70s. Anyway, skipping ahead a bit, following the October Revolution, Chechnya along with the rest of the Caucasus was re-integrated as part of the Greater Caucasian SFSR, which included Transcaucasia - places like Georgia, Armenia, Azerbaijan - and Ciscaucasia, where you'll find Ossetia, Dagestan, and relevant for us - Chechnya. And its current de facto leader - Vadim Zamaldayev."
+			"Blah blah, Tambov, blah blah, Russians, blah blah." Ivan jested back. "To summarise, the region was Mordvin and Turkic land before we showed up - nowadays, it's almost entirely ethnic Russian, thanks to our shameful imperial past. Fucking Tsars..."
+			"Would you like a minute?" Connor quipped
+			Ivan chuckled, and continued. "Tambov City was founded by Tsar Mikhail Fyodorovich as a military outpost, and grew into a bread-basket. Anyway, skipping ahead a bit, following the October Revolution, the place threw in with the Green Army - a peasant militia. Most of the Greens joined us Reds, but Tambov refused, led by General Alexander Antonov. The bulk of the rebels were eliminated with chemical weapons, on orders of Mikhail Tukhachevsky - better known as the Red Napoleon."
+			"Jesus. Guessing there's some resentment, then?"
+			"You don't know the half of it." Ivan sighed. "Still, over the 20th century, it became integrated into the Soviet system, under the reforms of comrade Bukharin. His New Economic Policy was popular among the rural proletariat. But the growing stagflation under the bastard Kruglov led to growing resentment, harnessed by its current de facto leader - Bronislav Voronin."
 			He pointed to a photograph.
-			"Zamaldayev was an influential general in the Ciscaucasian branch of the Red Army, having carved out his own petty fiefdom under Kruglov's idiocy. When things started getting unstable, he threw his lot in with the rebels, presenting himself as an Islamist militant in opposition to Soviet imperialism."
-			"Imperialism? Any truth to the matter?" Connor cocked an eyebrow.
-			"Before Kruglov? Not even an iota. After?" Ivan sighed heavily. "It hurts to say it, but we were acting like Capitalists under him. Not that Zamaldayev was a better man, but... that's not good enough."
+			"Voronin was an influential general in the Red Army, having carved out his own petty fiefdom under Kruglov's idiocy. When things started getting unstable, he threw his lot in with the rebels, presenting himself in opposition to Soviet oppression."
+			"Any truth to the matter?" Connor cocked an eyebrow.
+			"Before Kruglov? No. After?" Ivan sighed heavily. "It hurts to say it, but we were acting like Capitalists under him. Not that Voronin was a better man, but... that's not good enough."
 			Connor smiled softly. Ivan took a deep breath, and continued.
 			"I've told you a little about my run-in with him."
-			"The battle of Grozny?" Connor tilted his head.
-			"That's the one. We managed to evacuate most Soviet Loyalists that day, but we lost the SFSR. We had to retreat to the Georgian SSR, and regroup. That's when I joined the Task Force."
-			"How have things been in Chechnya since then?"
-			"There's a Turkic group called the Kumyks who live here - they and ethnic Russians make up the vast majority of non-Chechens here. Zamaldayev has taken to ethnically cleansing them. Currently, he's personally overseeing massacres."
-			"Silver lining - he's exposed." Connor growled excitedly.
-			"Damn right. Okay, so - this is the plan. Anti-Zamaldayev forces have already started their attack on his position, but he's deployed Super-Agents. We go in, grab Zamaldayev. You kill his guards while I take him away. Sound good?"
+			"The Second Tambov Rebellion?" Connor tilted his head.
+			"That's the one. We managed to evacuate most Soviet Loyalists that day, but we lost the Oblast - and later, the Union. We had to retreat to Volgograd, and regroup. That's when I joined the Task Force."
+			"How have things been in Tambov since then?"
+			"The region is mostly homogenous - though the small minorities that *did* exist have largely fled or been expelled by Voronin. Most of the fighting is ideological. Voronin's out there now, overseeing a massacre of a loyalist village. At least he's not using gas this time."
+			"Oh, I'm sure the people he's killing really appreciate the difference." Connor snarked. "Silver lining - he's exposed."
+			"Damn right. Okay, so - this is the plan. Anti-Voronin forces have already started their attack on his position, but he's deployed Super-Agents. We go in, grab Voronin. You kill his guards while I take him away. Sound good?"
 			"Sounds good." Connor nodded. "Let's put this monster down."
 			Sparky sat up. "I'm ready." he barked.
 			The back door of the plane opened, and Ivan put on his metallic harness, along with his oxygen mask.
@@ -28358,21 +28627,22 @@ VOLUME - Gods Among Men
 			"What's that?" Connor pointed.
 			"What, you think I'd be left out of the flier club?" Ivan winked.
 			"See you on the ground?" Connor chuckled.
-			"VDV FOR LIFE, SUCHKI!" Ivan howled, throwing up middle fingers as he turned mid-jump, and sailed out of the plane. A pair of metal blades shout out of the harness, before swinging out into jet-powered wings.
+			"VDV FOR LIFE, SUCHKI!" Ivan howled, throwing up middle fingers as he turned mid-jump, and sailed out of the plane. A pair of metal blades shot out of the harness, before swinging out into jet-powered wings.
 			Connor laughed, before he and Sparky pounced out.
-			As they fell, Connor took a moment to take in his surroundings. He could see almost the entire Caucasus from there.
+			As they fell, Connor took a moment to take in his surroundings. He could see almost the entire Oblast from there.
 			"This is crazy!" Sparky yapped excitedly.
 			Connor gripped Sparky hard, nuzzling him. They enjoyed the view.
-			He regained his composure, and they morphed up their gliders as Ivan's jetwings retracted once more, and a parachute unfurled from his carapace. The trio landed in a small, abandoned village.
-			"Okay, let's go. Do not kill Zamaldayev - he's ours." Ivan growled. With that, the trio descended.
+			He regained his composure, and they morphed up their gliders as Ivan's jetwings retracted once more, and a parachute unfurled from his carapace. The trio landed in a small, abandoned farmstead.
+			"Okay, let's go. Do not kill Voronin - he's ours." Ivan growled. With that, the trio descended.
 
-			In the distance, the tyrant stood atop a tank, barking orders to his soldiers as they mowed down Kumyk fighters in cold blood. The massacre was brutal, the screams of the dying echoing across the open field. Zamaldayev's eyes gleamed with sadistic pleasure.
-			"[Kill them all!]" he roared in Chechen, the command fuelling his soldiers' bloodlust as they reloaded their guns, preparing for more carnage.
+			In the distance, the tyrant stood atop a tank, barking orders to his soldiers as they mowed people down in cold blood. The massacre was brutal, and the screams of the dying echoed across the killing field. 
+			Voronin's eyes gleamed with sadistic pleasure.
+			"[Kill them all!]" he roared, the command fuelling his soldiers' bloodlust as they reloaded their guns, preparing for more carnage.
 			Connor's blood boiled at the sight. His fists clenched, his jaw tightened, and before anyone could react, he leapt into the air, his body propelled by raw superhuman strength.
-			He landed with a ground-shaking thud right in front of Zamaldayev's tank, his eyes glowing red.
+			He landed with a ground-shaking thud right in front of Voronin's tank, his eyes glowing red.
 			The Super-Agents around him snapped to attention, their guns drawn in a flash. Bullets rained down on Connor, the air around him crackling with the force of the barrage.
 			He moved like a blur, his enhanced reflexes making him nearly untouchable, but some of the bullets managed to strike his body. The impact was heavy, but his healing factor kicked in almost instantly, the wounds knitting back together. Shrapnel from explosions embedded in his gut, tearing into his flesh, but he didn't even flinch. His Rage drove him forward, and with a growl, he pulled the shards free, throwing them at the enemy like deadly projectiles.
-			Sparky, a mass of fury and muscle, launched into the fray alongside him. He tore through the soldiers with ferocity, his jaws snapping shut around their throats, tearing their heads clean off with horrifying ease. He howled, the sound of it striking terror into the hearts of Zamaldayev's men.
+			Sparky, a mass of fury and muscle, launched into the fray alongside him. He tore through the soldiers with ferocity, his jaws snapping shut around their throats, tearing their heads clean off with horrifying ease. He howled, the sound of it striking terror into the hearts of Voronin's men.
 			An armoured carrier drove into the fray, and its machine gun tore through the battlefield, rattling through their ears. Connor ducked to cover, but saw bullets slam into Sparky, who was knocked backwards.
 			"SPARTACUS! NO!" Connor howled. Sparky raised his head, and crawled over into cover.
 			"I'm alright... I can still fight... just give me a minute..." he panted.
@@ -28385,31 +28655,31 @@ VOLUME - Gods Among Men
 			A tank round collided into his abdomen, sending him sprawling to the ground, his body contorted in agony as the blast ripped into his flesh. Blood poured from the gaping wound, and his body shuddered and shook. But even as his intestines spilled from the cavity, Connor's resolve remained unbroken.
 			With a guttural roar, Connor grabbed the mass of his entrails, now hanging freely from the wound, and with a brutal motion, he used them as a garrotte. He wrapped them around the neck of a nearby Super-Agent, pulling tight with inhuman strength. The Agent struggled and clawed, and Connor tightened the gut-garrotte, before jumping down, yanking and snapping the Agent's neck.
 			Another tank shell ripped through the air, slamming into his arm. The explosion was deafening, and his arm was mutilated at the elbow, blood spraying across the battlefield. He barely acknowledged the pain, his expression grim and unwavering.
-			The battlefield was now littered with the corpses of Zamaldayev's soldiers, the once-proud fighting force reduced to bloodied, broken bodies in the wake of Connor's rampage. His body was covered in blood - his own, theirs - it didn't matter. The Rage was still burning in him.
+			The battlefield was now littered with the corpses of Voronin's soldiers, the once-proud fighting force reduced to bloodied, broken bodies in the wake of Connor's rampage. His body was covered in blood - his own, theirs - it didn't matter. The Rage was still burning in him.
 			Ivan's jetwings shot back out, and he jumped from the ground up above the chaos in moments. He pulled back Isabella's bolt, and took aim mid-backflip.
-			Isabella sang with each shot, and Zamaldayev's forces fell one by one, unable to stand against the combined might of the trio.
-			Connor clambered up to the top of Zamaldayev's tank. He gripped the main gun, and with all his might, lifted.
+			Isabella sang with each shot, and Voronin's forces fell one by one, unable to stand against the combined might of the trio.
+			Connor clambered up to the top of Voronin's tank. He gripped the main gun, and with all his might, lifted.
 			He felt the metal bend along with his bones. His ruptured arm tore as blood spat from it, and he screamed and howled in pain.
 			His eyes burned brighter, as his stomach made a familiar heave.
 			*HAWK-ptoo!*
 			The base of the turret hissed as the acid burned through its fixings.
 			Then--
 			*CRACK!*
-			The entire turret ripped away from the tank's hull, swinging back and crashing into the ground behind him. Connor looked down, and saw Zamaldayev rushing out of the chassis. He was tempted, but remembered Ivan's orders. Instead, he gripped the barrel again, and brought the turret swinging down on the hull like a hammer. The explosion ripped through the air, knocking Zamaldayev to the ground, and sending Connor flying away.
+			The entire turret ripped away from the tank's hull, swinging back and crashing into the ground behind him. Connor looked down, and saw Voronin rushing out of the chassis. He was tempted, but remembered Ivan's orders. Instead, he gripped the barrel again, and brought the turret swinging down on the hull like a hammer. The explosion ripped through the air, knocking Voronin to the ground, and sending Connor flying away.
 			As Connor landed, his arm finally detached, falling from him with a sickening *plop* sound. Connor stumbled to his feet, his breath ragged.
 			"Fuck you, tank." he spat, sending teeth, blood, and bile onto the snow.
-			Zamaldayev's forces were no more. The only sound left was the distant cries of the innocent civilians, still caught in the chaos.
-			Ivan soared over, and clapped Zamaldayev in irons.
+			Voronin's forces were no more. The only sound left was the distant cries of the innocent civilians, still caught in the chaos.
+			Ivan soared over, and clapped Voronin in irons.
 			"[You will suffer for this, traitor.]" he whispered in the tyrant's ear.
 			Down below, Connor's expression turned vacant. The red in his eyes faded, but his pupils were almost pinpoint-small. With no signs of a human mind, he dragged himself over to a nearby corpse, and sank his teeth into it.
 			Sparky cringed, recognising the same vile hunger that tore within him. He wanted to suppress it, like he had been for so long, but... if Connor was doing it?
 			Ivan looked down, and turned pale at the sight of his comrades consuming the dead. After Connor took in a couple of mouthfuls, he tried to rise.
 			"Obaldet! Connor! Are you alright?"
-			Connor collapsed, his face turning white. Ivan and Sparky caught him, and dragged him and Zamaldayev to the plane.
-			A Kumyk soldier rushed to the group. "[Thank you, thank you... you saved us.]"
+			Connor collapsed, his face turning white. Ivan and Sparky caught him, and dragged him and Voronin to the plane.
+			A soldier wearing a battered red star rushed to the group. "[Thank you, thank you... you saved us.]"
 			Ivan looked at the soldier, nodded, and stood atop the flipped APC. He began to shout.
-			"[Let it be known! That on this day, the monster Zamaldayev fell! That from this day on, the Chechens and Kumyks will live side by side! That tomorrow's dawn will be Red! Long live the Soviet Union!]"
-			The present villagers, using their understanding of Russian, erupted into cheers. Soldiers fired their guns into the sky, and "[Long live the Soviet Union! On with the Red Dawn!]" was heard chanting through the village.
+			"[Let it be known! That on this day, the monster Voronin fell! That from this day on, we will live side by side in socialist brotherhood! That tomorrow's dawn will be Red! Long live the Soviet Union!]"
+			The villagers erupted into cheers. Soldiers fired their guns into the sky, and "[Long live the Soviet Union! On with the Red Dawn!]" was heard chanting through the field.
 
 			Connor woke up, his head heavy and woozy. He looked around - he was on the plane again. Sparky ran up and licked him.
 			"Welcome back, tovarishch." Ivan said, warmly.
@@ -28419,16 +28689,16 @@ VOLUME - Gods Among Men
 			"Wow... is there anything I can't heal?" he chuckled, before coughing up blood.
 			Ivan laughed. "I hope we never find out." With that, Connor rose.
 			"Here. Drink this." Ivan said, passing Connor a vodka. Connor took it and smiled.
-			Ivan raised his glass. "Na zdorovye." he smiled, and they drank. Even Sparky had a shot, causing him to gag.
+			Ivan raised his glass. "Za zdorovye." he smiled, and they drank. Even Sparky had a shot, causing him to gag.
 			"Ew! That tastes like soap!" he complained, causing Connor to laugh, and then clutch his abdomen - it still hurt.
 			"To Mother Russia." Connor toasted, smirking.
 			"Hah! Indeed." Ivan laughed.
-			"Where's Zamaldayev?"
-			"In some hell-hole run by the KGB." Ivan smirked. "We did good today. Anti-Zamaldayev forces have already started fighting harder. And most of them have sworn loyalty to the Soviet Union. We're..." Ivan paused, smiling happily. "We're so close."
+			"Where's Voronin?"
+			"In the back of the plane. We're gonna drop him off with some friends - they'd like a few words." Ivan smirked. "We did good today. Anti-Voronin forces have already started fighting harder. And most of them have sworn loyalty to the Soviet Union. We're..." Ivan paused, smiling happily. "We're so close."
 			"Glad I could help." Connor smiled, before recoiling in pain.
 			"You okay, tovarishch?"
 			"I'm fine... for a man whose guts were just made into set dressing, and whose arm is currently regrowing." Connor quipped through the pain.
-			"How does it feel? To grow a whole arm." Ivan asked, curious.
+			"How does it feel? To grow a whole arm, I mean." Ivan asked, curious.
 			"Not great." Connor chuckled, clutching his abdomen.
 			"Can you feel any pain?"
 			"My fingertips. My *left* fingertips." Connor said, motioning to his left arm-stump.
@@ -28453,9 +28723,40 @@ VOLUME - Gods Among Men
 			"Bratan - there's something there they don't want you to look at - so you need to take a look." Ivan countered.
 			Sparky nodded. "That flesh-monster would have only been the beginning."
 			Connor stroked Sparky's ears. "I... okay, I'll take a look. But I'm not going to let it risk hurting Chloe, understood?"
-			"Good man." Ivan nodded.
+			"Good man." Ivan nodded. "Oh, by the way... we've taken a detour."
 
-		Connor and Ivan assassinate Zamaldayev
+			The plane landed on a snowswept airstrip, and its doors hissed open. The mutilated hero dismounted, flanked by Sparky and Ivan.
+			A squad of harsh-looking Task Force soldiers, wearing black uniforms and red stars, grabbed Voronin and dragged him into the facility by their side.
+			"So long, tyrant." Connor waved mockingly.
+			"I would say do svidaniya - but I have no intention of seeing that mudak again." Ivan grinned. "So... poka poka, kusok der'ma!"
+			Connor chuckled. "Anyway, where are we?"
+			"Ah, yes." Ivan smiled. "Welcome to Karelia!"
+			Sparky barked in excitement, and raced forwards. "Where are they? Are they here?"
+			"This way, volchonok." Ivan grinned. He ushered them into a massive kennel, which was surprisingly cosy despite the harsh Soviet winter.
+			There, a chorus of yaps, barks, brays, and yips filled Sparky's ears. He was swift to join in.
+			The Fenrirs they'd rescued - from Drackhill's street mutts to Baja California's Super-Coyotes - were finishing the evening's playtime.
+			A handler - a thick-framed, long-bearded man - approached.
+			"Komissaari." he saluted. "[Good to see you again, sir.]"
+			Ivan bowed his head. "Connor, Sparky, this is Niilo Karhunen. Best damn dog handler I've ever met. He was one of the trainers for Finland's sledge team, back in the day. Anyway, he's been handling the ex-Fenrir care."
+			"Hi! I'm Sparky! Nice to meet you!"
+			Karhunen pulled his head back. "[One that talks? That's new.]"
+			"Don't worry, comrade." Ivan laughed. "Sparky's just here to make sure his people are well-treated."
+			Sparky trotted into the pens, as the hounds stood to attention. Then, a spindly one that recognised him traipsed over, sniffing at the ground. Sparky crouched down low, and bowed his head in respect.
+			Then, all hell broke loose, as one overexcited mutt assumed a play stance - which triggered another, then another, then another...
+			"Jesus." Connor chuckled, leaning against a wall and watching the literal dogpile form. "He's in his element."
+			"We should bring these guys back to Drackhill! Maybe we could make another shelter?" Sparky yapped out from the chaos.
+			"Hah. I bet Troll would be happy tending to them." Connor smiled, sipping some hot cocoa that Karhunen brought.
+			"Yes! And they'd love that!" Sparky nodded, before being slide-tackled by a very happy coyote.
+			"...I thought they were being kept docile?" Connor cocked an eyebrow.
+			"They're dogs augmented with superhuman--er, supercanine adrenaline." Ivan grinned. "They get regular doses of ketamine and neocurare, to keep their minds at rest and their bodies less strong. For them, this *is* docile."
+			Connor smiled as Sparky played with his people. It seemed they'd already elected him alpha unanimously - which only meant more play to be had under his not-so-iron paw.
+			"I'll go over our finances - I bet we're asset-flush right now. I'll see if I can buy up some unused land, bring the dogs closer to home."
+			"Nice one. Karhunen comes with, though - he's in love with the volchata." Ivan beamed. "I'm sure he and our blue buddy will get on like a house on fire."
+			Connor chuckled. "Better start teaching Troll Finnish, then."
+			"I speak English." Karhunen cut in. "I speak it the not so well, but, uh, can talk."
+			"That works." Connor shrugged.
+
+		Connor and Ivan assassinate Voronin
 		______________________________
 		SCENE
 			Back in Drackhill, Shannon and Trey let out smiles of relief as a pair of heroines came down the basement stairs.
@@ -28468,7 +28769,7 @@ VOLUME - Gods Among Men
 			Amy's jaw tightened. "Paladin."
 			"Maybe. Or maybe just Skinners looking to move in on the pharmaceutical trade." Trey shrugged. "Either way, I've just picked up chatter on their frequencies. They're moving a shipment today - that's our window."
 			Gwen's eyes lit up. "So we hit them."
-			"That's the idea." Shannon nodded. "The others are still in Chechnya, so it's just you two on this one. I'll be on comms, but you're on your own in the field."
+			"That's the idea." Shannon nodded. "The others are still in Russia, so it's just you two on this one. I'll be on comms, but you're on your own in the field."
 			"Two girls, one owl, and a gaggle of Skinners." Amy grinned. "I like those odds."
 			Gwen leaned forward. "What's the plan?"
 			"Follow the shipment. I've traced it to a warehouse near the old industrial canal. You go in, you find out where the goods are going. But don't just hit the first truck you see - if we can follow it to the source, we can take out the whole operation, not just tonight's delivery."
@@ -28489,7 +28790,7 @@ VOLUME - Gods Among Men
 			"Stun batons - even better." Shannon beamed. "Stun escrima sticks, to be precise."
 			"Oh, Shan, how many times? She's Chinese!" Trey laughed. "We'll get the same stink we got from the chokuto debate."
 			"Oh, no no." Amy grinned cheekily, before raising the batons and pressing their hilts together. Immediately, magnets at the bases locked together, and she spun the pair in unison.
-			"They combine into a Bo staff. Which is Chinese. So therefore, it's fine." Shannon quipped.
+			"They combine into a quarterstaff. Which is Chinese. So therefore, it's fine." Shannon quipped.
 			"It beats Skinners to a pulp - I could give a fuck where it's from." Amy snarked.
 			Shannon giggled. "Good luck, guys. Stay safe."
 
@@ -28602,7 +28903,7 @@ VOLUME - Gods Among Men
 			"Dick." she grinned.
 			Gwen stepped forward, her eyes wide. "You look even worse than you did after the cyber-Jotunn."
 			"Well, he was tough, but he wasn't *literally* a tank." Connor quipped, before groaning. "Agh... hurts to laugh. Stupid internal organs."
-			Ivan chuckled. "He's tougher than he looks. And Zamaldayev is gone. We did good today."
+			Ivan chuckled. "He's tougher than he looks. And Voronin is gone. We did good today."
 			Amy pulled Connor into a gentle embrace, careful not to touch his injured side. He winced, but hugged her back with his good arm.
 			"Idiot." she whispered. "You absolute idiot."
 			"Love you too."
@@ -28612,7 +28913,7 @@ VOLUME - Gods Among Men
 			He looked up as they entered, and his face went pale.
 			"Jesus Christ, Connor--"
 			"I'm fine, I'm fine." Connor waved him off. "Just need some rest."
-			"Damn." Trey chuckled. "If you're this bad, how messy is Zamaldayev?"
+			"Damn." Trey chuckled. "If you're this bad, how messy is Voronin?"
 			"That's classified." Ivan grinned. "Right, I need a shower, a drink, and about twelve hours of sleep. In that order."
 			Connor sank onto the sofa, Sparky curling up beside him.
 			"I'd better call Chloe." he sighed.
@@ -28645,7 +28946,7 @@ VOLUME - Gods Among Men
 			"Alright... you guys go to bed, I'll redact all our stuff before sending it over. We'll record our interviews in the morning."
 			"Nice one." Connor smiled. "Night, guys."
 
-		Medicine Run/Return from Chechnya
+		Medicine Run/Return from Tambov
 		______________________________
 		SCENE
 			It was Friday now, and the gang arrived at Drackhill University for the open day. Trey pulled up in the car park.
@@ -28762,9 +29063,9 @@ VOLUME - Gods Among Men
 			"Anyway, enough of me moping about..." William chuckled. "You seem to be in good spirits?"
 			"Oh, yes..." Sveta smiled. "There is, um, good news back home in Russia. A bad man - a very bad man - has been captured."
 			"Oh? Do tell." William asked, glad to have something else to talk about.
-			"Vadim Zamaldayev. A horrible man, a war criminal. Responsible for ethnic cleansing in Chechnya. When I was still in the Army, we fought with his forces." she explained, deep in memory.
+			"Bronislav Voronin. A horrible man, a war criminal. When I was still in the Army, we fought with his forces." she explained, deep in memory.
 			"Oh my..." William said, awestruck. "I suppose that is good news, a monster like that being captured."
-			"Yes, it's very good news." Sveta nodded. "The people of Chechnya can sleep a lot more soundly now."
+			"Yes, it's very good news." Sveta nodded. "The people of Tambov can sleep a lot more soundly now."
 			William smiled. "Sveta, I've been meaning to say... thank you for putting up with my family."
 			"Nonsense." Sveta replied firmly. "Serving your family is a privilege."
 			"Not all of us, though." William grinned. "I know how much you care for Chloe."
@@ -28915,35 +29216,9 @@ VOLUME - Gods Among Men
 			"Come on, guys! Let's get fucked up!" Bea laughed, placing another tray of shots down on the table.
 			"Hey, Bea? Why don't we... take it a little easier, eh?" Amy said gently.
 			"Lightweight." Bea snorted, before necking her shot. She went to take the others' too, but they quickly downed theirs.
-			"That's more like it!" she grinned. "Come on, let's dance."
-			They exchanged worried glances, and followed her to the dance floor.
+			"That's more like it!" she grinned. "I'm gonna get some more."
+			They exchanged worried glances, and followed her to the bar.
 			The lights were bright, and her head was spinning - but Bea was here for a good time.
-
-			The dance floor was a sweaty mess of limbs and strobe lights. Amy and Trey stuck close, one on either side, like bouncers who'd been paid in shots.
-			Bea didn't seem to mind. She threw her arms up, laughing, spinning on the spot until she crashed into Trey's chest.
-			"You're so warm." she giggled, her arms wrapping around his neck. "Has anyone told you that?"
-			"Pretty sure it's the body heat of four hundred sweaty strangers, Bea."
-			"No, it's you." she insisted. She pulled him in, her face tilting up towards his.
-			Trey caught her shoulders, gently, before she could close the gap. "Whoa, whoa. Bea. What are you doing?"
-			"Why not?" she pouted. "You're single. I'm single."
-			"You're also pissed out of your skull." he said softly. "And I love you. As my friend. Also, I'm not sure exactly how available I am."
-			"Ugh." Bea groaned, and turned on her heel - straight into Amy, who froze like a deer in headlights.
-			"I--hi. Hey."
-			"Amy." Bea breathed, smiling. She took Amy's face in both hands. "You're so pretty. Has anyone told you that?"
-			Amy's brain buffered. The strobes flashed, and somewhere under the music, she was fairly sure she'd stopped breathing.
-			"Okay. Right. Hands." she said, in a voice a full octave higher than usual. She gently peeled Bea's fingers away, and held them at a safe distance. "Hands are... they're on my face. That's a lot of hands."
-			"You ever thought about it?" she asked, looking deep into her eyes.
-			"Thought about what?" Amy stammered, blushing.
-			"You know." Bea chuckled.
-			Amy's ears were bright red, as she cleared her throat.
-			"Bea, you're--you're drunk."
-			"That's not a no."
-			"Bea." Amy said firmly. "No."
-			Bea sighed, weaving through the crowd to the bar.
-			"Jesus." Trey began, approaching. "Well, there's an image I'll be--"
-			Amy slammed her elbow into his ribs, and scowled.
-			He chuckled, before turning grim. "She's never done that."
-			"I don't think it was about us." Amy said quietly, looking at her.
 
 			The bar was crowded, and the barman was ignoring her. Bea leant against the counter, waving cash, as someone slid up beside her.
 			"Rough night, sweetheart?"
@@ -28971,24 +29246,16 @@ VOLUME - Gods Among Men
 			She sat on the kerb, and put her head in her hands.
 			"I'm so sorry." she whispered. "I'm so, so sorry. I made a complete tit of myself."
 			"You didn't." Amy said, sitting beside her.
-			"I did. I tried to kiss you both! In front of everyone. And then I - that man - I'm fine, I'm supposed to be fine, it's been weeks--"
+			"I did. I--He wasn't even being that forward, and I'm fine, I'm supposed to be fine, it's been weeks--"
 			"Bea." Trey said gently, crouching in front of her. "Nobody's judging you. Least of all us."
 			She laughed dryly. "You're being so nice. It's weird."
 			"Don't get used to it." he grinned. "I'll be a prick again by the morning."
 			She smiled for a second, then sank down again.
-			"Bea..." Amy began carefully, "Can I ask something? You don't have to answer."
-			Bea nodded, staring at the road.
-			"What was that about, in there?"
-			The silence stretched.
-			"I just..." she started, before stopping. She tried again.
-			"I just wanted someone to hold me. That's all. Not even - not like that. I just wanted to feel close to somebody, and not be... scared of it."
-			Trey's face fell. Amy reached over, and took her hand.
-			"When Charlie... when he was... It wasn't all bad. At the start. He'd hold me, and say all the right things, and I felt safe. And I know now it was all a lie, I know that, but my body doesn't. My body remembers feeling safe, and it keeps looking for it. And then someone touches me, and I just... I remember how much it still hurts."
 			Amy pulled her in, as Trey wrapped his arms around them both.
 			They stayed like that on the kerb - a three-person huddle in the falling snow, while the bass thumped faintly through the walls behind them.
 			"We're here for you." Amy whispered into her hair. "Always. Every time."
-			"Even when I'm being a dickhead?"
-			"Especially when you're being a dickhead." Trey smiled.
+			"Even when I'm being a drunken idiot?"
+			"Especially when you're being a drunken idiot." Trey smiled.
 			Bea gave a hiccuping laugh, and leant her head on Amy's shoulder. Her fingers tightened on Trey's sleeve.
 			"I'm not okay." she said at last. "Am I?"
 			"Not yet." Amy said, quietly. "No one ever is, after things like that. You're not supposed to be, and that - that's the okay bit."
@@ -29181,14 +29448,16 @@ VOLUME - Gods Among Men
 			"Any luck finding out what's the deal with those weird eel-bat things?"
 			"I've been busy." Connor chuckled. "Speaking of relationships - how's things going with you and Shannon?"
 			"Hm? What do you mean?"
-			"Like, have you guys gone on a date yet?"
+			"Super-hearing, remember? You guys were right underneath my room."
+			"Oh, fuck." Trey blushed, pinching the bridge of his nose. "Uh, sorry."
+			"You dirty dogs." Connor grinned, slapping his best friend's arm. "I'm happy for you guys."
+			"Hah, thanks." Trey chuckled. "I, uh... I'm not sure what we are."
+			"Well, have you guys gone on a date yet?"
 			"Nope."
-			"Has the 'van incident' happened again?"
-			"...yeah."
-			"You dirty dogs!" Connor cheered, slapping his best friend's arm. "I'm happy for you guys."
-			"Hah, thanks." Trey chuckled. "I, uh... I'm not sure what we are. I wanna give her the space to figure out exactly what she wants, you know?"
-			"And you're cool with that?"
-			"Yeah." he smiled. "I don't really have specific wants at the moment. Like, I'd love to have with her what you and Chloe have."
+			"You whore." Connor snarked.
+			Trey laughed, leaning back. "I wanna give her the space to figure out exactly what she wants, you know?"
+			"What about what *you* want?"
+			"I don't really have specific wants at the moment. Like, I'd love to have with her what you and Chloe have."
 			"Minus the whole secret-superhero shtick." Connor sighed.
 			"Are you kidding? Shan would find that shit hot." Trey grinned. "No, but... if we end up just as mates, or as something casual, or we go steady... I'm happy. I like being around her, no matter the context."
 			"Aww. That's actually the cutest thing I've ever heard you say." Connor beamed. "Wait a sec... that time I was waiting on her to grab those files the other night, and it took ages for her to respond? Was that..."
@@ -29310,7 +29579,7 @@ VOLUME - Gods Among Men
 			"Fuck you!" one drunk man spat, launching a fist into another's face.
 			"Fuck me? How about FUCK YOU!" the other barked, smashing a beer bottle and holding it like a knife.
 			This was a hell of a brawl. At least a hundred people on either side - one group wearing blue jerseys, another wearing orange.
-			The match between the Torbrook Terrors and the Polwynn Plunderers had ended nil-nil - and supporters of both teams had accused the others of cheating.
+			The match between the Torbrook Terrors and the Polwynn Plunderers had ended nil-nil - and supporters of both teams had accused the others of cheating. Not since the Drackhill-Cork City match had such rage boiled in the stadium.
 			Then, a black mass with red eyes blazed into the the skies above, streams of fire following him.
 			"Oh look, it's the Werewolf! He'll show these other bastards what's what!" both sides thought.
 			Amy's hoverbike roared like a lion as it pulled in. She cracked her batons together, and rolled her shoulders.
@@ -29912,11 +30181,11 @@ VOLUME - Gods Among Men
 			"Tell me. How many." she asked, firmly.
 			"158." he finally admitted.
 			Chloe gasped. "And why did you kill them?" she finally said.
-			"The Super-Agents, because there's no safe way to let them live. The humans... most of them were collateral damage. I was lost in the Rage, and they were attacking me - it was instinct. The ones I killed of my own free will..." Connor explained, studying her reaction. "Omar Hattab - a Algerian general plotting a war. Alan Hughes - a perv who sold kids. And Vadim Zamaldayev - a Chechen warlord. A few pervs and mercs in Hughes's network, too."
-			She looked surprised. "You killed Zamaldayev?"
+			"The Super-Agents, because there's no safe way to let them live. The humans... most of them were collateral damage. I was lost in the Rage, and they were attacking me - it was instinct. The ones I killed of my own free will..." Connor explained, studying her reaction. "Omar Hattab - a Algerian general plotting a war. Alan Hughes - a perv who sold kids. And Bronislav Voronin - a Russian warlord. A few pervs and mercs in Hughes's network, too."
+			She looked surprised. "You killed Voronin?"
 			"You know about him?"
-			"Yeah, he... Sveta was injured fighting against his group. She told me stories about him..." Chloe trailed off, deep in thought. For all her fears and fury, killing Zamaldayev was justified.
-			"Do you remember how, earlier this week, you wanted to meet up, but I said I was busy? I was in Chechnya at the time." he explained. "I got pretty badly hurt - lost my arm and half my gut. I was still aching on the open day, but I'd mostly healed up by that point."
+			"Yeah, he... Sveta was injured fighting against his group. She told me stories about him..." Chloe trailed off, deep in thought. For all her fears and fury, killing Voronin was justified.
+			"Do you remember how, earlier this week, you wanted to meet up, but I said I was busy? I was in Tambov at the time." he explained. "I got pretty badly hurt - lost my arm and half my gut. I was still aching on the open day, but I'd mostly healed up by that point."
 			Chloe's stomach twisted. "How do you live with that?"
 			"It wasn't easy. I looked fine, but the damage was mainly internal."
 			"No, I mean..." she shook her head. "How do you cope with 158 kills?"
@@ -30083,7 +30352,7 @@ VOLUME - Gods Among Men
 			"When were you going to?"
 			"As soon as this whole thing was over. Once the Optimates were gone."
 			"What's the Optimates?"
-			"Plague." Connor replied. He took a deep breath. "It's a cabal of fascist elites, trying to take over the world. PaladinCorp is connected to them - so are the Skinners, so is Eidolon Dynamics. Zamaldayev's men, they were augmented by them into Super-Agents. And they're planning something big, I can tell."
+			"Plague." Connor replied. He took a deep breath. "It's a cabal of fascist elites, trying to take over the world. PaladinCorp is connected to them - so are the Skinners, so is Eidolon Dynamics. Voronin's men, they were augmented by them into Super-Agents. And they're planning something big, I can tell."
 			"Oh my god..." Chloe replied, shocked. "And they made you?"
 			"Yes. They took me and made me into... this. And I still don't know why."
 			She paused, taking it all in. "Was Vitalis connected?"
@@ -30330,10 +30599,10 @@ VOLUME - Gods Among Men
 			"So... what do you feel? About you and him, I mean?"
 			She took a deep breath. "I'm not sure. I mean, like I said, I already knew about the Hoods. Hell, there was this one time he ran off while we were on a date to sort something for them... looking back, I think he was using that as a proxy for *this.* But... this is so much bigger than being part of a gang. He kills people."
 			"I killed people." Sveta shrugged. "I was meant to be a medic, but I took up a gun and killed people. They didn't call me 'Krasnaya Vdova' for nothing, dorogaya."
-			"I know..." Chloe sighed. "And I'm not even as upset as I think I should be about that. He's told me about the people he fights. I mean, one of them was Zamaldayev."
-			"He killed Zamaldayev?" Sveta gasped.
+			"I know..." Chloe sighed. "And I'm not even as upset as I think I should be about that. He's told me about the people he fights. I mean, one of them was Voronin."
+			"He killed Voronin?" Sveta gasped.
 			"Yeah. When he told me, that made me pause. I knew from what you told me how evil he was... so I knew it was justified."
-			"Bozhe moy..." Sveta stroked her chin. "So, he's saved your life and killed Zamaldayev. If you don't marry him, I will."
+			"Bozhe moy..." Sveta stroked her chin. "So, he's saved your life and killed Voronin. If you don't marry him, I will."
 			They both laughed, and Chloe leant backwards into the sofa.
 			"I'm not even mad about what he does." she began. "I'm upset that he hid it from me."
 			Sveta put her arm around her. "I understand, dorogaya. Ask yourself - do you want a relationship with him?"
@@ -30418,8 +30687,8 @@ VOLUME - Gods Among Men
 			Chloe paused, thinking hard. "That... that explains why you can regrow limbs so well. Your brain can tell your body exactly how it should look. That explains your healing, the reason you can avoid cancer... okay, think about it this way. Normal human cells replicate with instructions encoded in their DNA. But cancer cells... they're like a computer running corrupted code. Your body, though, seems to have some kind of override mechanism. It's like your brain acts as a master control program, ensuring every new cell knows exactly what it's supposed to do - and where it's supposed to go."
 			She paused, her eyes lighting up with realization.
 			"That's why your regeneration is so precise. It's not just that you heal fast; it's that your body knows how to heal perfectly, down to the cellular level. That level of control... it's almost unprecedented in biology."
-			"That also explains the *way* I heal." he noted. "When you found me after Hughes - the next morning, I still had cosmetic damage. But after Zamaldayev, my body healed the obvious stuff first, and left the functional damage to heal out of sight."
-			"Of course!" she gasped, realising. "Your subconscious knew that healing the cosmetic damage at my flat would look suspicious. Likewise, in Chechnya. Your body knew it would look suspicious if you were so hurt, so it healed the obvious stuff, but left the real damage for later."
+			"That also explains the *way* I heal." he noted. "When you found me after Hughes - the next morning, I still had cosmetic damage. But after Voronin, my body healed the obvious stuff first, and left the functional damage to heal out of sight."
+			"Of course!" she gasped, realising. "Your subconscious knew that healing the cosmetic damage at my flat would look suspicious. Likewise, in Tambov. Your body knew it would look suspicious if you were so hurt, so it healed the obvious stuff, but left the real damage for later."
 			She rubbed her chin, deep in thought. "And if it goes both ways, if... if your body can communicate with your consciousness on such a level - that's why you knew what was wrong with the flesh! You performed chemical analysis on it!"
 			Connor smirked. "Huh, having a genius biotechnologist on our team is pretty useful after all."
 			"Hah - I'm just hypothesising." Chloe shrugged. "I have an idea. When I go back to university, I'll have access to the labs. Maybe... Connor, if we could study this in a controlled environment, we could learn so much more. I'm not talking about poking and prodding you - I mean analysing your tissue samples, mapping the signalling pathways in your brain that control regeneration, even re-sequencing your DNA to compare it with baseline human genetics. We might be able to isolate the healing properties... and replicate them. Imagine what this could mean for medicine. Regrowing limbs, curing degenerative diseases--"
@@ -30706,7 +30975,7 @@ VOLUME - Gods Among Men
 			"The 'Serum' is derived from the Werewolf's blood." Naismith noted.
 			"Yes, I know - the same blood runs in both our veins." Ivan nodded. "Which is strange, as we believe that the Werewolf was created from the Serum. They must - they *must* have an original supply somewhere. One they used to make the Werewolf. According to our own studies on my blood, Super-Agents can be used to create serum, though our blood is weak and often causes minor or harmful mutations when used. The Werewolf's blood appears to be 'pure', for lack of a better term. We believe that sufficient injection of the proper serum can make one a 'purestrain' - a being that is to Agents what we are to humans. These 'Purestrains' can be used to create the proper serum." Ivan replied.
 			"That, or the Werewolf is the original source." Naismith shrugged.
-			"Nyet - the Werewolf became active after Paladin fielded its first Super-Agents." Ivan said, a flash over his eyes - a memory. For a split second, he was back in Sukhumi in 2009, fighting monster-men. He banished the memory.
+			"Nyet - the Werewolf became active after Paladin fielded its first Super-Agents." Ivan said, a flash over his eyes - a memory. For a split second, he was back in Tambov in 2009, fighting monster-men. He banished the memory.
 			"Hm." Nina replied, sceptical.
 			"Our knowledge is incomplete. Much of this is theory - hard-earned, but unproven. In truth, we are grasping at shadows, hoping the light reveals something useful. Scepticism is good. Trust nothing without verification. Hah, you'd be good in the Task Force, Nina." Ivan quipped.
 			"So, as you were saying, Mr. Sokolov." Ward interjected.
@@ -30861,6 +31130,23 @@ VOLUME - Gods Among Men
 			Nina saluted. "Ma'am!" she said, and returned to the group.
 			Ivan took out his burner phone, and called Connor.
 
+			"Wow!"
+			That was pretty much the only word Troll could form, as he walked into the massive, freshly-renovated unit.
+			"Phew... putting this up has been a fuckin' nightmare." Goblin sighed, wiping sweat from his vermilion brow.
+			"Language." Declan chided, before chuckling. "So, these... new guests we're expecting. What sort of time are we looking at? Not that I'm being a stickler for schedule, but I need to prepare for a wedding tomorrow."
+			"Mr. Dad is getting married?" Troll tilted his head.
+			He grinned. "That ship has long since sailed, my friend."
+			At that, a hulking military lorry, made of sleek black metal, pulled in just outside. Sparky hopped out, flanked by a thick slab of a Finn.
+			"Hello! My name is Mr. Niilo Karhunen." he waved. "I here to look after dogs?"
+			"Hello Mr. Niilo Karhunen!" Troll beamed, rushing up. "I name am Troll!"
+			"Ah, hello Troll!" Karhunen smiled, unfazed.
+			"Hey! My name's Sparky, by the way. I'm a friend of Connor's." the wolf yapped.
+			"Oh, good heavens. A talking dog." Declan gasped, crossing himself. "Now I really have seen it all."
+			"I get that a lot." he chuckled.
+			"Hello Mr. Sparky!" Troll smiled. "Connor told me lots about you!"
+			"Yeah, nice to meet you, mate." Goblin nodded.
+			Karhunen cleared his throat. "Alright, the dogs are getting rowdy - shall we get them in?"
+
 			"So... Gwen, meet Chloe. Chloe, Gwen."
 			"Nice to meet you properly!" Chloe smiled.
 			"Likewise!" Gwen bowed her head. "I'm... sorry about kidnapping you before. It was urgent, though."
@@ -30889,6 +31175,25 @@ VOLUME - Gods Among Men
 			"Yeah - that's a good shout." she nodded.
 			"See you later, Connor." Gwen waved.
 			Connor nodded, smiling. He headed out.
+
+			Troll giggled giddily as he handed out treats to the tail-wagging Fenrirs.
+			There was a good pack of them, now - and Sparky moved through them freely.
+			"So, you'll be handling their primary care?" Declan asked.
+			"Yes. Me and Sparky will be looking after koirat." Karhunen nodded. "They respect him. He their alpha."
+			"Troll and Goblin will be volunteering here at least twice a week." the blueskin smiled.
+			"And a human packmate of mine." Sparky yapped. "Her name's Amy. She works at the shelter on Skye Road, too. That one only has normal dogs though. I'll be their therapist - help teach them how to act around humans. They're already pretty docile thanks to the ketamine - hopefully we can wean them off of it, and fully resocialise them. We'll need to find a way to control their aggression - once they're fully stabilised, we'll move them to a proper sanctuary, so they can live their lives in peace."
+			Declan put out a careful hand, which was sniffed and licked by a former street mutt.
+			"The koirat need medicine." Karhunen smiled, taking out a duffle bag. "Ketamine and neocurare. Keeps them from being crazy and dangerous."
+			"AGH! SHIT!" Goblin gasped, as a super-Coyote bodyslammed him down.
+			"Yes, I can see they are very sane and safe." Declan snarked.
+			Goblin chuckled, as his face was whipped by frantic tongues. He got to his feet, and brushed himself off.
+			"Alright, I've finished wiring the place up, anyway. Electric locks on their cages, as well as emergency gas dispensers in case you need to drug 'em quickly."
+			"And Troll made sure they have plenty of space to run!" he beamed, showing them to a wide open garden. "Added lots of toys, too."
+			"They will be very happy." Karhunen smiled. "Much better than shithole Karelia."
+			Declan chuckled, and stroked another mutant hound.
+			He felt the thickness of its muscles - how its jaw could take off his whole arm in a single chomp.
+			And yet, its tongue flopped out from its mouth, as it enjoyed the attention.
+			"I think this will be very good for you both." he nodded. "Gets you out of the house, for one."
 
 			Ivan beckoned Connor over. "Vanguard."
 			"Verdict."
@@ -30932,7 +31237,7 @@ VOLUME - Gods Among Men
 			"Spartacus - you're on guard duty. I'm still not convinced Paladin won't send out a hit." he ordered. "Stunlocke, Whiplash - keep on patrol, but stay out of Belson in case the target's avoiding your routes. I'll stick to rooftop hopping - gliding and biking are too overt. Verdict's back from London now, so he'll report to base and find some site to recon. Jinx, work with Delta and Ratchet on the data we got from Vitalis for now."
 			"Sir, yes sir." Shannon grinned. "Good hunting, Vanguard."
 
-		The Judge Awakens
+		The Judge Awakens/Heir of the Dog
 		______________________________
 		SCENE
 			That night, Connor was sprinting, leaping from rooftop to rooftop in a patrol. While running, he heard a scream. He sprinted straight towards the source.
@@ -31354,19 +31659,19 @@ VOLUME - Gods Among Men
 			"Excellent." Ivan smiled. "Knew it would take more than that to keep him down."
 			He looked over to Sparky and scratched his ears. "Good boy." he chuckled. "Good thing we were able to move him. Would have been awful if he had to stay at the hospital."
 			Chloe looked down at Connor, and sighed. "I've... I've never seen him this badly wounded. Have you?"
-			"Not this bad, but close." Sparky whispered. "On a mission in Chechnya. Tank shell took off his left arm, and grenades left his entire intestine on the floor. But he even recovered from that after a few hours."
-			"Chechnya... Zamaldayev?"
+			"Not this bad, but close." Sparky whispered. "On a mission in Tambov. Tank shell took off his left arm, and grenades left his entire intestine on the floor. But he even recovered from that after a few hours."
+			"Tambov... Voronin?"
 			"Da - you know that monster's name?" Ivan said, surprised.
-			"Connor mentioned him. My family's nurse - she was in the Red Army during the Battle of Grozny." Chloe explained.
-			"Really? Grozny was a horror show." Ivan shuddered. "I was Divisional Commissar back then, in the VDV. Our damn *suka* of a general tried to run away, so I shot him."
+			"Connor mentioned him. My family's nurse - she was in the Red Army during the Battle of Tambov." Chloe explained.
+			"Really? Tambov was a horror show." Ivan shuddered. "I was Divisional Commissar back then, in the VDV. Our damn *suka* of a general tried to run away, so I shot him."
 			Chloe leant back, surprised. "That was you? She told me stories - about a Commissar who shot the general, and rallied the troops to victory."
 			Ivan chuckled modestly. "I was just one man. It was the whole Combined Group that won that battle. Which unit was she in, may I ask?"
 			"9th Motor Rifles, 3rd company, under general Lebedev." Chloe smiled nostalgically.
 			"Not Sergeant Popova?" Ivan gasped.
 			"You know her?" Chloe tilted her head.
-			Ivan chuckled. "Everyone at Grozny knows of Krasnaya Vdova!"
+			Ivan chuckled. "Everyone at Tambov knows of Krasnaya Vdova!"
 			Chloe smiled. "She hates that nickname, you know."
-			Ivan grinned. "Well, Zamaldayev's gone now. We can thank Connor for that."
+			Ivan grinned. "Well, Voronin's gone now. We can thank Connor for that."
 			Sparky looked up.
 			"And you, volchonok." he smiled. He hesitated, and turned to Chloe.
 			"Do you think he'll wake up soon?"
@@ -31759,7 +32064,7 @@ VOLUME - Gods Among Men
 			"It's okay." she said softly. "It makes perfect sense, too. Paradrenaline is one thing, but I've only scratched the surface of your biochemistry. It's not surprising if you have other mutated hormones, like ghrelin. And just like your endorphins counteract the paradrenaline, there must be a way to regulate your leptin to counteract any mutated ghrelin."
 			Connor let out a subdued chuckle. "Funny how my body can grow spare hearts, but can't regulate its hormones properly."
 			She stroked her chin pensively. "Bodies tend to focus on keeping you alive long enough to spread your genes - not on giving you a decent quality of life. Case in point - paradrenaline makes you almost unbeatable in a fight, but you need to either harm yourself or have me cook up some endorphins to keep you functional in peacetime."
-			Connor smiled softly, before hesitating. "One time, with the Hunger... it was in Chechnya, after a tank shell fucked me up pretty badly. With the Rage, I'll sometimes be wailing into a body well beyond the point of death, because I'm just running on instinct... that time, I tore a few chunks out of a Super-Agent before I passed out."
+			Connor smiled softly, before hesitating. "One time, with the Hunger... it was in Tambov, after a tank shell fucked me up pretty badly. With the Rage, I'll sometimes be wailing into a body well beyond the point of death, because I'm just running on instinct... that time, I tore a few chunks out of a Super-Agent before I passed out."
 			"Oh, god." she replied, before gently caressing his cheek. "That must have been horrible. I'm so sorry."
 			"I confess I indulged in psychotic cannibalism, and you're *sympathising* with me?" he asked, cocking an eyebrow.
 			Chloe grinned. "Well, I don't want to upset you - you might eat me."
@@ -32056,11 +32361,11 @@ VOLUME - Gods Among Men
 			At that, Connor came back in.
 			"Okay, I've spoken with Ivan. Gotta meet up with him this evening."
 			"Why? What for?" Chloe asked, eyebrow raised.
-			"You remember me telling you about the humans I went after? Hattab, Hughes, Murillo, Zamaldayev..."
+			"You remember me telling you about the humans I went after? Hattab, Hughes, Murillo, Voronin..."
 			She nodded.
 			"Well..." Connor continued. "Ivan's the one who sent me after them. Sure, they were scum who needed to be taken down, but there was a second benefit too - there were bounties on their heads. Taking them out meant we had favours to cash in, with big players out there."
 			"So... hitman jobs?" Bea asked, surprised.
-			"In a way." Connor shrugged. "But Ivan only ever gets me contracted against those who deserve it. I mean, Hughes and Zamaldayev were straight-up part of the Optimates anyway. Anyway, Ivan's gonna find someone connected to them with a price on their head, and in exchange, I'll get you a full pardon."
+			"In a way." Connor shrugged. "But Ivan only ever gets me contracted against those who deserve it. I mean, Hughes and Voronin were straight-up part of the Optimates anyway. Anyway, Ivan's gonna find someone connected to them with a price on their head, and in exchange, I'll get you a full pardon."
 			"You're gonna kill someone for my freedom?"
 			"I'm going to kill someone who's part of a corporate-fascist plot to make super-soldiers, and as a side-benefit, you'll walk free." Connor retorted.
 			"You... how do you talk about killing so casually?" Bea asked, her face pale.
@@ -32657,9 +32962,9 @@ VOLUME - Gods Among Men
 			"Morning, Connor!" Sparky smiled. "I think Molly needs toilet."
 			Connor smiled back, and let both dogs out. Sparky rolled in the snow.
 			"Ahh, I love it." he cheered. "It's like ice cream is falling from the sky."
-			Connor chuckled, endeared. "It's a lot more than usual, too. Haven't seen this much snow since the op in Chechnya."
-			"It's way better like this. Having a tank shooting at you is very distracting." Sparky nodded, making the closest thing a wolf could make to a snow-angel.
-			Connor grinned, and took a deep breath through his nose, letting the cold air fill his lungs. Then, he felt a pair of arms wrap around him.
+			Connor chuckled, endeared. "It's a lot more than usual, too. Haven't seen this much snow since the op in Tambov. Even the Winter Faire wasn't this pretty."
+			"It's way better like this. Having a tank shooting at you is very distracting." Sparky nodded, making the closest thing a wolf could make to a snow-angel. "Karelia was cool too, but I was focused on the dogs."
+			"So was I." Connor grinned, and took a deep breath through his nose, letting the cold air fill his lungs. Then, he felt a pair of arms wrap around him.
 			He turned around, and saw Chloe, wrapped up in a onesie. She hugged him properly. He melted into the embrace.
 			"Morning." she said, half asleep.
 			"Good morning." he replied, smiling warmly. He kissed her forehead, and she nuzzled into his chest.
@@ -34101,7 +34406,7 @@ VOLUME - Age of Heroes
 			He was in good condition, for a man who'd broken his neck, and everything below it. He forced his head to let out a grunting noise.
 			Sveta came in, and gasped, rushing over and taking out the feeding tube.
 			"Commissar?" she asked.
-			"Oh, chyort..." he groaned. "[I'm back in fucking Grozny.]"
+			"Oh, chyort..." he groaned. "[I'm back in fucking Tambov.]"
 			She let out a chuckle. "[Things were simpler back then, eh? Only one mutant to worry about. How are you feeling?]"
 			"[Like shit.]" he coughed.
 			"[Go back to sleep, Commissar.]" she smiled softly. "[Get some rest.]"
@@ -34837,7 +35142,7 @@ VOLUME - Age of Heroes
 			"Well, well - new hire?" he chuckled.
 			"Hi." Trey waved awkwardly.
 			"Oh yeah - this is DCI Naismith - codename Nightstick. Don't worry about the veins, he's on our side." Connor smiled. "Nightstick, this is... um... we haven't got a codename for him yet."
-			"My callsign was Wrench." Trey shrugged.
+			"My callsign was Ratchet." Trey shrugged.
 			"Actually, tradition states that superheroes have to go by Grom until you get your own codename." Connor grinned. "I had to, as well."
 			"Nice one." Naismith chuckled. He waited until the other officers had left, before leaning in conspiratorially.
 			"Um... we know who you are. Connor."
@@ -35454,14 +35759,17 @@ VOLUME - Age of Heroes
 			"I'm sorry. It wasn't my call." Ivan begged. "I told them this was a bad idea."
 			"I went after Murillo because he was using serum. I threatened OMEGA because they *thought* about using it. I threatened Bevan just to make it clear Section Zero *couldn't* use it. Do I need to start thinking about Task Force N?"
 			"We're fighting a war, Connor. We need all the power we can--"
-			"I trusted you, Ivan. I trusted you, and you let me down!"
+			"I trusted you, Ivan. I trusted you, and you let me down! You know, when I asked what happened to the Judge, you lied to me. And I didn't check, because you were my brother in arms! You know what, I'm gonna have to, now. 'Trust, but Verify' - that's what you KGB spooks like to say, isn't it? Heh... nah, just verify."
 			Ivan looked away, ashamed.
-			Connor sighed. "What is this place, exactly?"
+			Connor sighed. "What is this place, exactly? The kennel's shut down - this is the black hole Voronin wound up in, right?"
 			"Officially, it's a decommissioning site for chemical weapons seized from rebel forces." Ivan began. "Unofficially, it's where we experiment on superhumans."
 			"It reminds me of where I grew up." Sparky noted. "Are there any animals here?"
-			Ivan shook his head.
-			"No, volchonok. I promise, we're not doing anything like what happened to you."
-			"You promised the Judge was dead, too." Sparky replied, his top lip curling.
+			Ivan shook his head. "No, volchonok. I promise, we're not doing anything like what happened to you."
+			"You promised the Judge was dead, too." Sparky replied, his top lip curling. "Did you guys ever hurt the Fenrirs?"
+			Ivan crouched down, and gripped Sparky's paw.
+			"Sparky, I swear. We never hurt them. If I found out someone here *did,* I'd kill them."
+			Sparky sighed, nodding. "He's telling the truth."
+			Connor looked away, folding his arms.
 			Bevan walked over. "I hope the Task Force has learned their lesson."
 			"Yes, sir." Ivan nodded. "You can tell your people this won't happen again."
 			"Good." Bevan sighed. "Anyway... Chloe has just finished catching up on your research notes. Thank God she's fluent in Russian."
@@ -35553,7 +35861,7 @@ VOLUME - Age of Heroes
 			Morozov summoned Chloe, and led both to another wing of the facility. Yellow barrels filled this room.
 			"Nerve gas. Chlorine. Sedatives. Irritants. Blood toxins. Cyanide. Hallucinogens. Neocurare."
 			"Chemical weapons?!" Bevan gasped.
-			"Unconventional weapons for unconventional warfare." Morozov shrugged. "Mostly seized from Chechnya. That's our cover."
+			"Unconventional weapons for unconventional warfare." Morozov shrugged. "Mostly seized from Tambov. That's our cover."
 			"You want to gas them? That'll kill our operatives, too!" Bevan said, disgusted.
 			Chloe stroked her chin. "Bevan's right. At best, it'll incapacitate them, while the Commandant - still fighting-fit - can either finish them off, or escape."
 			"But if they manage to wound him?" Morozov pressed.
@@ -35621,7 +35929,7 @@ VOLUME - Age of Heroes
 			"How about our team?" Bevan finally asked.
 			"Wounded. Clinging on." Ivan replied. "I'm almost out of ammo."
 			"Ivan--uh, Verdict - save your shots." Chloe cut in. "I've got a plan, and it needs your bullets."
-			"Derrington is right." Morozov agreed. "Maintain obs, but do not engage. Keep us in the loop on the fight."
+			"Delta is right." Morozov agreed. "Maintain obs, but do not engage. Keep us in the loop on the fight."
 			"Prinyal." Ivan nodded, observing the battle from his scope.
 
 			"DIE, ABOMINATION!" the Judge screamed. Their swords were shattered now - replaced with morphed claws. The Commandant had likewise opted for wrist-blades. Each monster took out chunks of the other.
@@ -35641,7 +35949,7 @@ VOLUME - Age of Heroes
 			"Chloe..." Bevan began.
 			"Major, the man I love is out there. As are two of my best friends. And they could all die if I don't do this." she cut in.
 			He smiled softly, before handing her a rifle.
-			"Godspeed, Miss Derrington. Come back safe."
+			"Godspeed, Agent Delta. Come back safe."
 
 			The Commandant howled, gripping his arm-stump. His eyes flashed a bright red, the fury cutting through the xeno-endorphins.
 			At this, the three Werewolves rose. Catching their breaths, they injected each other with Paradrenaline, and charged to meet the monster.

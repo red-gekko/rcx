@@ -176,10 +176,10 @@ Chloe smiled faintly.
 "So... what do you feel? About you and him, I mean?"
 She took a deep breath. "I'm not sure. I mean, like I said, I already knew about the Hoods. Hell, there was this one time he ran off while we were on a date to sort something for them... looking back, I think he was using that as a proxy for *this.* But... this is so much bigger than being part of a gang. He kills people."
 "I killed people." Sveta shrugged. "I was meant to be a medic, but I took up a gun and killed people. They didn't call me 'Krasnaya Vdova' for nothing, dorogaya."
-"I know..." Chloe sighed. "And I'm not even as upset as I think I should be about that. He's told me about the people he fights. I mean, one of them was Zamaldayev."
-"He killed Zamaldayev?" Sveta gasped.
+"I know..." Chloe sighed. "And I'm not even as upset as I think I should be about that. He's told me about the people he fights. I mean, one of them was Voronin."
+"He killed Voronin?" Sveta gasped.
 "Yeah. When he told me, that made me pause. I knew from what you told me how evil he was... so I knew it was justified."
-"Bozhe moy..." Sveta stroked her chin. "So, he's saved your life and killed Zamaldayev. If you don't marry him, I will."
+"Bozhe moy..." Sveta stroked her chin. "So, he's saved your life and killed Voronin. If you don't marry him, I will."
 They both laughed, and Chloe leant backwards into the sofa.
 "I'm not even mad about what he does." she began. "I'm upset that he hid it from me."
 Sveta put her arm around her. "I understand, dorogaya. Ask yourself - do you want a relationship with him?"
@@ -261,8 +261,8 @@ He stifled a laugh. "Well, that too. But mainly, I figured out something. That f
 Chloe paused, thinking hard. "That... that explains why you can regrow limbs so well. Your brain can tell your body exactly how it should look. That explains your healing, the reason you can avoid cancer... okay, think about it this way. Normal human cells replicate with instructions encoded in their DNA. But cancer cells... they're like a computer running corrupted code. Your body, though, seems to have some kind of override mechanism. It's like your brain acts as a master control program, ensuring every new cell knows exactly what it's supposed to do - and where it's supposed to go."
 She paused, her eyes lighting up with realization.
 "That's why your regeneration is so precise. It's not just that you heal fast; it's that your body knows how to heal perfectly, down to the cellular level. That level of control... it's almost unprecedented in biology."
-"That also explains the *way* I heal." he noted. "When you found me after Hughes - the next morning, I still had cosmetic damage. But after Zamaldayev, my body healed the obvious stuff first, and left the functional damage to heal out of sight."
-"Of course!" she gasped, realising. "Your subconscious knew that healing the cosmetic damage at my flat would look suspicious. Likewise, in Chechnya. Your body knew it would look suspicious if you were so hurt, so it healed the obvious stuff, but left the real damage for later."
+"That also explains the *way* I heal." he noted. "When you found me after Hughes - the next morning, I still had cosmetic damage. But after Voronin, my body healed the obvious stuff first, and left the functional damage to heal out of sight."
+"Of course!" she gasped, realising. "Your subconscious knew that healing the cosmetic damage at my flat would look suspicious. Likewise, in Tambov. Your body knew it would look suspicious if you were so hurt, so it healed the obvious stuff, but left the real damage for later."
 She rubbed her chin, deep in thought. "And if it goes both ways, if... if your body can communicate with your consciousness on such a level - that's why you knew what was wrong with the flesh! You performed chemical analysis on it!"
 Connor smirked. "Huh, having a genius biotechnologist on our team is pretty useful after all."
 "Hah - I'm just hypothesising." Chloe shrugged. "I have an idea. When I go back to university, I'll have access to the labs. Maybe... Connor, if we could study this in a controlled environment, we could learn so much more. I'm not talking about poking and prodding you - I mean analysing your tissue samples, mapping the signalling pathways in your brain that control regeneration, even re-sequencing your DNA to compare it with baseline human genetics. We might be able to isolate the healing properties... and replicate them. Imagine what this could mean for medicine. Regrowing limbs, curing degenerative diseases--"

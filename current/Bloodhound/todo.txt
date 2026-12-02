@@ -13,7 +13,16 @@ consider splitting up some larger episodes - if the result would be too small, t
 
 make certain all scenes and episodes have strong openers. episode ending should slap too
 
-removed danny and mary, makes it easier to integrate troll and gobbo
+make troll green - see below
+
+
+for fenrir shelter, have scenes where sparky and amy are working in it in Broken Hearts and Bones, trying to forget the pain of connor's near-death
+	also, have it show up in vol 3; amy mentions she's working in it while sparky recovers, and the fenrirs can tell something's not right with him not there
+
+troll and gobbo should be here too; have them apologise to connor for not doing something to help during battle of belson. connor notes that junior would've killed them; meanwhile, he introduces them to the rest of the gang
+
+
+
 
 
 during getting closer fight, have connor pin chloe down, and she starts panicking; he pulls back but she calms herself and asks him to do it again; he shows her how to break out (headbut, then twist, then keep headbutting from a position of strength) - she does this, then thanks him and smiles.
@@ -44,6 +53,10 @@ write in connor walking in on amy and another girl at some point, ideally chriss
 
 
 HAVE THIS HAPPEN AT THE START OF FAILURE - CONNOR WINGMANS FOR HIM, THEN LATER FEELS LIKE HE WAS RESPONSIBLE FOR TREY GETTING ATTACKED
+consider gav getting abducted too - causing him to move back in with his parents. he asks trey to come with him, pointing out the city isn't safe for people like them - trey says he can't, as his people are here. this also encourages trey to get back into fighting and rejoin the Hoods
+	later, connor and trey are talking; trey notes that gav asked him to leave with him. connor points out they only just met, and trey snarks "we're not a pair of emotionally repressed Catholics. Queer love is a little more fast-paced" "hey, *we're* the ones who have to get married first"
+
+they get back to gav's flat, but get jumped when they leave
 
 also, have trey get off with a man at least once - maybe change one of the pickup/wingman moments
 or, have another wingman moment - this time, with the twink we imagined. connor spots gav (gav short for gatherer, because his name's hunter but he's vegan) and tells trey to approach, but trey gets shy. connor then explains to the gang that wingmanning for men is way easier - with women there's a level of acting to it in order to sell the bit, whereas with men... he rises and demonstrates by saying outright "hey, how's it going? i don't mean to assume, but my mate over there, the one with the dreadlock undercut - he thinks you're cute. do you mind if i get him to buy you a drink?"
@@ -86,6 +99,21 @@ scene where shannon is chatting with connor
 	he grins, and heads off
 
 
+
+make an episode in vol 3, where riverside and the showstoppers go to Alaska to investigate the origins of gob and troll
+	Oh, reminder - in Bloodhound, Alaska stayed Russian until Red October, where they became an American puppet monarchy
+	move their origin to alaska
+	turns out, they were part of a insane plot to create a "genetic labourer;" they are the blueprints for either end of a spectrum of vat-grown workers; their green skin is to make them easier to dehumanise, while an individual workers' mixture determines their caste - more Goblin DNA would make them smaller, lither, and smarter; while more Troll DNA would make them bigger, stronger, and slower. This design is also intentional - they want the smartest to be physically easy to overpower; while the strongest must be docile. A 50/50 looks similar to an orc.
+	The project was shelved in 1989, but one of its results, a 50/50 hybrid, survived and later received Optimate support to restart the project. He is now known as "Veles" after the Slavic underworld god, and seeks to carve out an Orcish state in Alaska (the Optimates, for their part, are secretly financing the Orcs with the hope that the resulting crisis would foster paranoia and xenophobia among humanity, before they destroy the orcs and re-enslave them - once Veles learns of this, he turns on them of course)
+	Naturally, Troll and Goblin are at first revered by Veles as the progenitors of their race, but quickly come to conflict when they try to stop him from his revolt - pointing out that he has no right to just seize land from other people. Veles counters that he would agree, but they are a tiny race - only the three, and less than a hundred tribesmates who survived gestation - they need to take drastic action if they want to ensure the survival of their species.
+	the crisis is eventually resolved with Veles being defeated; with the optimate plot exposed, connor offers the orcish race a home in Drackhill; he notes that the Calderfolk have already begun to integrate, so what's a hundred greenskins? The orcs settle in with the ex-Fenrirs, making camp in a new settlement on the Calder, just below Dunmere Dam. The crude gestators they were using are improved by chloe and shannon (as well as goblin) under the Judge's instructions, creating a more reliable gestational process (oh, all greenskins are sterile due to their engineering. the ratio of goblin to troll is carefully chosen in the lab; their genetics are what make them compatible with orc-serum; and then controlling the mixture is the important part. on a genetic level, all greenskins are identical)
+
+	Orc types:
+		Troll - hulking
+		Ogre - large
+		Orc - well-built
+		Hobgoblin - lithe
+		Goblin - small
 
 
 

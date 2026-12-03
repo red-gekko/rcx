@@ -13,7 +13,13 @@ consider splitting up some larger episodes - if the result would be too small, t
 
 make certain all scenes and episodes have strong openers. episode ending should slap too
 
-make troll green - see below
+
+don't forget - alaska is ruled by the romanovs. that probably matters for chloe
+
+consider deleting victor - maybe, have him still be her twin, but he died in childhood
+
+
+
 
 
 for fenrir shelter, have scenes where sparky and amy are working in it in Broken Hearts and Bones, trying to forget the pain of connor's near-death
@@ -919,6 +925,7 @@ todo for book 3:
 
 
 after trey meets alisair (platinum twink), have this exchange (currently copied from valentines)
+	since the timeline has been altered, have this be talking about shannon instead
 		"I went overboard last night, though." Trey began.
 	"You go overboard every night." Connor grinned. "I mean, you found a way to brew something so intoxicating, it got past our liver."
 	"I know! I'm a genius." Trey beamed. "Anyway, long story short, I woke up in some couple's bed."
@@ -934,6 +941,28 @@ after trey meets alisair (platinum twink), have this exchange (currently copied 
 	"Well..." Trey grinned. "I can assure you, despite being drunk *for us,* *and* being someone with our 'condition,' there's nothing to worry about."
 	"You didn't hurt her when she was tickling you." Sparky noted.
 	"That's an excellent point." Connor nodded.
+
+
+Lizard Girl
+	Starts with a Very Special Episode; a kid-friendly make-a-wish storyline where a little girl, Ellie Saunders, wishes to be the Werewolf's sidekick for a day/night.
+	she has leukemia
+	she's 11
+	lizard girl gadgets
+		glidewings based off of flying dragons
+		foam that hardens into armour (based off of the coagulator), called "Cataphractus Shell", based off of Armadillo Lizards
+		A noxious gas spraygun, called "Gila Venom"
+		of course, Chameleon Cloaking
+One idea we had was for a kid with some chronic condition write a fan mail to the hero, asking to be his sidekick for a night. The idea was that the night would go well, fighting obviously-staged crooks, before a bunch of supervillains from the hero's rogues gallery show up and poison him (certain toxins can take out his powers); they are both held captive, but she's able to sneak out, dodging sentries and then stealing a power armour suit, using it to beat the bad guys. Later on, once she returns home gushing about the great time she had, the hero covertly meets up with the villains, paying them for their part in the night; the villains, of course, were in on it, and indeed this was part of their community service (obviously, he picked villains who weren't monstrous)
+
+	One other idea i thought was cute; she calls herself Lizard Girl in her superhero persona, sketching a bunch of reptile-themed gadgets (Armadillo Lizard armour, Flying Dragon glider, Chameleon Cloaking, the Komodo Harness that increases her strength, and a sedative gas gun called the "Gila Gun")
+Anyway, I'm thinking the heroes design a mock costume for her with no gadgets, but when she shows herself to be surprisingly competent in the fake scenario (one villain later complains that she actually hurt him, and he can't even get mad, noting "I'm a crook, I'm not an asshole. I'm not gonna be the guy who has a go at a cancer kid, that's messed up even for me"), however, they decide to design her Lizard Girl costume for real, with those gadgets included.
+Oh, worth noting - the team is studying the hero's healing factor as a potential means to cure cancer (as in, his healing factor logically should give him cancer with how fast it works, so they're looking into what stops that from happening as a potential cure) - so maybe rather than a random make-a-wish kid, she's volunteered for human trials of the medicine? They could even say that because she's considered EOL by the medics, she was selected by the hospital for human trials as she had nothing to lose; hence why the hero decides to take her out as Lizard Girl.
+Anyway, long-term i'm thinking she doesn't become a sidekick (the heroes would be VERY uncomfortable with having children fighting villains, especially since the non-murderous ones above are the exception by FAR), but more like a tagalong to the gang and a trainee - she later becomes founder of Riverside Youth
+
+
+
+
+
 
 
 for post-Oliver's funeral - have Chloe feeling pent up
@@ -1400,7 +1429,7 @@ All volumes:
 			Focused on Trey's own arc trying to fill Connor's shoes in an increasingly unstable world. Culminates with the Angola War, where Trey and Bea team up to take out the South African government
 
 		Riverside Youth
-			Focused on the young heroes (Autokine, Envoy, Sentinel, later Mal/Changeling, and Bug Boy)
+			Focused on the young heroes (Autokine, Envoy, Sentinel, later Mal/Changeling, Druid, Lizard Girl, and Bug Boy)
 				some notes: add a team pet called "Spike", a 'Korlox'; an alien species of reptillian rhinobear with venomous spines. Spike isn't sapient, but is very intelligent for his species, with Thrax saying that typical Korloxes "have only three brain cells - one for eating, one for killing, and one for copulation"
 
 	Volume 4: Time of Monsters

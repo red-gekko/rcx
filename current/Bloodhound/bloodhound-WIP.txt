@@ -7187,14 +7187,18 @@ VOLUME - Wolves Among Sheep
 		______________________________
 		SCENE
 			"I don't... I don't know how you do it." Amy slurred, gesturing at Connor - awestruck at his sobriety.
-			Connor laughed, before looking around. "Where's Trey?" he asked.
-			At that, they spotted him - waving at them as he entered a taxi, along with what looked like a married couple.
-			"Looks like he's been selected." Amy laughed. "Right, I'm getting a taxi too - all alone."
-			"Womp womp." Connor heckled, waving goodbye to his sister.
-			"Selected? For what?" asked Chloe, innocently.
-			Connor grinned. "The less said about it, the better."
-			She paused, before giggling. "Are you gonna get a taxi?" she asked.
-			"Nah, I doubt they'll let Sparky in." Connor gestured, as Sparky yawned tiredly. "We'll walk back to mine."
+			"It's all about pacing, idiot." he jeered, leaning back.
+			Amy laughed. "Right, I'm getting a taxi - all alone."
+			"Womp womp." Connor heckled. "Where's Trey?"
+			"Ughhh..." he groaned, as he came out from the toilets. "I'd give it five hours if I were you..."
+			"Did you spew?" Connor giggled. "Fuckin' lightweight. Anyway, Amy's getting a taxi."
+			"Oh, cool, me too." Trey nodded. "I can crash round yours tonight, right?"
+			"Throw up anywhere except the bathroom or Connor's bedroom, and I will castrate you." Amy hissed. "Throw up in his bed, and I'll pay you twenty quid."
+			"Thirty."
+			"Done."
+			"Pricks." Connor grinned. "Chloe? You need a lift home?"
+			"Are you not gonna get a taxi?" she asked.
+			"Nah, I doubt they'll let Sparky in." he gestured, as Sparky yawned tiredly. "We'll walk back to mine."
 			"Fair enough. Mind if I walk with you? The fresh air sobers me up." Chloe asked, smiling shyly. "I'll walk back to mine after."
 			Connor shuffled slightly. "You live down in Caldermouth, right?"
 			"That's the one." she nodded.
@@ -7202,6 +7206,8 @@ VOLUME - Wolves Among Sheep
 			"Is it that bad?" Chloe asked, surprised.
 			Connor shuffled again, and gritted his teeth. "If you wanna walk, Sparky and I can walk you to yours? I know the shortcuts and safe spots."
 			Chloe pondered for a split second, then smiled. "Yeah, that'd be nice."
+			"Have a nice, romantic evening walk, lovebirds!" Amy cheered.
+			Both blushed, as her and Trey got into the taxi.
 
 			"...and at that point, security kicked us out." Connor chuckled, finishing an anecdote.
 			"Damn." Chloe grinned. "So by your standards, tonight was a quiet, chilled one?"
@@ -7359,10 +7365,10 @@ VOLUME - Wolves Among Sheep
 			"It's okay... I'll take a hug." Connor smiled. They embraced, and continued drinking.
 
 			"What was it like for you, growing up?" he asked, pouring himself another drink.
-			Chloe shrugged. "Honestly, I can't complain too much. We always had money, good schools, all that. My twin brother Victor was always my mum's favourite, though. Dad preferred me."
-			"You're a twin?" Connor tilted his head. "That's pretty cool."
-			"You'd think." she sighed, taking a sip of her drink.
-			"I'm guessing family is a tricky subject for you?" he tilted his head softly.
+			Chloe shrugged. "Honestly, I can't complain too much. We always had money, good schools, all that. I had my mum, my dad, my..."
+			"Your..." he tilted his head.
+			"N-no, nothing." she quickly shook hers, before clearing her throat.
+			"I'm guessing family is a tricky subject for you?" he asked softly.
 			She sighed again - deeper, this time. "Well, being who we are... it's not like it is on TV."
 			"TV?" he cocked an eyebrow. "Is your family famous, or something?"
 			She let out an incredulous chuckle. "I... part of me wants to stop the conversation here, I mean... you've never heard of us?"
@@ -7371,19 +7377,17 @@ VOLUME - Wolves Among Sheep
 			"Of course." he cut in. "If it's too difficult to talk about--"
 			"It's okay." she smiled softly. "It's not that, it's just... I like getting to be Chloe, down here."
 			He nodded. "If you wanna talk about growing up, you can - you can just leave out the details, if you like."
-			She bowed her head gratefully, and took a breath. "Well, my mum's a Rom--um, I mean, she's from an old Russian family - but they moved here not long after the revolution. Victor was the perfect child in her eyes."
-			Connor tilted his head slightly. "And you weren't?"
-			"Not exactly. I was always the embarrassing one."
-			"How come?"
+			She bowed her head gratefully, and took a breath. "Well, my mum's a Rom--um, I mean, she's from an old Russian family - but they moved here not long after the revolution. My dad's from a posh family too, so... yeah. There were a lot of... expectations, growing up. Expectations that I didn't always meet."
+			Connor tilted his head slightly. "How so?"
 			She hesitated briefly. "Because I was disabled, mostly."
 			Connor nodded slowly, letting her continue at her own pace.
-			"Dad balanced it out." she admitted. "He coddled me, a bit. Which I guess is better than open resentment."
+			"Mum always looked down on me for it. Dad balanced it out." she admitted. "He coddled me, a bit. Which I guess is better than open resentment."
 			Connor was quiet for a moment before speaking carefully.
 			"You don't have to say, but... what disabilities do you have?"
 			She took a breath. "I have a condition called Volkov Syndrome. It's a mitochondrial disorder. It gives me epilepsy, diabetes as you guessed earlier, and partial hearing loss."
 			She brushed her hair back to show her hearing aids, and smirked. "In the olden days, they'd have just called me 'sickly.'"
 			Connor nodded sympathetically. "Does it get in the way much?"
-			"I mean, sure, it's frustrating sometimes." she nodded. "Like when I have to lip-read if my hearing aids are playing up, or I have to stop mid-run to check my sugar levels - but I've learned to work around it. I'm lucky, really. All my conditions are corrected with treatments."
+			"I mean, sure, it's frustrating sometimes." she nodded. "Like when I have to lip-read if my hearing aids are playing up, or I have to stop mid-activity to check my sugar levels - but I've learned to work around it. I'm lucky, really. All my conditions are corrected with treatments."
 			She chuckled, and looked down at her drink. "Realistically, I'm not supposed to drink much alcohol, what with the medication. But I'm fine."
 			"Do you get many seizures?" he asked.
 			She paused. "Not the TV kind. I haven't had a full convulsive one for nearly a year now. My seizures are mainly focal - so, I might see something in the corner of my eye, or get a tingling feeling, or deja vu."
@@ -10115,7 +10119,7 @@ VOLUME - Wolves Among Sheep
 		Amy learns the truth
 		______________________________
 		SCENE
-			Naismith and Nina stood in the office of Chief Constable Ronald Dorsey.
+			Morning finally came. Naismith and Nina stood in the office of Chief Constable Ronald Dorsey. Boath were wearing more bandages and medical dressings than they were clothes.
 			"DNA analysis on the hand has come back, sir. It's... enigmatic, to say the least." Naismith opened.
 			"What do you mean, Naismith?"
 			"Well, sir... according to the FIs..." he began.
@@ -10136,7 +10140,7 @@ VOLUME - Wolves Among Sheep
 			"Cut the bullshit." Naismith snapped. "Those weren't Skinners. Who the hell was our source on this?"
 			"Watch your tone, *DI* Naismith." the Chief Constable spat. "Show some fucking respect."
 			"Who was our source?"
-			"That's confidential, as well you know." Dorsey said, his lip curling. "Now, unless you have anything else, you should get back to work. Unless you'd like to take some medical leave?"
+			"That's confidential, as well you know." Dorsey said, his lip curling. "Now, you should get back to work. Unless you'd like to take some medical leave?"
 			"No, sir." he scowled, walking away.
 
 			As soon as his subordinates were out of earshot, Dorsey made a phone call.
@@ -10215,9 +10219,9 @@ VOLUME - Wolves Among Sheep
 			"Yes! Yes I do!" Sparky barked again.
 			"Do you wanna go walkies?!" Connor finally grinned.
 
-			The Commandant sat in his office, taking a sip of water. His hands shook slightly, as his visitor came in.
+			The Commandant sat in his office, taking a sip of water. His hands shook slightly, as he felt a chill run down his spine. The lights flickered, and--there. His visitor.
 			"Lord Oxford." he nodded.
-			"Oh, George..." Oxford began, in tranquil fury. His eyes were glowing violet, and he cast no shadow as he hovered a hair's breadth off the floor. "You *have* made an error, haven't you?"
+			"Oh, George..." Oxford began, in tranquil fury. His eyes were glowing violet, and he cast no shadow as he hovered a hair's breadth off the floor. He took a step towards him, his shape distorting slightly on the approach. "You *have* made an error, haven't you?"
 			"S-sir, it's under control."
 			"Is it? It certainly doesn't seem that way. I thought I made myself clear, George." Oxford scowled. "Your purpose was to kill him *quietly.*"
 			"For killing one of us, that *is* quiet, sir." the Commandant began. "The data we collected in the attack will also be invaluable to future operations."
@@ -13015,7 +13019,7 @@ VOLUME - Wolves Among Sheep
 			"It's clear that the violence is unacceptable." Ward nodded. "However, the police investigation has failed precisely because the PCC and the Chief Constable have refused to investigate the so-called Skinner gangs. It's not just the Werewolf that needs to be stopped - but the wider conspiracy he is clearly entangled with."
 			Connor nodded, smirking slightly. He made a mental note to include Norris as a suspect.
 
-			The debate ended in an official 'tie', but Ward had clearly emerged the victor. Bea was grinning wildly.
+			The debate ended in an official 'tie', but Ward had clearly emerged the winner. Bea was grinning wildly.
 			"Anyway... thanks for putting up with me there." she said shyly.
 			"Bea, I'm mates with Connor. Compared to his rants about the 'British Bastards,' this was tame." Trey quipped, chuckling.
 			"Feck yous." Connor snarked back.
@@ -18221,10 +18225,9 @@ VOLUME - Wolves Among Sheep
 			"Alright?" she asked.
 			"Fine." Connor nodded, clearing his throat. "Went down wrong."
 			"I should've warned you, I'm sorry." Bea sighed. "Charlie got his last week, but because he's in uni, he was exempt."
-			"I imagine Victor got the same." Chloe added. "I'm so sorry, Trey."
-			"Didn't you get one?" Bea asked Connor.
-			"Irish are exempt." Connor nodded. "Making us wear the uniforms of the men who killed our people, and fire a gun under the flag that flew over our ashes... that's evil, even for the Brits. Besides, the last thing they want is a large proportion of Irishmen having military training."
-			"That's fair." Chloe shrugged. "Anyway... how do we fix this?"
+			"Didn't you get one?" Chloe asked Connor.
+			"Irish are exempt." he nodded. "Making us wear the uniforms of the men who killed our people, and fire a gun under the flag that flew over our ashes... that's evil, even for the Brits. Besides, the last thing they want is a large proportion of Irishmen having military training."
+			"That's fair." she shrugged. "Anyway... how do we fix this?"
 			Trey looked at her, and sighed. "I don't know. I might just have to grit and bear it."
 			Shannon hesitated, but chimed in. "Business owners are exempt, right?"
 			"It's not that simple..." Bea began. "You've gotta own a business that makes an annual revenue of at least £15,000. You can't just sign up a new business to duck it."
@@ -18705,33 +18708,30 @@ VOLUME - Wolves Among Sheep
 			"When they first discovered it in the 80s, there was a big scare in the Narodnyy komiss--Apologies." she cleared her throat. "In the Ministry of Health. There was a big push to get everyone tested. That's why we know about the carrier/active distinction."
 			William raised his eyebrows, impressed. "Well then, I'll defer to your authority on the matter." he chuckled. "His is elder-onset, anyway. As you'll know from the medicine plan, it mainly manifests as endocrine and orthopaedic. My daughter has Congenital VS. She's good at looking after herself, though." he smiled proudly.
 			Sveta bowed her head respectfully. "What are her symptoms, if you don't mind my asking?"
-			"Mainly neurological. Epilepsy, partial deafness, short-sightedness... and a very strong stutter. And of course, the standard diabetes." he replied. "Anyway, my wife is currently away on business." he said, somewhat bitterly. "My children are in their rooms. Shall we?"
+			"Mainly neurological. Epilepsy, partial deafness, short-sightedness... and a very strong stutter. And of course, the standard diabetes." he replied. "Anyway, my wife is currently away on, um, business." he said, somewhat bitterly. "Shall we?"
 			Sveta nodded, and the two headed upstairs.
-			"This is my son's room." William began. He knocked on the door. "Victor!" he called.
-			Victor - a skinny boy of 12 years - opened the door. He sighed.
-			Sveta smiled softly. Her little Alexei would've been around the same age.
-			"What do you want?" he asked.
-			"Victor, this is Svetlana. She'll be grandad's nurse. Svetlana, this is Victor." William sighed.
-			"Pleasure to meet you, Victor. How are you today?" she asked, holding out her hand.
-			"What? Do-you-speak-English?" Victor mockingly chimed.
-			"VICTOR!" William hissed. "Go to your room!"
-			"I am in my room." Victor snarked.
-			"Then stay in it!" William snapped. Victor slammed his door, and William rubbed his temples.
-			"I am so, so sorry... he's not normally like this, I swear."
-			Sveta chuckled. "It's okay. My son was just as sarcastic."
+			She spotted one room - the door looked sealed shut. William winced as they passed it. It still hurt, after all.
+			"This is my daughter's room." William began, before knocking on the door. "Chloe!" he called out.
+			Silence. Another knock.
+			"Chloe?"
+			His heart began pounding, as he burst in.
+			"Chloe? Where are you?"
+			Sveta came up to him carefully. "Is something wrong?"
+			He took a deep breath. "No, she's... she's probably just downstairs. She's very shy."
+			Sveta chuckled warmly. "It's okay. My son was just the same."
 			William smirked, reassured. "How old is he? Are you able to work overnight at all?"
 			She took a deep breath - almost pained. "Um--It's not a problem, I... I can work whenever."
-			He felt his phone buzz.
-			"Ah, apologies - I have to take this." he said, rushing down the stairs.
-			Sveta exhaled, and smiled. She looked over, and saw Chloe standing timidly in her doorway. She was 12 years old. Her freckles were even more prominent than the present day, and her face was still unscarred. She nervously held her elbows.
+			He felt his phone buzz. "Ah, apologies - I have to take this." he said, rushing down the stairs.
+			Sveta exhaled, and smiled. She looked over, and saw Chloe standing timidly in the hallway. She was 12 years old. Her freckles were even more prominent than the present day, and her face was still unscarred. She nervously held her elbows.
+			Sveta smiled softly. Her little Alexei would've been around the same age.
 			"Good morning! My name is Sveta. What's yours?" she asked, kneeling down to her level.
 			"I--I'm C-Chloe." she smiled shyly.
 			"Lovely to meet you, Chloe. How are you today?"
-			"I-I'm o-ok-okay." she stammered, blinking as she got the words out.
-			"Are you doing anything interesting?" Sveta asked.
-			"N-no. J-just h-homework."
-			"Can I see?" Sveta asked. She cracked a cheeky grin. "I'm new here. I bet your school teaches you things I have no idea about!"
-			Chloe smiled, and opened the door, revealing her homework.
+			"I-I'm o-ok-okay." she stammered, blinking as she got the words out. "Did my d-dad need me?"
+			"Oh, he just wanted to introduce us." Sveta smiled. "Are you doing anything interesting today?"
+			"J-just homework."
+			"Can I see?" Sveta asked, cracking a cheeky grin. "I'm new here. I bet your school teaches you things I have no idea about!"
+			Chloe smiled, and ushered her into the study.
 			"Ah, chemistry." Sveta smiled warmly. "You are good with science, yes?"
 			"A-a little." Chloe admitted. "I pr-prefer b-biology to ch-chemistry."
 			"Wonderful." Sveta beamed. "I studied biology when I trained to become a nurse."
@@ -18775,7 +18775,7 @@ VOLUME - Wolves Among Sheep
 			"See you on M-monday, S-Sveta!" Chloe beamed.
 			"See you Monday, Chloe." Sveta nodded, smiling back.
 			Chloe waved as Sveta reached the door, then hesitated. "Th-thank you for t-talking to me. Spa--spasibo."
-			Sveta turned, softened by the earnestness in the girl's voice. "Vsegda pozhaluysta. That means, 'You are always welcome.', dorogaya."
+			Sveta turned, softened by the earnestness in the girl's voice. "Vsegda pozhaluysta. That means, 'You are always welcome,' dorogaya."
 			Chloe smiled. "V-Vsegda p-pozhaluysta." she repeated, pronouncing it surprisingly well. Her stutter softened as the words left her lips, slow and steady.
 			Sveta smiled proudly, then stepped out, closing the door behind her.
 
@@ -19158,24 +19158,23 @@ VOLUME - Wolves Among Sheep
 			"Wow. This is one big den." Sparky yapped, sniffing. "Old, too."
 			Connor chuckled, and stroked his packmate's mane.
 			"Hey... thanks for telling me." he said softly. "I'm glad you can trust me with it."
-			She shrugged, and they both headed into the living room. Chloe's mother along with her twin brother were sat down in there.
-			The lounge was almost as spacious as the hallway, boasting several sofas and chairs, and a truly massive TV with speakers around it. Connor felt as though he'd entered not a house, but a palace.
-			"Connor, this is my mum, Catherine, and my brother, Victor. Mum, Victor, this is Connor."
-			"Pleased to meet you both!" Connor said, smiling. He offered his hand out to be shaken, but neither took it - they simply looked him up and down. Finally, Catherine spoke. She stood with a cool, deliberate grace - her shoulder-length black hair styled impeccably, framing a pale, lightly freckled face and sharp greenish-brown eyes that swept over Connor with quiet judgment. Her cheeks had a slight crease to them, as though her face was so used to sneering, it had moulded itself into that expression. She looked superficially similar to Chloe, but the way they carried themselves could not have been more different.
-			"Welcome to my house, Connor." she said curtly. Chloe rolled her eyes. Sparky came in wagging his tail. He prepared to greet the two, but Victor recoiled in fear.
-			"Eugh, get that thing back! What on Earth?!" he said, disgusted. "Why do you have a thing like that?! It should be on a muzzle!"
-			Victor's face was curled in horror, exacerbated by his pale skin. His eyebrows were thick, like fuzzy black caterpillars, and his hair was parted in the middle, hanging over his temples.
-			Catherine's face turned from contemptuous to scowling. "Chloe, what on Earth is that thing doing in here?!"
+			She shrugged, and they both headed into the living room.
+			The lounge was almost as spacious as the hallway, boasting several sofas and chairs, and a truly massive TV with speakers around it. Connor felt as though he'd entered not a house, but a palace. On one armchair, a woman was sat as if it were her throne.
+			"Connor, this is my mum, Catherine. Mum, this is Connor."
+			"Pleased to meet you!" Connor said, smiling. He offered his hand out to be shaken, but she didn't take it - they simply looked him up and down.
+			She had a cool, deliberate grace - her shoulder-length black hair styled impeccably, framing a pale, lightly freckled face and sharp greenish-brown eyes that swept over Connor with quiet judgment. Her cheeks had a slight crease to them, as though her face was so used to sneering, it had moulded itself into that expression. She looked superficially similar to Chloe, but the way they carried themselves could not have been more different.
+			"Welcome to my house, Connor." she said curtly. Chloe rolled her eyes. Sparky came in wagging his tail. He prepared to greet her, but she recoiled in fear.
+			"Eugh, get that thing back! What on Earth?!" she said, disgusted. "Why do you have a thing like that?! It should be on a muzzle!"
 			"Hey! This is Sparky, and he's Connor's dog. I told you we'd be bringing him - and for the record, no, he doesn't need to wear a... he doesn't need to wear anything." she said, her eyes aflame with indignation. Sparky looked up at Chloe with sad eyes, his ears down, and his tail lowered.
 			"Did I do something wrong?" he asked her.
-			"Shh, it's okay." she said, stroking his head. William entered. At his entry, both Victor and Catherine's expressions changed to one of faux-smiles.
+			"Shh, it's okay." she said, stroking his head. William entered. At his entry, Catherine's expression changed to one of faux-smiles.
 			"Anyway." Chloe said, exasperated. "I'm going to go unpack. Connor, would you like to help?" she turned to him.
 			Connor, who hadn't said anything since introducing himself and being scorned, opened his mouth. "Yes, of course." he smiled. Chloe led him to her room, Sparky following in tow. They entered her room, and Connor put down her bag. Chloe laid on her bed face-down and groaned.
 			Connor took a moment to take in the surroundings. He thought her room in her apartment was nice, but this room was basically an apartment on its own.
 			She sighed, and turned over to face him. "I wasn't kidding when I said she was a real piece of work. She barely said two words to you."
 			Connor chuckled. "It's okay. I'm sorry if I came across as rude there."
-			"You? No, *I'm* sorry my mother is a total raging cow." Chloe replied, angrily. "And Victor... how we shared a womb, I'll never know."
-			Connor chuckled at that remark. "It's funny, isn't it? Amy and I share no blood, yet we're practically identical people. Whereas he's literally your twin brother, but... well, not to speak out of turn, but he certainly seems different to you."
+			"You? No, *I'm* sorry my mother is a total raging cow." Chloe replied, angrily.
+			Connor chuckled at that remark. "It's funny, isn't it? Amy and I share no blood, yet we're practically identical people. Whereas she's literally your mother, but... well, not to speak out of turn, but she certainly seems different to you."
 			"You have no idea..." she groaned. "Ugh, I've been here for ten minutes, and I'm already fed up."
 			Connor sat down next to her, and gingerly put his arm around her. She leaned in, resting her head on his shoulder.
 			Both blushed - but oriented their faces in such a way that neither could see.
@@ -19222,23 +19221,25 @@ VOLUME - Wolves Among Sheep
 			Without hesitating, Molly pounced up, leaving muddy paw prints all over his clothes. She snatched the tennis ball, and raced off with it.
 			"Molly! Hey, bad girl!" Chloe halfheartedly scolded.
 			Connor laughed, and brushed himself off. "Chloe, I own a fuckin' wolfdog. It's fine."
-			She giggled. "Maybe don't say that out loud, unless you want Victor to burst a vein."
+			She giggled. "Maybe don't say that out loud, unless you want my mother to burst a vein."
 			"That sounded like a challenge." he grinned. "You know... I still can't quite get over all this."
 			"The house?"
 			"The house. The family. The whole 'I share mitochondria with queen Victoria' thing."
 			"Mitochondria are passed through the female line - and my dad's the one with the heritage." Chloe grinned. "But speaking of... you know you mentioned the Romanovs earlier?"
 			"Yeah?"
-			"My mum's birth name was Catarina Olga Romanova." she shrugged. "Her grandfather was Grand Duke Alexander Nikolaevich - their branch of the family moved over to Britain after the Tsar was killed."
+			"My mum's birth name was Catarina Olga Romanova." she shrugged. "Her grandfather was Grand Duke Alexander Nikolaevich - Tsar Nicholas II's cousin."
 			"This is a lot to take in."
 			She gave an apologetic shrug. "Yeah... it usually is."
 			He glanced at her. "So... how does it actually work? I mean, are you, like... anywhere near the throne?"
-			She hesitated. "21st. I would be 20th, but it's male-preference primogeniture. Me being older than Victor by a minute doesn't count."
-			"All I'm hearing is, you need some handsome young Irishman to arrange a series of little 'accidents,' and you'd be queen, eh?" he grinned cheekily.
+			She hesitated. "20th. It was 21st, but..."
+			"...but?"
+			"But nothing." she shook her head quickly. "Um... and I'm 43rd in line to be Tsarina of the Dominion of Alaska."
+			"All I'm hearing is, you need some handsome young Irishman to arrange a series of little 'accidents,' and you'd be empress, eh?" he grinned cheekily.
 			"My first act would be to pardon you." she quipped back. "It's not the worst idea."
 			"Close, though."
 			At that, both laughed. Then, William entered.
-			"Right, Victor and your mother have gone to bed." he said, embarrassed.
-			"Just like that? They didn't even say goodnight?" Chloe asked, sadly. "We have a guest, for God's sake."
+			"Right, your mother has gone to bed." he said, embarrassed.
+			"Just like that? She didn't even say goodnight?" Chloe asked, sadly. "We have a guest, for God's sake."
 			"I'm sorry, sweetheart..." William sighed. "Your grandad's in bed too, but that's normal. Sveta will be here tomorrow morning."
 			At the mention of seeing Sveta, Chloe visibly cheered up.
 			"Anyway, Connor?" William continued.
@@ -19301,7 +19302,7 @@ VOLUME - Wolves Among Sheep
 			"Hello there, young man!" Oliver said, taking Connor's hand. "You're growing up so fast. How is school going?"
 			Connor tilted his head slightly, and William rubbed the bridge of his nose. Chloe leaned in.
 			"Just go along with it." she whispered.
-			Connor nodded. "School's going well!" he said, putting on a posher voice. Chloe chuckled quietly at his impression.
+			Connor nodded. "School's going well!"
 
 			Breakfast went quickly, and Connor excused himself to the bathroom. He cocked his eyebrow in bemusement at the soft, cushioned toilet seat - then sank into it as he sat down, reclining in relaxation.
 			Bourgeois decadence had its perks, it seemed.
@@ -19332,12 +19333,37 @@ VOLUME - Wolves Among Sheep
 			"I guess being autistic as all hell has some advantages." Connor grinned.
 			Both laughed, enjoying the moment.
 			"Do I need to call your grandad 'my Lord,' or something?"
-			She chuckled. "No. I mean, he *is* a Lord, but he never cared for it. He's on medical leave from Parliament, at the moment. When he... when the time comes, it'll pass down to my dad, and then one day, me. The Barony of Derrington is absolute primogeniture instead of male-preference, meaning I'm the expected heir."
+			She chuckled. "No. I mean, he *is* a Lord, but he never cared for it. He's on medical leave from Parliament, at the moment. When he... when the time comes, it'll pass down to my dad, and then one day, me. 'Baronness Derrington.'"
 			"Damn." Connor raised his eyebrows. "You gonna take it?"
 			"I... I don't know how much of a say I get." she admitted. "But, if I get the choice, I'll pass. There are quite a few paths I'd be happy to see my life go down, but being even more enmeshed in the aristocracy is definitely not one of them."
 			"Hey, I'll take it. Except, Baron Barrett sounds silly." he quipped.
 			She giggled, and leaned back - relaxed, a little.
-			"Hey, before you head off - there's something I wanna show you." she said. "It's a short walk away - I don't suppose you have any boots?"
+			"Um... you mentioned a name, earlier." he began softly.
+			"Victor." she nodded, a look of pain crawling up her face.
+			"We--we don't have to talk about it, if you'd rather not." he said quickly.
+			"No, it's--it's fine." she smiled, before leading him onwards.
+			They stood outside a bedroom door - one that hadn't been opened in God-knows-how-long.
+			She hesitated, but opened it. Dust came from the doorknob as it creaked.
+			The room was... cold. Impressively cold. A messy, unkempt bed had a travel bag next to it.
+			"This was Victor's room." she began slowly, picking up a framed photograph. "And this was Victor."
+			Connor took the picture, and looked at it for a while.
+			He was clearly Chloe's brother - he had pale skin and an army of freckles, along with those bright green eyes he loved to get lost in. He had curly black hair, and thick eyebrows.
+			"My twin brother." she said at last.
+			"I... I'm so sorry." he whispered. "And I know you're probably fed up of hearing that, but--"
+			"It's fine." she smiled sadly, before sighing again.
+			"Victor was... he was the perfect child. Remember how I said I never met my mother's expectations? He did. He was never diagnosed with VS, he was perfectly healthy and able... he was her golden boy."
+			A hint of resentment was palpable in her voice - something she was ashamed of. She hated that she still felt that way.
+			"Um... you don't have to say, but--"
+			"Skiing trip." she nodded. "2008. Family skiing trip in the Alps. We were eleven. I had to stay at the lodge, along with grandad, because of my epilepsy - back then, I was still getting convulsive seizures semi-regularly. They got to go out, having a good time... until..."
+			"Hey, hey..." Connor cut in, hugging her. She sank into his chest, and sniffled.
+			"Thanks..." she smiled, before wiping her eyes. "He'd been ill for a few weeks by then. It was getting worse, but he refused to tell mum and dad. I guess, he saw how *I* had been treated for so long, and was worried he might get the same fate. I didn't clock it at the time, of course, but... well, the onset of VS is typically preceded by getting more and more unwell over a few weeks, before... before your first seizure. I had mine as a baby - he had his on the slopes."
+			"Oh..." Connor looked down. "I..."
+			She smiled softly, eyes still wet. "I know. There's no words, are there? I sure as hell didn't know what to say. It was early hours when they came back - they finally found him. I remember sitting up until late, getting angrier and angrier that they got to have fun without me, until my parents walked in through the door. Mum didn't say anything - dad sat down with me, and... broke the news."
+			Connor looked into her eyes, and held her hands gently.
+			"...thank you for sharing this with me." he finally said.
+			She bowed her head, and wiped her eyes. "Anyway, um... let's get out of here."
+			"Sure." he nodded, and they went back into the hallway, closing the door.
+			"Hey, before you head off - there's something I wanna show you." she said, perking up as soon as the door clicked shut. "It's a short walk away - I don't suppose you have any boots?"
 			"Yeah, in the car." he nodded. "I'll grab Sparky, and meet you outside?"
 			She smiled, and he headed into the garden. There, Sparky was basking in the cold sunlight.
 			"Morning, buddy." he smiled.
@@ -19371,11 +19397,11 @@ VOLUME - Wolves Among Sheep
 			"He's a good mix." Connor cleared his throat. "He's got a Shire's build and temperament, but his facial expressions look more Arabian to me. I'm guessing he's a smart lad?"
 			"Oh yeah, he's clever." she beamed. "He's a really good listener."
 			"Do you ride him often?"
-			"No, he's Victor's." she shrugged. "But he prefers me."
+			"No, he's my mum's." she shrugged. "But he prefers me."
 			Bucephalus neighed, as if in agreement. Connor chuckled, and scratched him gently by the nape of his neck.
 			"I like the name." Connor smiled. "I'm sure good old Alexander would think he's a worthy bearer of the title."
-			"Ugh, that might be the one thing you and Victor have in common - you both know who the original Bucephalus was." she grinned.
-			"Hey, my dog's name is Spartacus, so I can't judge." he smirked back. "Does Victor know it means 'Ox-headed?'"
+			"Ugh, that might be the one thing you and her have in common - you both know who the original Bucephalus was." she grinned.
+			"Hey, my dog's name is Spartacus, so I can't judge." he smirked back. "Does she know it means 'Ox-headed?'"
 			She laughed. "You know, the name might be more fitting now. I've never met an animal as stubborn as ol' Bucey."
 			The horse grunted in protest, and pushed his head back into her.
 			"Hey! You know it's true!" she chuckled, pushing back against him. True to his name, he didn't budge.
@@ -19702,8 +19728,8 @@ VOLUME - Wolves Among Sheep
 			"[Sveta, dorogaya, I'll make a cup of coffee now. Do you want some?]" she asked, heading to the coffee machine.
 			"Oh, uh... I would love a coffee, dear." Sveta answered in English.
 			Catherine scoffed audibly. Undaunted, Chloe said "[Okay. One coffee coming up.]" back in Russian, made Sveta a coffee, and sat down at the table. Sveta finished her coffee, as Julia began to place the food on the table.
-			"Oh, and by the way." Chloe began. "Sveta, Jonathan, and Victor will be sitting at the table with us today."
-			William smirked, then turned around to face Catherine and Victor. "That would be lovely. We'd be honoured to enjoy your company this Christmas."
+			"Oh, and by the way." Chloe began. "Sveta, Jonathan, and Julia will be sitting at the table with us today."
+			William smirked, then turned around to face Catherine. "That would be lovely. We'd be honoured to enjoy your company this Christmas."
 			"That is most kind, sir." Jonathan bowed his head.
 			"Yes, thank you!" Julia smiled.
 			Sveta nodded in appreciation. "Thank you very much."
@@ -19711,14 +19737,14 @@ VOLUME - Wolves Among Sheep
 			Chloe and Sveta chuckled at his pronunciation. Catherine glared in anger.
 			Chloe pulled out her blood sugar monitor. She went to prick her finger, but Catherine slapped the fingerstick out of her hand.
 			"Not at the dinner table. Not in front of us." she snarled at Chloe.
-			Even Victor looked down, uncomfortable. William's upper lip curled. Sveta looked away to hide her fury.
+			William's upper lip curled. Sveta looked away to hide her fury.
 			Chloe scowled, but rose, and went to the bathroom. She sat on the toilet, and sighed, a tear running down her cheek and settling in her scar.
 			Her mind turned to when she did her insulin at Connor's. How he didn't care. How he encouraged her. She injected herself, and opened the door.
 			As she came out, and saw Sveta preparing Oliver for dinner - including doing his insulin.
 			She looked over at Chloe. "[I'm sorry, dorogaya.]"
 			Chloe smiled softly, and helped her bring Oliver to the table.
 			They all began eating their dinner. You'd need one of their carving knives to cut the tension in the air.
-			The silence was broken when Victor began talking. "So, did you hear the King's Speech this morning?" he asked.
+			The silence was broken when Johnathan began talking. "So, did you hear the King's Speech this morning?" he asked.
 			"It was lovely. Very inspiring." Catherine beamed.
 			Chloe rolled her eyes. "Speaking of, what exactly do we call him? 'The King?' 'His Majesty?' 'Cousin Mickey?'"
 			William had to physically force his laugh into a cough. "Hah-ach-aha-ch-ahem!" he spluttered. "Sorry, I think I swallowed a bit of bone."
@@ -19735,11 +19761,11 @@ VOLUME - Wolves Among Sheep
 			At that, Julia and Jonathan, who had finished their dinners, rose. They took their plates to the kitchen - taking deep breaths as if the air was softer.
 			"So..." William began awkwardly. "Will you be seeing that Connor again?"
 			"He's one of my friends, so yes." she nodded curtly.
-			Victor scoffed.
+			Catherine scoffed.
 			"Something to say?" Chloe rolled her eyes.
-			"Three months in Drackhill and you're already hanging out with boys like that." he shrugged.
-			"Victor, come on now." William halfheartedly protested.
-			"It's true! Come on, dad - you know what that city's like!"
+			"Three months in Drackhill and you're already hanging out with boys like that." she shrugged.
+			"Catherine..." William halfheartedly protested.
+			"It's true! Come on, William - you know what that city's like!"
 			"Well, he seemed rather... rough around the edges, perhaps." William nodded.
 			"Oh, I'm sorry. I thought this was Christmas dinner - I didn't realise it was the 'Badmouth Chloe's friends hour.'" she sighed.
 			"No, no, we didn't mean it like that." William said hurriedly. "Just... I think you should really be focusing on your studies, rather than worrying about boys."
@@ -19748,53 +19774,32 @@ VOLUME - Wolves Among Sheep
 			"What?" Chloe said lowly. In truth, it didn't sound like a question - more a gracious offer for her mother to retract what she just said.
 			"Catherine." William warned. "Look, Chloe, no-one here is having a go at you - we just want what's best for you."
 			"You all have a funny way of showing it." she said under her breath.
-			"Can we not have the dramatic teenager act today?" Victor jeered. "It's really getting old. You can't fly into a foul attitude just because we pointed out that your new 'friend' isn't exactly the most elegant sort."
-			"He's a hell of a lot smarter than some I can mention." Chloe scowled, sipping her drink.
-			"That's enough, now." Catherine said firmly - pointedly looking at her. Victor grinned in satisfaction.
+			"Can we not have the dramatic teenager act today?" Catherine jeered. "It's really getting old. You can't fly into a foul attitude just because we pointed out that your new 'friend' isn't exactly the most elegant sort."
 			Oliver looked up from his dinner. "I liked him. He was very polite."
-			"We know, you said already--" Victor sighed.
+			"We know, you said already--" Catherine sighed.
 			"He liked you too." Chloe quickly cut in, smiling.
-			"Why do you always do that?" Victor scoffed. "You're just making him even dumber."
-			"Victor!" William snapped.
-			"He has a point." Catherine chimed in. "Lying to him isn't going to make him any better."
+			"Why do you always do that?" Catherine scoffed. "You're just making him even dumber. Lying to him isn't going to make him any better."
 			"Neither is talking about him like he's not in the room." Chloe growled through gritted teeth.
-			"It's not like he can hear." Victor shrugged.
+			"It's not like he can hear." her mother shrugged.
 			"Oh, right, I forgot; the hearing aids are for show." Chloe snarked angrily. "Honestly, I wish I was more deaf so I didn't have to hear your bullshit--"
-			"Chloe Penelope Derrington!" Catherine snapped. "You will not use that kind of language at the dinner table!"
-			Victor's lip curled. "That's two kinds of language you seem obsessed with using. How did you get so foul-mouthed?"
+			"Chloe Penelope Derrington!" Catherine snapped. "You will not use that kind of language at the dinner table! That's two kinds of language you seem obsessed with using. How did you get so foul-mouthed?"
 			"Oh, idi na khuy." Chloe scowled.
 			This time, Sveta was sipping her drink when it was said. She coughed and hit her chest, trying very hard not to laugh.
-			Victor looked angered, judging Sveta's reaction. "What did you just say? No. Svetlana! I demand you tell me what Chloe just said!"
-			Sveta went pale, not wanting to translate. Chloe stepped in.
+			Catherine's face contorted. The word 'scowl' didn't do it justice.
+			She made a point to be a nice, posh, assimilated noblewoman - but she'd visited her Romanov Alaskan relatives enough to recognise *that.*
+			"Say that again, Chloe." she said quietly. "This time, say it in English."
 			"I said, 'Go fuck yourself.' Quit hassling me and eat your dinner." she growled.
-			This time, Catherine snapped *hard.* "CHLOE! ENOUGH!"
-			Chloe turned to face Catherine, her blood boiling almost as hot.
-			"I have had it with this! Ever since you moved down to that wretched town! You have turned into an uncouth, disobedient brat!" Catherine raged.
-			"Oh, shut up." Chloe scoffed, her mother's face turning red.
-			"What... what did you just say to me?!" she said, nearly screaming.
-			"I said, shut up. I'm tired. I'm tired of you constantly harassing me. Ooh, Chloe, don't speak Russian! Ooh, Chloe, don't do your insulin at the table! Ooh, Chloe, don't go to Drackhill! Ooh, Chloe, I didn't like that boy! For someone who's held a grudge against me since my birth, you sure do seem to give a lot of pointless, stupid input!"
+			The clattering of cutlery being dropped onto plates filled the air, before it went deathly quiet.
+			"I have had it with this. Ever since you moved down to that wretched town! You have turned into an uncouth, disobedient brat!"
+			"Shut up. I'm tired. I'm tired of you constantly harassing me. Ooh, Chloe, don't speak Russian! Ooh, Chloe, don't do your insulin at the table! Ooh, Chloe, don't go to Drackhill! Ooh, Chloe, I didn't like that boy! For someone who's held a grudge against me since my birth, you sure do seem to give a lot of pointless, stupid input! Well, I'm sorry I'm not the perfect kid! Sorry I'm not the one you wanted! Because let's be real, mum - let's be real! If it were up to you, you'd have happily had *me* going down those slopes, instead of him!"
 			"HOW DARE YOU?!" Catherine screamed. William banged the table with his cutlery.
-			"ENOUGH!" he barked.
-			"NO!" Catherine replied, facing him now. "I HAVE HAD IT WITH YOU ALWAYS SIDING WITH HER!"
-			William tried to stand his ground, but, faced with Catherine's death stare, he backed down. Defeated, he said, almost ashamed of giving in, "Chloe, go to your room."
-			"WHAT?!" Chloe responded incredulously.
-			"Oh, are your hearing aids not working? Go to your room like a good little *suka.*" Victor mocked.
-			Sveta scowled, as though she wanted to slap him.
-			"Victor, go to your room as well." William snapped.
-			"What? But why?" he whined.
-			"Because I told you to. Both of you, go to your rooms now."
+			"ENOUGH!" he barked. "Chloe, go to your room."
 			Chloe stood up and pushed past Catherine, storming upstairs and slamming her door. Noise could be heard from her bedroom, as she threw herself on her bed and screamed into her pillow.
-			Catherine turned to Victor as he went to stand. "No. Chloe is gone now, you can stay."
-			William shot Catherine a dirty look.
 			Oliver looked up, confused. "Where did Chloe go?" he asked.
 			William sighed deeply. "Don't worry, dad."
-			A long pause.
-			"It's ever since she met that thug!" Victor eventually said, breaking the silence. "He must be such a horrible influence on her."
-			"No, it's always been there. That girl has always sought to defy me." Catherine replied.
-			"It is only natural for children to seek to defy their parents." Sveta began.
-			"I've never defied mum." Victor replied, his voice somehow even more snobby than usual.
-			"Not her..." William muttered under his breath. Catherine shot him a cold look.
-			"That boy will ruin her. Mark my words - she's too naive to see what kind of man he is." she continued. "She was dumb enough to fall for that Francis--"
+			A long, long pause.
+			"That city is ruining her." William eventually said, breaking the silence.
+			"No, it's always been there. That girl has always sought to defy me." Catherine replied. "But it's worse now. I can guarantee, it's that... boy. Mark my words - she's too naive to see what kind of man he is. She was dumb enough to fall for that Francis--"
 			"Catherine. Enough." William snapped, his blood boiling at the very mention of the name.
 			Catherine scoffed, and turned to Sveta.
 			"You can go now." she said, her words as cold as ice. Wordlessly, Sveta nodded. She stood, her gaze meeting Catherine's, and stared her down for a moment.
@@ -20393,7 +20398,7 @@ VOLUME - Gods Among Men
 			"Hey, it's the little things." Sparky yawned. "Also, I can hear Chloe's heartbeat from here. It's faster than usual. She's happy."
 			Connor felt his own heart skip slightly and chose not to respond.
 			"So, how's your family?" he asked Chloe, glancing over.
-			She sighed. "The same. Still criticising everything I do, still pretending Victor walks on water."
+			She sighed. "The same."
 			"I'm sorry." Connor frowned. "You know you've always got us, right?"
 			"I know." she smiled softly.
 			Bea was quieter than usual. Connor caught her staring out the window, lost in thought.
@@ -24072,7 +24077,7 @@ VOLUME - Gods Among Men
 			"Let's go!" Connor barked. "They'll've started lockdown by now. Protocol is they'll seal the entrance first - hey, blackshirt!"
 			Ron looked up, trembling.
 			"Radio in. Tell 'em you've been taken hostage. Now!"
-			"Uhh--all units, this is Victor Papa Uniform Five. We've been taken hostage by rioting prisoners!"
+			"Uhh--all units, this is Block Five. We've been taken hostage by rioting prisoners!"
 			Connor grinned. "There we go. They won't swarm in until the governor's safe, so let's roll! Stick to the plan - Shannon, Troll - start moving! Goblin, vents! Trey, grab the hostages, and do just like we said!"
 			"On it!"
 			"Yeah, yeah!"
@@ -28589,7 +28594,13 @@ VOLUME - Gods Among Men
 			"Working with those designs was a dream come true." she beamed. "I've heard OKB-4 was advanced, but the Jetwing design is something else..."
 			"Well, they couldn't get it to work. But you... that drone was a gold mine in your hands." Ivan smiled proudly. "Nice work, Agent Jinx."
 			"Thanks, Verdict." she chuckled. "It's no use for long-range, but you can use your grappling hook to gain altitude when you're in the city."
-			"That's all I'll need." he grinned, holding the sleek metal harness aloft. "Voronin's not gonna know what hit him."
+			"That's all I'll need." he grinned, holding the sleek metal harness aloft.
+			He put it on, and pressed a button on its side. A set of four metal blades shot out, each one two feet long, and thick. Then, thinner blades extended from the tips, also two feet long. Finally, the two at the side spread out, with a ballistic membrane connecting between them in an upside-down triangular shape.
+			Ivan hooked his hands into ports on the wings, and his heels into similar ones on the tail.
+			"Oh! That's why it was codenamed 'matryoshka!'" Shannon realised. "Nesting dolls! How did I miss that?"
+			Ivan grinned, as the servomotors started to whir. He stepped outside, fired his grapple, and it hooked onto Riverside's rooftop. It went taut and reeled him in at cheetah-speed, and he shot into the air, before sailing in a circle around the building and cheering giddily. Finally, he came to a stop at the groud.
+			"Now all I need is my *own* personal flight craft..." Shannon quipped.
+			"Voronin's not gonna know what hit him." Ivan smirked.
 
 			Gwen chuckled. "See you back at base. Bubo - you ready?"
 			Again, Connor could've sworn the owl nodded. He dived down with Sparky, and she turned southwards.
@@ -28634,7 +28645,7 @@ VOLUME - Gods Among Men
 			"What's that?" Connor pointed.
 			"What, you think I'd be left out of the flier club?" Ivan winked.
 			"See you on the ground?" Connor chuckled.
-			"VDV FOR LIFE, SUCHKI!" Ivan howled, throwing up middle fingers as he turned mid-jump, and sailed out of the plane. A pair of metal blades shot out of the harness, before swinging out into jet-powered wings.
+			"VDV FOR LIFE, SUCHKI!" Ivan howled, throwing up middle fingers as he turned mid-jump, and sailed out of the plane. A pair of metal blades shot out of the harness, before swinging out into his jet-powered wings.
 			Connor laughed, before he and Sparky pounced out.
 			As they fell, Connor took a moment to take in his surroundings. He could see almost the entire Oblast from there.
 			"This is crazy!" Sparky yapped excitedly.
@@ -32744,35 +32755,17 @@ VOLUME - Gods Among Men
 			"Yeah, that's... that's a good idea..." she replied, before shaking herself.
 
 			Sveta returned to the kitchen to finish up, and the group headed into the living room.
-			"So... where's mum and Victor?" Chloe asked.
-			"Um..." William began, wincing slightly. "Your mother and Victor are out shopping this afternoon."
+			"So... where's mum?" Chloe asked.
+			"Um..." William began, wincing slightly. "Your mother is out shopping this afternoon."
 			"On our birthday?" Chloe replied, sadly.
-			"I'm sorry, darling. They'll be here for dinner." William said. "Oh, and I got a letter from the King wishing you both a happy birthday. Well, most likely a servant wrote it, but still."
+			"I'm sorry, darling. She'll be here for dinner." William said. "Oh, and I got a letter from the King wishing you a happy birthday. Well, most likely a servant wrote it, but still."
 			"Damn..." Amy muttered, surprised. "I know you said you guys were royals, but..."
 			"We're a cadet branch." William cut in. "Hardly privy-council. Though, I wouldn't mind a castle of my own, come to think of it."
 			"I mean, to me, this is a castle." Amy grinned.
-			William chuckled. "Well, I won't pretend it's not a nice place."
-			With that, he got a phone call.
-
-			"Oh, it's Victor - excuse me." he said, answering. "Victor?"
-			"Hi, dad." Victor began. "Mother and I will be returning shortly. Is dinner ready?"
-			"Well, you never told me what you wanted, so we're just making what Chloe asked for." William shrugged.
-			"Oh, for God's sake. You know what I like!"
-			"Victor, you are nineteen years old. You can text me with what you want to have for dinner." he said firmly.
-			"Fine. Also - please don't tell me that 'Connor' is there."
-			Connor smirked and cleared his throat. "Hi, Victor. Happy birthday."
-			"Oh, Connor." Victor said, spooked. "I, um... will you be staying long?"
-			"Victor. Enough. You will *not* be rude to guests. I raised you better than that." William snapped. "Chloe's friends are here. If that is a problem for you, I suggest you get over it. You are more than welcome to invite your own friends to our house."
-			Victor sighed. "Her 'friends' are here?" he asked, emphasising the plural.
-			"This conversation is over. I will see you when you get here." William growled, and hung up.
-
-			He turned to face the gang, and sighed. "I'm sorry, everyone."
-			"Ah, don't be." Trey began, smiling.
-			"My twin brother, everyone..." Chloe pinched the bridge of her nose.
-			"By the way... um, Shannon?" William began, looking nervous.
+			William chuckled. "Well, I won't pretend it's not a nice place. By the way... um, Shannon?"
 			She looked up.
 			"Catherine, my wife - she's, well... very traditional. I... I doubt she'll say anything, but if she does comment on... on certain topics." he swallowed. "You have my full blessing to tell her to mind her own business."
-			Shannon nodded graciously.
+			Shannon nodded graciously, as William took his leave.
 			"I'll just be extra gay, to distract her." Amy quipped, causing chuckles.
 			"I've never understood that." Trey began. "Christian queerphobia, that is."
 			Connor smirked, recognising the joke. "Oh yeah, and why is that?"
@@ -32785,33 +32778,24 @@ VOLUME - Gods Among Men
 		Chloe's birthday - at her place
 		______________________________
 		SCENE
-			An hour had passed. Victor's car pulled up in the driveway.
-			Catherine smirked. "Well, let's get this over with."
-			They headed into the living room, spotting Bea, Shannon, and Amy.
+			An hour passed, as Catherine's car pulled up in the driveway.
+			She was wearing all-black, and her mascara had run. She quickly fixed it, before heading inside. In the living room, she spotted Bea, Shannon, and Amy.
 			"Hello, Catherine!" Bea said, putting on a smile. "This is Shannon and Amy."
 			The girls nodded and waved.
 			"Beatrice." Catherine nodded. "Amy."
 			Her gaze fell on Shannon, and she scowled.
-			Victor nodded curtly.
-			The group headed into the kitchen, where Chloe and Sveta were talking.
+			She headed into the kitchen, where Chloe and Sveta were talking.
 			"[And then he said to me, "Woman, I'm your commanding officer." And, well, me and my big mouth - I said, "I don't care if you're Comrade Lenin's secret son. I'm not making you any fucking tea."]" Sveta laughed.
 			Chloe chuckled, wiping her eyes. "[So that's how you ended up peeling potatoes?]"
 			"[No, *that* was for striking a superior officer.]" Sveta replied, smirking.
 			Catherine cleared her throat. "Happy birthday." she said, in the most forced voice imaginable.
 			"Thanks." Chloe replied, deadpan. "Glad you decided to show up."
-			Catherine scoffed, and left the room.
-			"Happy birthday, Victor!" Sveta smiled.
-			"Um... thanks, Svetlana." Victor nodded awkwardly. "Where is dad?"
-			"Out the back, with Connor, Trey, and the dogs." Chloe answered.
-			"Dogs? Plural?" Victor's face curled, as Chloe grinned and opened the door.
-			Sparky and Molly both ran up happily, barking and yapping.
-			"Happy birthday, son!" William cheered, hugging him. Victor awkwardly held the embrace, before breaking.
-			"I'm Trey, by the way. Happy birthday, mate!"
-			Connor smiled. "Hey, Victor. Happy birthday."
-			Victor scoffed, and headed back inside, as did everyone else.
+			She scoffed, and left the room.
 
 			Sveta finished laying the table. A massive stack of pancakes had been made, along with an assortment of toppings - maple gammon, fried chicken, ice cream... the works.
-			"Okay, everybody - I've made us a feast to rival Christmas." she smiled. Catherine re-entered the room.
+			"Okay, everybody - I've made us a feast to rival Christmas." she smiled.
+			"We should warn Julia she might be out of a job." William quipped.
+			Sveta chuckled, as Catherine re-entered the room.
 			"Thank you, Ms. Popova. You can go now." she said, sneering.
 			"Absolutely not." Chloe snapped. "Sveta, dorogaya - please stay for dinner."
 			Sveta smiled warmly. "Of course, dorogaya. Happy birthday."
@@ -32821,7 +32805,7 @@ VOLUME - Gods Among Men
 			"Good, thank you! I worked late last night at the hospital - the agency needed some cover." she shrugged.
 			Chloe smiled, and injected her insulin. Connor gave her a comforting brush on the shoulder.
 			Catherine cleared her throat. "Are we forgetting something?"
-			"Ah yes." Victor said, placing his hands together, but Catherine stopped him.
+			"Ah yes." William said, placing his hands together, but Catherine stopped him.
 			"Connor." she said. The first time she'd spoken to him since he met her in mid-December. "Perhaps you'd like to say Grace?"
 			Connor shuffled awkwardly, clearing his throat. "Of course, Mrs. Derrington. I'd like to thank--"
 			Catherine interrupted him. "That is not how we say Grace. Recite the Lord's prayer. Don't you know it?" she sneered.
@@ -32836,16 +32820,16 @@ VOLUME - Gods Among Men
 			Connor smiled. "Nah, but I was brought up that way." he answered. "My family's Catholic."
 			William smiled back, glad to have the chance to get to know Connor better. "Is that so?"
 			"Yeah - I grew up in Derry."
-			"You mean Londonderry?" Victor asked. Everyone except Catherine and he shuffled uncomfortably.
+			"You mean Londonderry?" Catherine asked. Everyone else shuffled uncomfortably.
 			"Ah." Connor chuckled awkwardly. "Well, let's just say that's a slight area of contention."
 			"So, um... you grew up in Derry? When did you move to England?" William changed the subject.
 			"2003." Connor answered. "Moved over to Devon."
 			"Why did you move?" Catherine pushed. William shuffled uncomfortably - he made a point of not asking the *why...*
 			Connor suppressed a sigh - he could tell she meant no harm by it.
 			"It, um... it was a violent time in Derry. We lived on the Bogside, so we got the worst of it." he explained as politely as possible.
-			"What, the IRA blew up your house?" Victor asked, suppressing a grin at poking the bear.
+			"What, the IRA blew up your house?" Catherine asked, suppressing a grin at poking the bear.
 			Connor's face turned grim for a moment. "No, not them."
-			Victor turned a little pale at that, taken aback slightly. Chloe squeezed his hand.
+			She turned a little pale at that, taken aback slightly. Chloe squeezed his hand.
 			"And you're not religious any more then?" William asked.
 			"Dad, that's a little personal, isn't it?" Chloe sighed.
 			"He's dating you. I think we're entitled to ask personal questions." Catherine cut in.
@@ -32880,34 +32864,11 @@ VOLUME - Gods Among Men
 			"Awroigh mate. Wot yoo fink yor doin?" Connor cut in, exaggerating a Cockney accent. Trey cackled.
 			"That was uncanny, bro." he snarked. "Almost had me."
 			"Father?!" Connor jokingly cried. They both chuckled.
-			Victor rolled his eyes. "Are you quite done?"
-			"Victor!" William snapped.
-			"What? They're having this insular conversation at the dinner table."
-			"You're welcome to join in at any time." Chloe muttered. Victor scoffed.
-			Connor cleared his throat. "So, um, Victor - what do you do for work?" he asked, trying to include him.
-			"Nothing." he replied curtly. "I'm currently in the first year of my degree at Cambridge."
-			"Nice." Connor nodded. "Studying what?"
-			"Economics."
-			"Awesome. What kind? Like, Austrian school, Keynesian, Marxist..."
-			Victor was taken aback slightly. "Austrian school, of course. And, my goodness, Marxist?"
-			"I mean, it's an economic school of thought." Connor shrugged. "That's cool. Never could get along with the Austrian school myself. I like Adam Smith's stuff though - that was interesting."
-			The whole table gave Connor a funny look.
-			"You read economic books?" asked Bea.
-			"You can *read?*" Amy teased.
-			Connor laughed. "Hey, it's interesting."
-			Chloe smiled. "I had no idea. I mean, not that I'm surprised, I..."
-			"I am." Amy jeered.
-			"Me too." Victor smirked.
-			Amy shot him a dirty look - one that said, "Hey, I get to take the piss - you do not."
-			"Yeah, I read them when I was 17. I will say, I never made it through Das Kapital." Connor explained.
-			"You're a communist?" Victor asked, somewhat accusatory.
-			Catherine scowled, while Sveta grinned fondly.
-			"I'm a bloke who read some economic books when he was 17." Connor replied evasively.
 			William cleared his throat. "So, Connor - what do you do for work?"
 			"I, uh, I work in business." he answered. "A garage, mainly."
-			Victor chuckled.
-			"Something to say, Victor?" Chloe rolled her eyes.
-			"Not at all. What a bright future you have, Connor." Victor snarked.
+			Catherine chuckled.
+			"Something to say?" Chloe rolled her eyes.
+			"Not at all. What a bright future you have, Connor." she snarked
 			Connor chuckled. "Indeed. Trey, Shannon, and I work at the same place. I say 'garage' - more just a workshop where we fix things. Computers, cars, lawnmowers, fridges... anything, really. We also own a motel next door."
 			"It's good work." Trey added. "I mainly do the cars, while Shannon does the computers."
 			"Are you rather technical, then?" Sveta asked.
@@ -32924,15 +32885,15 @@ VOLUME - Gods Among Men
 			Chloe blushed, and covertly put her hand on his under the table.
 			A silence fell over the table - a long, somewhat uncomfortable one.
 			"So, um... I love the paintings you have here." Bea said awkwardly, pointing at the wall. "Is that a FitzGerard?"
-			"Good eye." Victor nodded. "I don't suppose your 'new friends' would recognise a FitzGerard though."
-			"Victor!" William snapped.
+			"Good eye." Catherine nodded. "I don't suppose your 'new friends' would recognise a FitzGerard though."
+			"Catherine!" William hissed.
 			Trey quipped in. "I'll have you know I've broken into some very nice houses, thank you very much."
-			At that, the whole table, minus Victor and Catherine, erupted into laughter.
+			At that, the whole table, minus the sneering matriarch, erupted into laughter.
 
 		Chloe's birthday - dinner
 		______________________________
 		SCENE
-			A few hours passed, and it was late evening, as the group nursed their full bellies. Catherine and Victor had gone to bed, while Sparky was curled up on the floor with Molly, who had buried herself in him for warmth.
+			A few hours passed, and it was late evening, as the group nursed their full bellies. Catherine had gone to bed, while Sparky was curled up on the floor with Molly, who had buried herself in him for warmth.
 			"Well, I'd best be off." Sveta said, smiling warmly. "S dnem rozhdeniya, dorogaya."
 			Chloe hugged Sveta tightly. "Beregi sebya, Sveta. Ya lyublyu tebya."
 			"Ya tozhe tebya lyublyu." Sveta replied, hugging her back.
@@ -33064,7 +33025,7 @@ VOLUME - Gods Among Men
 			"I'm almost a year old! I... yeah, I enjoy cuddles." he finally admitted.
 			Chloe grinned giddily, and Molly wagged her tail in amusement.
 			Connor rose to his feet. "So... what do you wanna do today? We don't have to head back until late."
-			"I was gonna say we take Bucey for a ride, but Victor's already taken him." she sighed. "I'd love to see you on a horse."
+			"I was gonna say we take Bucey for a ride, but dad's already taken him." she sighed. "I'd love to see you on a horse."
 			"God, I hope cousin Mickey's lessons are still in here, somewhere." he grinned, pointing at his head.
 			She laughed. "You know, I've started calling the King 'cousin Mickey' too. I guess it works, right?"
 			"I'll tell Mickey. He'll either jump for joy at being compared to royalty... or blow a gasket at being compared to *English* royalty." Connor chuckled. "Anyway, plans?"
@@ -33439,8 +33400,7 @@ VOLUME - Gods Among Men
 			William leaned back, his brow creased. "Thank you, Connor. Can you go and wait outside, please?"
 			"Dad?" Chloe asked, hurt somewhat.
 			"Please." he repeated coldly.
-			Connor nodded, stood, and left the room. He saw Victor, who had been quite obviously eavesdropping.
-			Victor looked like he was going to say something, but instead, merely left. Connor shrugged, and waited.
+			Connor nodded, stood, and left the room.
 
 		The Interview
 		______________________________
@@ -35485,7 +35445,7 @@ VOLUME - Age of Heroes
 			"Yeah, I think it's similar for me." he nodded, smiling. "Or a few days after, when you ended up rescuing *me* after the Hughes incident."
 			"God, I remember that..." she said, almost nostalgically. "That was when they used Chlorine on you, right?"
 			"Yeah, thankfully they've not used that too often." Connor chuckled. "Chemical weapons, fire, sonic blasts, electricity - they all seem to work pretty well on me."
-			"They work a lot better on the rest of us." she grinned. "Anyway... I think I first *realised* I had feelings for you - that is, beyond just a crush - on Christmas. I'd just had the big blowup with my mum, and Victor, being Victor, made a jab about you. She had a go, saying I shouldn't be with you, and after I'd stormed upstairs, I realised that was what I wanted."
+			"They work a lot better on the rest of us." she grinned. "Anyway... I think I first *realised* I had feelings for you - that is, beyond just a crush - on Christmas. I'd just had the big blowup with my mum, and, being my mum, she made a jab about you. She had a go, saying I shouldn't be with you, and after I'd stormed upstairs, I realised that was what I wanted."
 			She smiled, then took a breath to enjoy the moment. "I remember the moment I first said I loved you."
 			Connor cocked an eyebrow.
 			"I, uh..." she began. "When you were in a coma, after your first fight with the Judge. After I'd managed to patch you up enough to get you regenerating, I let it all out. Cried on your shoulder."

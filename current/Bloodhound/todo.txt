@@ -17,6 +17,9 @@ make certain all scenes and episodes have strong openers. episode ending should 
 don't forget - alaska is ruled by the romanovs. that probably matters for chloe
 
 consider deleting victor - maybe, have him still be her twin, but he died in childhood
+	story: his life was the same up until they were 11 years old; they went on a family skiing trip, but chloe wasn't allowed to go skiing because of her epilepsy, so she stayed at the lodge with Oliver; however victor had secretly been having seizures and not telling anyone (they learn this because he recorded them in his diary); he had one while on the slopes and tumbled down a hill; by the time they found him it was too late, he'd frozen to death. chloe assumed they were all having fun without her until her parents returned early hours of the morning, and william explained what happened
+
+
 
 
 
@@ -944,7 +947,7 @@ after trey meets alisair (platinum twink), have this exchange (currently copied 
 
 
 Lizard Girl
-	Starts with a Very Special Episode; a kid-friendly make-a-wish storyline where a little girl, Ellie Saunders, wishes to be the Werewolf's sidekick for a day/night.
+	Starts with a Very Special Episode; a kid-friendly make-a-wish storyline where a little girl, Ellen Pope, wishes to be the Werewolf's sidekick for a day/night.
 	she has leukemia
 	she's 11
 	lizard girl gadgets
@@ -957,6 +960,8 @@ One idea we had was for a kid with some chronic condition write a fan mail to th
 	One other idea i thought was cute; she calls herself Lizard Girl in her superhero persona, sketching a bunch of reptile-themed gadgets (Armadillo Lizard armour, Flying Dragon glider, Chameleon Cloaking, the Komodo Harness that increases her strength, and a sedative gas gun called the "Gila Gun")
 Anyway, I'm thinking the heroes design a mock costume for her with no gadgets, but when she shows herself to be surprisingly competent in the fake scenario (one villain later complains that she actually hurt him, and he can't even get mad, noting "I'm a crook, I'm not an asshole. I'm not gonna be the guy who has a go at a cancer kid, that's messed up even for me"), however, they decide to design her Lizard Girl costume for real, with those gadgets included.
 Oh, worth noting - the team is studying the hero's healing factor as a potential means to cure cancer (as in, his healing factor logically should give him cancer with how fast it works, so they're looking into what stops that from happening as a potential cure) - so maybe rather than a random make-a-wish kid, she's volunteered for human trials of the medicine? They could even say that because she's considered EOL by the medics, she was selected by the hospital for human trials as she had nothing to lose; hence why the hero decides to take her out as Lizard Girl.
+	further to this, maybe they're looking into cancer treatments because connor's cancer is getting worse; they use ellen as a control subject
+	after connor's death, chloe obsessively works to cure Ellen, in no small part to prove she *could've* - when pressed, she breaks down and admits that if she can prove that connor's cancer was curable, she gets to hate the Commandant and the Optimates even more - and she really really wants to hate them as much as possible, as she's started using Rage in her psychic powers now
 Anyway, long-term i'm thinking she doesn't become a sidekick (the heroes would be VERY uncomfortable with having children fighting villains, especially since the non-murderous ones above are the exception by FAR), but more like a tagalong to the gang and a trainee - she later becomes founder of Riverside Youth
 
 
@@ -1030,15 +1035,7 @@ Flesh out Connor's childhood
 
 
 
-Victor & Connor bonding
-	They go to the pub
-	Victor's clubmates show up and begin mistreating him
-	They pressure him to do cocaine
-	While under the influence, Victor mouths off at Connor, and hits him.
-	Connor is pissed off, and walks to the bar to calm down.
-	Connor returns, and Victor tells him to go away.
-	One of the clubmates says something to the effect of "go shag his freak sister"
-	Victor slaps this guy, and they attack him before Connor saves him
+
 
 Meet Ivan's crew:
 	Morozov - the CO
@@ -1428,6 +1425,9 @@ All volumes:
 		Inheritor
 			Focused on Trey's own arc trying to fill Connor's shoes in an increasingly unstable world. Culminates with the Angola War, where Trey and Bea team up to take out the South African government
 
+		Mark of the Beast
+			Spinoff story centering on Druid, AKA Mark Richards, an Esper blessed by Taman-Krahl (a minor god of animals) to be able to take the form of any animal whose spirit-totem agrees to grant to him. At first, Wolf, Stag, Panther, and Bear accept; his main enemies are poachers and polluters (it's basically Werewolf the Apocalypse meets Captain Planet)
+
 		Riverside Youth
 			Focused on the young heroes (Autokine, Envoy, Sentinel, later Mal/Changeling, Druid, Lizard Girl, and Bug Boy)
 				some notes: add a team pet called "Spike", a 'Korlox'; an alien species of reptillian rhinobear with venomous spines. Spike isn't sapient, but is very intelligent for his species, with Thrax saying that typical Korloxes "have only three brain cells - one for eating, one for killing, and one for copulation"
@@ -1486,7 +1486,7 @@ Family tree: (X = dead; I = illegitimate, or otherwise excluded from sucession (
 				Princess Adelaide (X)
 					Oliver Derrington
 						William Derrington
-							Victor Derrington
+							Victor Derrington (X)
 							Chloe Derrington
 
 Later scene - after DC, the Optimates try to recruit connor by sending Gordon, the Earl of Oxford.
@@ -1506,7 +1506,7 @@ In general Gordon lore
 	Motive: Absorb the Keystone to gain demigod-like power, then use said power to break the Lockstone, releasing legions of demons on Earth at his command.
 	Story beats:
 		Comes out he's using ODESSA and the Judge for his hunt for both Stones.
-		He first meets Connor at Victor's wedding, in incognito
+		He first meets Connor at olviers funeral, in incognito
 		Above scene, trying to recruit him
 		A fight scene, where he ragdolls Connor around and tries to brainwash him, but Connor just hears "IAMYOURMASTER" over and over again - this is later explained by Connor's alien heritage - the method Gordon is using to brainwash is the same one Lulamarians use to *speak.*
 			Chloe explains it thusly - "When Sparky barks and you roar, we humans have a physical reaction - but you guys don't, because you know what you're saying. Same as this - when he uses his powers, we have reactions - but you guys don't, because you know what he's saying."
@@ -1539,6 +1539,7 @@ Syphax the Destroyer
 
 A very dark supervillain - Svarog
 	Specifically, Svarog is Alexei Popov's ghost. Oxford, during the ODIN's Eyes arc, decides to torment Chloe and Sveta by heading to Sergei's ruined shelter, harvesting Alexei's dying engrams, and torments them; gaslighting them into believing that Sveta abandoned him to die and chose Chloe over him. Svarog (the Slavic god of fire and his initial moniker) corporeally manifests as a nondescript body wreathed in flames; at most, it wears a tattered trenchcoat made of super-flame-resistant material. Svarog decides to get 'revenge' on Chloe and Sveta, but eventually they're able to calm him down after finding out his true identity - though he's a recurring demonic threat for a while beforehand. Once defeated and pacified, he dissapates; Sveta hopes that there is an afterlife, and that he's finally found peace. later, during some kind of crisis event (maybe Oxford's Demon Invasion), Svarog returns to save Sveta
+	this may also be interesting - have chloe use the same ritual on Victor's soul, using that to commune with his spirit, face her trauma and resentment towards him, before realising how sceta can beat him (they mind-merge, and sveta shows him her love for him, while also facing the pain and regret she has over his death; he also gets to realise that she never abandoned him)
 
 
 

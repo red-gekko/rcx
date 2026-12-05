@@ -69,7 +69,7 @@ The Commandant chuckled. "Good. One less person who we need to kill, at least. N
 "Having Naismith eliminated would bring increased scrutiny." the Commandant sighed. "How extensive are your protocols?"
 "Very, sir. I think I can keep the inquiry under wraps."
 "How?"
-"Well, we've been seen to assign officers from Serious Crime onto the case. I've assigned a has-been from the department - DI Henry Naismith - as well as a rookie, PC Chowdhury. I'll reduce all resources available to them. As long as I keep pestering them for a result, the politicians can tick their boxes and this whole thing will be ignored."
+"Well, we've been seen to assign officers from Serious Crime onto the case. I've assigned a has-been from the department - DI Henry Naismith - as well as a rookie, DC Chowdhury. I'll reduce all resources available to them. As long as I keep pestering them for a result, the politicians can tick their boxes and this whole thing will be ignored."
 "And if the 'rookie and the has-been' end up finding something?"
 "Then I'll take action."
 "You'd better." the Commandant growled, before hanging up.
@@ -296,11 +296,11 @@ Sparky yawned, before a cheeky look came over him.
 "Bite your tail."
 
 In a police interview room sat a young man. His solicitor, an aged man with a sleepy demeanour, was sat next to him. DI Naismith entered, and pressed the 'record' button. Nina sat next to him. She began.
-"Police Interview of Mr. Colin Nichols, in the presence of his solicitor, Mr. William Burleigh, by Detective Inspector Naismith and Police Constable Chowdhury. For the tape, please identify yourselves."
+"Police Interview of Mr. Colin Nichols, in the presence of his solicitor, Mr. William Burleigh, by Detective Inspector Naismith and Detective Constable Chowdhury. For the tape, please identify yourselves."
 "DI Naismith."
 "William Burleigh." the solicitor said, slowly - like he was half-asleep.
 "Uh--Colin Nichols."
-"PC Chowdhury. Colin Nichols, you do not have to say anything, but it may harm your defence if you do not mention, when questioned, something which you later rely on in court. Anything you do say may be given in evidence."
+"DC Chowdhury. Colin Nichols, you do not have to say anything, but it may harm your defence if you do not mention, when questioned, something which you later rely on in court. Anything you do say may be given in evidence."
 "I--I swear, I didn't do nothing." Colin began.
 "Let's start from the beginning." Naismith interjected. "You and your friends were at the Hog and Hounds when the incident took place. What were you doing there?"
 "I, uh... we were... we were having a drink."

@@ -289,7 +289,7 @@ VOLUME - Wolves Among Sheep
 			Riverside Repairs & Maintenance. Established in 1995, when a computer repairman and a mechanic agreed to go halves on rent. Twenty years later, it had changed owners more times than anyone cared to count; but to a pair of young men, it was like a second home.
 			Riverside Park was an old industrial estate. The lot was home to plenty of buildings - most empty and boarded up. The garage-workshop was part of a semi-detached block, next to a forgotten motel.
 			A car with a broken radio was positioned in the repair bay, the news broadcast being spat out in garbled syllables.
-			"--paratist forces--eiged the capital--eaving thousands woun--"
+			"--paratist forces--eiged the capital--erve gas--eaving thousands woun--"
 			Connor climbed into the car and gave the radio a whack. A whirring noise came over the speaker. He opened the glovebox, and plugged in a small device. The tone shifted from high, to low, to higher, to lower. Then, a click. Another click.
 			"Connor? You got it yet?"
 			Another young man poked his head from the open bonnet. He was a lean, muscular guy with dark skin, brown eyes, and a chinstrap beard framing his grin. His dreads were tied up in a high ponytail, the fade at the sides catching the light when he moved. A couple of locks were too short to be tied up, and instead dangled freely at his temples. He was wearing mechanic's overalls, which were almost spotless. His voice was that of a true working-class English boy - he had strong Cockney and Estuary influences, but with enough Devon elements to make it his own.
@@ -297,7 +297,7 @@ VOLUME - Wolves Among Sheep
 			"Nearly." Connor said absently, as he focused. He fiddled with his device, and then - a loud beep.
 			"Try it now." he said. Trey grinned, and re-attached the jumper leads to the car's battery.
 			Connor turned the keys into the ignition, and a smooth start preceded a sigh of relief.
-			"The official Soviet government based in Leningrad condemned the attacks, calling them 'Typical of the rebel forces.' The UNHCR has warned that the situation in southern Tambov may already meet the legal definition of ethnic cleansing, and has requested that all parties to the conflict engage in dialogue to prevent harm to civilian life in the region. The Foreign Secretary, Christopher Bonneville, has called these claims 'baseless,' stating that he has received no evidence of the use of chemical weapons, and says the United Kingdom will continue to provide military aid to the..."
+			"The official Soviet government based in Leningrad condemned the attacks, calling them 'Typical of the rebel forces.' The UNHCR has warned that the situation in eastern Latvia may already meet the legal definition of ethnic cleansing, and has requested that all parties to the conflict engage in dialogue to prevent harm to civilian life in the region. The Foreign Secretary, Christopher Bonneville, has called these claims 'baseless,' stating that he has received no evidence of the use of chemical weapons, and says the United Kingdom will continue to provide military aid to the..."
 			The newscaster continued to report on the Eurasian Wars in the background, this time free of glitch and garble.
 			Connor cleared his throat. "There you go, Ms. Carrister - the radio should be sorted now."
 			"If you have any problems miss, please don't hesitate to call us back." Trey added.
@@ -6189,7 +6189,7 @@ VOLUME - Wolves Among Sheep
 		______________________________
 		SCENE
 			"Boss. We've got a problem."
-			Antonio 'Tony' Casale sighed as he stood from his maple desk, and turned to face the glass panes that let him overlook his warehouse-turned-nightclub. He was a fairly portly man, with balding brown hair and a clean face - which emphasised a prominent grin cut into his left cheek, long since faded to a line.
+			Antonio 'Tony' Casale sighed as he stood from his maple desk, and turned to face the glass panes that let him overlook his warehouse-turned-nightclub. He was a fairly portly man, with balding brown hair and a clean-shaven face - which emphasised a prominent, nasty grin cut into his left cheek.
 			"And that would be, Marcus?" he asked his imposing subordinate. His voice was that of a thick Cockney - and surprisingly high-pitched for a mob boss.
 			"Crane ain't happy about us pushing on his side of the river."
 			Casale smirked. On the left side of his mouth, his canine and its two adjacent teeth sparkled in the light - his golden grin was well known in Drackhill's underworld.

@@ -184,6 +184,7 @@ VOLUME - CODEX
 			The French Republic is a semi-presidential system, where the President has authority over the cabinet and appoints the PM, while the PM handles the day-to-day running of the executive. It has a multi-party democracy, with its parliament being divided into 3 groups of 100 - 100 seats are chosen via Proportional Representation, the Metropole of France is divided into 100 regions that elect representatives using two-round voting, and 100 seats whose members are selected at random from the voting public via sortition. This system ensures that France's politics are highly democratic - if highly fractured and prone to gridlock.
 			
 			France's economy has been reoriented since the collapse of the Eastern Bloc. Its trade with the Soviet remnant and the wider bloc once anchored its industry and agriculture, and the loss of those markets forced Paris to turn toward Germany and Iberia. Its industrial centres in the north and east have adjusted slowly, and its farming sector, long protected by bloc arrangements, has struggled to find buyers. Socially, the proportional and sortition-based parliament has given a voice to many groups, but it has also produced a politics of short-lived coalitions, and public frustration with gridlock has grown. Debate over the Algerian settlement, the country's dependence on its neighbours, and the place of the Republic's populist movements continues across the political spectrum.
+
 		.
 		______________________________
 		SCENE - Germany
@@ -353,6 +354,7 @@ VOLUME - CODEX
 			After Tito's death, his successors pursued increasing centralisation in Belgrade, which many of the constituent republics resented as an effort to make the Federation in effect a Greater Serbia. Nationalist movements grew, and the first armed clashes of the Eurasian Wars followed when Serb paramilitaries staged a coup against the Bosniak parliament. The Federation fragmented in the crisis that followed, and the region has since remained a warzone. Its extremist groups have committed atrocities severe enough that the term "ethnic cleansing" entered wider use to describe them.
 
 			The Balkans now have no functioning federal government, and authority rests with armed factions and local power holders across former republic lines. The region's economy has collapsed under the conflict, with trade disrupted, infrastructure damaged, and agricultural and industrial production sharply reduced. Displacement is widespread, and the surviving institutions of the old federation, including its shared economic planning, have given way to informal networks and cross-border smuggling. Socially, the wounds of the wars of the 2000s and 2010s, and the atrocities committed in them, remain central to the lives of the region's people, and many communities are still divided along the lines the conflict created.
+
 		.
 		______________________________
 		SCENE - Turkiye
@@ -566,6 +568,7 @@ VOLUME - CODEX
 			Its position on the southern frontier placed it between Iran and Turkey, and the rivalries of those states shaped its strategic importance throughout the Cold War. After 2009, the collapse of central authority in the former Union left the republic in an uncertain position. Its constituent SSRs decided to bind together in the Greater Caucasian Federation; a commonwealth of autonomous republics, each largely maintaining only a pretence of Communist governance. Armed rebels in each province have remained a constant threat, and the republican governments are well aware that should the USSR reassert its authority, they would likely be forced back into its sphere.
 
 			The Caucasus's economy has traditionally rested on oil and gas, mining, agriculture in the valleys, and the transit routes that carry Caspian resources toward the Black Sea. The collapse of the Union's planning system has disrupted those industries, and pipelines and ports have changed hands among rival armed groups. Trade now depends on informal networks and cross-border arrangements with Turkey and Iran, and shortages and displacement are common in the lowlands. Socially, the region's many nationalities, whose grievances were held down under Soviet rule, now compete openly for power and territory, and the question of which group controls the republic's resources and borders remains central to its public life.
+
 		.
 		______________________________
 		SCENE - Kurdistan
@@ -580,6 +583,8 @@ VOLUME - CODEX
 			Kurdistan's economy is limited and precarious, resting on agriculture and pastoralism in the mountain valleys, informal cross-border trade, and whatever revenues the administration can extract from the territory it holds. Its isolation from international markets and the constant military pressure from Turkey and Iran have restricted investment and reduced the capacity of its institutions to deliver basic services. Socially, the republic's authority rests on the loyalty of a population that has endured decades of displacement and repression, but its governance is shaped by the demands of war. Debate among Kurds, both inside and outside the republic, continues over whether the PKK's revolutionary programme can deliver a durable settlement, or whether its military priorities will keep the Kurdish people's future subordinate to the struggle itself.
 
 		.
+
+
 	______________________________
 	EPISODE - Sub-Saharan Africa
 		______________________________
@@ -718,13 +723,15 @@ VOLUME - CODEX
 			Population: ~30 million
 			Capital: Antananarivo
 
-			Madagascar was a French colony until 1960, when it became independent under a government that inherited the colonial administrative structure. Its postwar politics were shaped by the tensions between the central highlands and the coastal peoples, and by the French interests that continued to dominate its trade and administration. The Free State's name sets it apart from the socialist and Islamic states of the continent, and its alignment in the Cold War was shaped more by its island geography and its economic ties to European and Indian Ocean commerce than by any firm ideological commitment. Its independence from the major blocs has allowed it to avoid the proxy wars that have consumed much of the mainland, though the wider contest for the Indian Ocean has never been far from its shores.
+			Madagascar was a French colony until 1960, when it became independent under a government that inherited the colonial administrative structure. Its postwar politics were shaped by the tensions between the central highlands and the coastal peoples, and by the French interests that continued to dominate its trade and administration. The Free State's alignment in the Cold War was shaped more by its island geography and its economic ties to European and Indian Ocean commerce than by any firm ideological commitment. Its independence from the major blocs has allowed it to avoid the proxy wars that have consumed much of the mainland, though the wider contest for the Indian Ocean has never been far from its shores.
 
 			The Free State is a republic whose government has favoured neutrality and commercial pragmatism over ideological commitment. Its institutions are formally democratic, but the political culture is shaped by regional networks and by the interests of the foreign firms that hold concessions in the country. Its foreign relations are cautious, maintaining working ties with the East African Union, the Western-aligned commercial powers, and the South African state, whose trade routes pass along the Indian Ocean coast. The Free State has generally avoided direct involvement in the continent's major conflicts, though its neutrality has been tested by the pressures of the wider contest for influence in southern Africa.
 
 			Madagascar's economy rests on agriculture, including rice, vanilla, and cloves, together with mining, fishing, and the export of raw materials through its ports at Toamasina and Mahajanga. Its wealth has been unevenly distributed, with the highlands and coastal cities holding most of the country's commercial activity, while rural communities depend on subsistence farming and informal trade. Socially, the island's population is diverse, and the balance between traditional social structures and the demands of a modern state remains a source of debate. Environmental degradation, including deforestation and soil erosion, has added to the pressures on rural livelihoods, and the question of whether the Free State can develop without depleting its natural base is an open one.
 
 		.
+
+
 	______________________________
 	EPISODE - Asia & Oceania
 		______________________________
@@ -820,15 +827,15 @@ VOLUME - CODEX
 		.
 		______________________________
 		SCENE - Northeastern China
-			Official name: Republic of Greater Manchuria
+			Official name: People's Republic of Greater Manchuria
 			Population: ~120 million
 			Capital: Shenyang
 
 			Manchuria was occupied by the Soviet Red Army in 1945, when Moscow's forces crossed into the region in the final weeks of the war against Japan. Its industrial base, built largely by Japanese capital and the wartime experiments of the Kwantung Army, was absorbed into the Soviet planning system, and the region became one of the most heavily industrialised parts of the bloc. Its alignment with Moscow was reinforced by the Wang Ming government's orthodox communism, which tied the Chinese state to the Soviet model for the next six decades. The region's postwar history is one of reconstruction on the ruins of wartime atrocity, and its memory of Japanese brutality has remained a central element of its public identity.
 
-			The Republic of Greater Manchuria is a warlord-held territory that emerged from the collapse of central authority in China after 2009. Its present rulers draw their legitimacy from the region's industrial and military heritage, and they have kept a fragile connection to the remnant Soviet state while resisting the pressures of rival Chinese warlord regions to the south and west. The Republic's name asserts a claim to the wider Manchurian homeland and its historic borders, a claim that its neighbours in Korea and the Soviet territories to the north regard with suspicion. Its relations with the Shahdom of Iran and the Islamic Republic of Eastern Turkestan are shaped by the distance between them and by the competing interests of the warlord regions that divide the former Chinese state.
+			The People's Republic of Greater Manchuria is a warlord-held territory that emerged from the collapse of central authority in China after 2009. Its present rulers draw their legitimacy from the region's industrial and military heritage, and they have kept a fragile connection to the central remnant while resisting the pressures of rival Chinese warlord regions to the south and west. The Republic asserts a claim to the wider Manchurian homeland and its historic borders, a claim that its neighbours in Korea and the post-Soviet territories to the north regard with suspicion.
 
-			Greater Manchuria's economy rests on heavy industry, coal, steel, and the engineering works that survived the collapse of Soviet planning. Much of this capacity has passed into the hands of warlords who control the factories, rail links, and the ports on the Yellow Sea, and output has fallen as supply chains have broken down. Trade flows through informal networks and armed arrangements, and the region's cities depend on the revenues that their commanders can extract from remaining industry. Socially, the population's memory of the Soviet era and its wartime experiences sits alongside the grievances of workers whose livelihoods have been lost, and debate continues over whether the republic's rulers can rebuild its industrial base or whether its wealth will continue to be carved up among armed factions.
+			Greater Manchuria's economy rests on heavy industry, coal, steel, and the engineering works that survived the collapse of Soviet planning. Much of this capacity has passed into the hands of warlords who control the factories, rail links, and the ports on the Yellow Sea, and output has fallen as supply chains have broken down. Trade flows through informal networks and armed arrangements, and the region's cities depend on the revenues that their commanders can extract from remaining industry. Socially, the population remains largely supportive of national reunification, while appreciating their greater autonomy.
 
 		.
 		______________________________
@@ -839,7 +846,7 @@ VOLUME - CODEX
 
 			Tibet was absorbed into the Chinese state in the twentieth century and remained under Chinese administration through the postwar decades, its Buddhist monastic institutions and Tibetan identity held in tension with a central government that rested on Han-dominated, orthodox communist rule. The region's alignment followed that of China as a whole, bound to the Soviet model through the Wang Ming government, but its Tibetan population never accepted that arrangement as settled. Resistance to central control was a constant feature of the region's politics, and the collapse of central authority after 2009 gave that resistance the opening it had long sought.
 
-			The Tibetan Free State is a warlord-held territory that declared independence after the Chinese state fragmented. Its government draws legitimacy from the monastic establishment and from the commanders who hold the plateau's garrisons and passes. The Free State's name signals a rejection of both the Chinese warlord regions that surround it and the Soviet-aligned order that once governed the country. Its relations with the Islamic Republic of Eastern Turkestan to the northwest and the Tajik Republic and Afghan Emirate to the west are cautious, and its border with the Republic of Greater Manchuria is marked by rival claims over the remnants of the Chinese state. The Free State's diplomatic recognition remains limited, and its foreign ties are mostly informal.
+			The Tibetan Free State is a warlord-held territory that declared independence after the Chinese state fragmented. Its government draws legitimacy from the monastic establishment and from the commanders who hold the plateau's garrisons and passes. Its relations with the Islamic Republic of Eastern Turkestan to the northwest and the Tajik Republic and Afghan Emirate to the west are cautious, and its border with the Republic of Greater Manchuria is marked by rival claims over the remnants of the Chinese state. The Free State's diplomatic recognition remains limited, and its foreign ties are mostly informal.
 
 			Tibet's economy rests on pastoralism, barley and other highland agriculture, mineral extraction, and the trade routes that cross the plateau. The collapse of central planning cut off the subsidies and supply chains that once tied the region to the Chinese economy, and the high passes have become difficult to traverse. Revenues are concentrated among the commanders and the monastic establishment, while herding and farming households depend on local barter and informal trade. Socially, the Free State's Tibetan majority and the Han communities that remain in its towns are divided by the legacy of the Chinese administration, and debate continues over whether the monastic order can sustain a stable government or whether the region's commanders will fracture it into smaller domains.
 
@@ -938,14 +945,14 @@ VOLUME - CODEX
 		______________________________
 		SCENE - Indian Subcontinent
 			Official name: Federal Republic of Akhand Bharat
-		Population: ~1.6 billion
-		Capital: New Delhi
+			Population: ~1.6 billion
+			Capital: New Delhi
 
-		The Indian Subcontinent was the one part of the British Empire that saw no change at the end of the Second World War. The Raj remained under direct British rule, and the postwar settlement kept its princely states and provinces under a centralised administration. A Hindu nationalist uprising, sponsored by the Imperial Japanese Navy during its Pacific offensive, broke British control, and became the basis of the federal state that followed. The subcontinent was never partitioned, and the union has been held together by force since the postwar decades.
+			The Indian Subcontinent was the one part of the British Empire that saw no change at the end of the Second World War. The Raj remained under direct British rule, and the postwar settlement kept its princely states and provinces under a centralised administration. A Hindu nationalist uprising, sponsored by the Imperial Japanese Navy during its Pacific offensive, broke British control, and became the basis of the federal state that followed. The subcontinent was never partitioned, and the union has been held together by force since the postwar decades.
 
-		The Federal Republic of Akhand Bharat is a federal state in which the Hindu nationalist junta controls the central government, the armed forces, and the federal states that make up the union. Its constitutional order grants the centre broad powers over the constituent states, and elections are held within limits set by the ruling party. Its foreign relations are shaped by its hostility to the Ba'athist and Islamist powers to its west, its suspicion of the Soviet remnant, and its ties to the American-led bloc. Its treatment of minority populations has repeatedly drawn condemnation from its neighbours.
+			The Federal Republic of Akhand Bharat is a federal state in which the Hindu nationalist junta controls the central government, the armed forces, and the federal states that make up the union. Its constitutional order grants the centre broad powers over the constituent states, and elections are held within limits set by the ruling party. Its foreign relations are shaped by its hostility to the Ba'athist and Islamist powers to its west, its suspicion of the Soviet remnant, and its ties to the American-led bloc. Its treatment of minority populations has repeatedly drawn condemnation from its neighbours.
 
-		The Federal Republic's economy rests on manufacturing, textiles, agriculture, services, and a large urban workforce concentrated in the northern and southern industrial centres. Its scale gives it considerable weight, but the benefits of growth have been unequally shared, and rural poverty and unemployment among young people have fed a rising tide of unrest. Socially, the union's religious and linguistic divisions have been enforced through the apparatus of the federal state, and the rights of Muslim, Christian, and Dalit communities have been steadily narrowed, along with several ethnic minorities in its east. Debate continues over whether the Republic can contain the discontent building in its provinces, or whether the revolt that many observers now expect will break the union apart.
+			The Federal Republic's economy rests on manufacturing, textiles, agriculture, services, and a large urban workforce concentrated in the northern and southern industrial centres. Its scale gives it considerable weight, but the benefits of growth have been unequally shared, and rural poverty and unemployment among young people have fed a rising tide of unrest. Socially, the union's religious and linguistic divisions have been enforced through the apparatus of the federal state, and the rights of Muslim, Christian, and Dalit communities have been steadily narrowed, along with several ethnic minorities in its east. Debate continues over whether the Republic can contain the discontent building in its provinces, or whether the revolt that many observers now expect will break the union apart.
 
 		.
 		______________________________
@@ -980,7 +987,7 @@ VOLUME - CODEX
 			Population: ~200 million
 			Capital: Jakarta
 
-			Indonesia was a Dutch colony until it fell to the Imperial Japanese Navy during the Second World War, and the Japanese occupation was followed by a contested independence in which nationalist forces fought to break from the postwar colonial order. The Republic that emerged was never fully sovereign, since the Commonwealth of Oceania established puppet governments across the archipelago and extracted its resources under military supervision. The Republic's name marks it as a non-communist state, and its alignment in the Cold War was shaped by its dependence on the American-led camp and by the Commonwealth's regional dominance. Its position on the Indian Ocean and the Malacca Strait made it a strategic prize for the powers that competed for the southern seas.
+			Indonesia was a Dutch colony until it fell to the Imperial Japanese Navy during the Second World War, and the Japanese occupation was followed by a contested independence in which nationalist forces fought to break from the postwar colonial order. The Republic that emerged was never fully sovereign, since the Commonwealth of Oceania established puppet governments across the archipelago and extracted its resources under military supervision. The Republic's alignment in the Cold War was shaped by its dependence on the American-led camp and by the Commonwealth's regional dominance. Its position on the Indian Ocean and the Malacca Strait made it a strategic prize for the powers that competed for the southern seas.
 
 			Indonesia is a republic in which the formal institutions of an elected government operate under the shadow of the Commonwealth of Oceania. Its presidency and legislature are chosen through elections, but the armed forces and the security services have historically held decisive influence over the executive. Its foreign relations are shaped by its dependence on Oceanic military and commercial arrangements, which have constrained its ability to act independently, and it maintains ties with the American bloc that serve as a counterweight to Canberra's influence. Its relations with the Federation of Southern China and the Federation of Indochina are cautious, reflecting the wider contest for the South China Sea.
 
@@ -1019,13 +1026,15 @@ VOLUME - CODEX
 			Population: ~10 million
 			Capital: Jayapura
 
-			Papua was part of the Dutch East Indies until the Second World War, when Imperial Japanese forces occupied the western half of New Guinea. After 1945 the territory was not returned to the Dutch or absorbed into the Republic that emerged in Indonesia, but was instead placed under the influence of the Commonwealth of Oceania, which built a client administration in the highlands and coast and extracted its resources under military supervision. The Papua Democratic Republic's name marks it as a democratic state, but its independence was shaped from the start by Canberra's puppet governments and by the wider Oceanic contest with the Indonesian republic next door.
+			Papua was part of the Dutch East Indies until the Second World War, when Imperial Japanese forces occupied the western half of New Guinea. After 1945 the territory was not returned to the Dutch or absorbed into the Republic that emerged in Indonesia, but was instead placed under the influence of the Commonwealth of Oceania, which built a client administration in the highlands and coast and extracted its resources under military supervision. Its independence was shaped from the start by Canberra's puppet governments and by the wider Oceanic contest with the Indonesian republic next door.
 
 			The Papua Democratic Republic is a republic with an elected assembly and a president, though its institutions operate under the shadow of the Commonwealth's security services. Elections are held, but candidates who challenge Oceanic interests or the dominance of the coastal elite face police harassment and exclusion. Its foreign relations are shaped almost entirely by its dependence on Canberra, and its government has little room to act independently of Oceanic military and commercial arrangements. Its border with Indonesia remains a source of tension, and its relations with the American bloc are mediated through the Commonwealth.
 
 			Papua's economy rests on copper, gold, timber, and the mining concessions that Oceanic and foreign firms hold across the highlands, with the revenues flowing mainly to the Commonwealth and to a small domestic elite. The rural population depends on subsistence agriculture and informal labour, and the highland communities whose land has been taken for mines have borne the heaviest costs. Socially, the territory's many languages and clan networks sit uneasily beside a state whose authority is enforced by outside security forces, and debate continues over whether Papuan self-determination can be realised while the Commonwealth's client structures remain in place.
 
 		.
+
+
 	______________________________
 	EPISODE - The Americas
 		______________________________
@@ -1182,9 +1191,5 @@ VOLUME - CODEX
 			The Peruvian Federation is a federal republic in which a federal congress and a president hold executive authority, and the constituent regions of Peru and Ecuador retain substantial powers over local affairs. The armed forces have historically exercised decisive influence over the federal government, and the balance between the centre and the regions has been a constant source of friction. Its foreign relations are oriented toward the American bloc, and its relations with the Bolivarian Republic of Gran Colombia to the north are hostile, reflecting the wider contest for the Andes between Washington's partners and the anti-American republic.
 
 			The Federation's economy rests on copper, silver, fishing, natural gas, and agriculture, with the port of Lima and the coastal fisheries forming the core of its commercial life. Mining and fishing concessions are concentrated among foreign firms and a domestic elite, while highland and Amazonian communities bear the costs of extraction. Socially, the divide between the coast, the Andes, and the Amazon shapes politics across the federation, and debate continues over whether the union can deliver a fairer share of its resources to the regions, or whether its centre will continue to serve the interests of capital and the military.
-
-		.
-		______________________________
-		SCENE - 
 
 		.

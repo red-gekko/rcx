@@ -1111,14 +1111,14 @@ VOLUME - Wolves Among Sheep
 		SCENE
 			It had been a long night.
 			But nights still end, and give way to dawn. The Earth didn't stop spinning, even if it felt like it had.
-			Back in Belson, a man in a creased trenchcoat stood at the scene, rubbing tired eyes beneath short, receding brown hair. He had a detective's badge, a beer belly under his shirt, and stubble from too many late nights. He looked up, and let a spatter of rain fall onto his face. He closed his eyes, sighed, and looked back at the scene.
+			Back in Belson, a man in a creased blue trenchcoat stood at the scene, rubbing tired eyes beneath short, receding brown hair. He had a detective's badge, a beer belly under his shirt, and stubble from too many late nights. A tanned flat cap sat above his crown. He looked up, and let a spatter of rain fall onto his face. He closed his eyes, sighed, and looked back at the scene.
 			"DI Henry Naismith, Serious Crime." he introduced himself. He wasn't a local - he spoke with a tame, but definitive Leeds accent. "What's the story?"
 			"We're still not sure, sir." the FI shrugged. "Catastrophic trauma at the base of the skull. At first glance, it looks like a contact shotgun blast under the jaw, the kind where gases blow the skull apart, but..."
 			"But?"
 			"There's nothing. No pellets, no casing, no gunpowder residue, not even soot. The pattern of fractures and tissue disruption doesn't quite match a firearm, either. Honestly... it's more consistent with massive blunt-force trauma. Almost as if..." he hesitated, glancing back at the corpse. "As if someone punched him."
 			"Punched? No, that's not possible." Naismith shook his head incredulously.
-			A young South Asian woman in a PC uniform approached the pair.
-			"Sorry to bother you, sirs." she said. "PC Nina Chowdhury."
+			A young woman in a turtleneck jumper, leather jacket, and jeans approached the pair. She had her hair in a tight bun, and took a quick breath before speaking.
+			"Sorry to bother you, sirs." she said. "DC Nina Chowdhury."
 			"Not at all." Naismith smiled. "DI Naismith."
 			She shook his hand. "Um, I've just had the super on the radio, asking if we're any closer to identifying the vic?"
 			"From the state of the head, we've done a bloody good job identifying him as human." the FI snarked. "If your super's giving you grief, tell him to take it up with the FC."
@@ -3683,7 +3683,7 @@ VOLUME - Wolves Among Sheep
 			Declan smiled, and headed into the back of the chapel. He hesitated, and opened the door.
 
 			"Good morning, Father." Naismith began. "DI Naismith, Serious Crime."
-			"PC Chowdhury." Nina smiled, offering her hand.
+			"DC Chowdhury." Nina smiled, offering her hand.
 			"Good morning." Declan bowed his head, shaking Nina's hand. "Father Declan. Apologies for keeping you - I was taking confessions."
 			"Hah. Wish I could get people to confess to me." Naismith snarked. "We won't keep you long - we just had a few questions is all."
 			"Right..." Declan sighed, sitting down.
@@ -4178,7 +4178,7 @@ VOLUME - Wolves Among Sheep
 			His skin was a deep, mossy green. His ears were huge, and almost bat-like. His yellow eyes scowled as he rose, clutching his ragged clothes closer for warmth.
 			Next to him, however, was the 'main event.'
 			Enormous. At least 8 feet tall. Similarly greenskinned. He stumbled to his thick feet, scratching absently at his head. He wore a vacant expression - unlike his little brother, he didn't seem to recognise the insult.
-			The two didn't have names - not like most did, anyway. They were lab-born in the Dominion of Alaska, not that they remembered much. They were discarded when funding dried up, at age 12.
+			The two didn't have names - not like most did, anyway. They were lab-born in the Tsardom of Alaska, not that they remembered much. They were discarded when funding dried up, at age 12.
 			Initially, they had a lucrative career as pit fighters. Lucrative for their owners, that is. Before long, a travelling circus picked them up. They paid a pretty penny to enslave the twins.
 			They didn't get names. No, names are what you give those you value somewhat.
 			Instead, they got insulting titles.
@@ -4560,7 +4560,7 @@ VOLUME - Wolves Among Sheep
 			He grinned, and pulled up his hood.
 
 			"Alright... I may be the squad's rookie, but there's no way this was some random home invasion, right?" Nina began.
-			"Keep this up, you'll make detective in no time." Naismith chuckled. "To be fair, you've got good intuition."
+			"They teach you that in the academy?" Naismith chuckled. "Kidding. You've got good intuition."
 			"Thanks, sir." she beamed. "Anyway... I ran a search on those two - they're Vince Barrett's foster-kids."
 			Naismith stroked his chin. "And the goons had the gold teeth. But... there's no way Casale would send a hit after Barrett's kids. That'd start a war."
 			"Maybe someone wants that." she shrugged.
@@ -5443,7 +5443,7 @@ VOLUME - Wolves Among Sheep
 			"Having Naismith eliminated would bring increased scrutiny." the Commandant sighed. "How extensive are your protocols?"
 			"Very, sir. I think I can keep the inquiry under wraps."
 			"How?"
-			"Well, we've been seen to assign officers from Serious Crime onto the case. I've assigned a has-been from the department - DI Henry Naismith - as well as a rookie, PC Chowdhury. I'll reduce all resources available to them. As long as I keep pestering them for a result, the politicians can tick their boxes and this whole thing will be ignored."
+			"Well, we've been seen to assign officers from Serious Crime onto the case. I've assigned a has-been from the department - DI Henry Naismith - as well as a rookie, DC Chowdhury. I'll reduce all resources available to them. As long as I keep pestering them for a result, the politicians can tick their boxes and this whole thing will be ignored."
 			"And if the 'rookie and the has-been' end up finding something?"
 			"Then I'll take action."
 			"You'd better." the Commandant growled, before hanging up.
@@ -5679,11 +5679,11 @@ VOLUME - Wolves Among Sheep
 		______________________________
 		SCENE
 			In a police interview room sat a young man. His solicitor, an aged man with a sleepy demeanour, was sat next to him. DI Naismith entered, and pressed the 'record' button. Nina sat next to him. She began.
-			"Police Interview of Mr. Colin Nichols, in the presence of his solicitor, Mr. William Burleigh, by Detective Inspector Naismith and Police Constable Chowdhury. For the tape, please identify yourselves."
+			"Police Interview of Mr. Colin Nichols, in the presence of his solicitor, Mr. William Burleigh, by Detective Inspector Naismith and Detective Constable Chowdhury. For the tape, please identify yourselves."
 			"DI Naismith."
 			"William Burleigh." the solicitor said, slowly - like he was half-asleep.
 			"Uh--Colin Nichols."
-			"PC Chowdhury. Colin Nichols, you do not have to say anything, but it may harm your defence if you do not mention, when questioned, something which you later rely on in court. Anything you do say may be given in evidence."
+			"DC Chowdhury. Colin Nichols, you do not have to say anything, but it may harm your defence if you do not mention, when questioned, something which you later rely on in court. Anything you do say may be given in evidence."
 			"I--I swear, I didn't do nothing." Colin began.
 			"Let's start from the beginning." Naismith interjected. "You and your friends were at the Hog and Hounds when the incident took place. What were you doing there?"
 			"I, uh... we were... we were having a drink."
@@ -7190,7 +7190,7 @@ VOLUME - Wolves Among Sheep
 			"It's all about pacing, idiot." he jeered, leaning back.
 			Amy laughed. "Right, I'm getting a taxi - all alone."
 			"Womp womp." Connor heckled. "Where's Trey?"
-			"Ughhh..." he groaned, as he came out from the toilets. "I'd give it five hours if I were you..."
+			"Ughhhh..." he groaned, as he came out from the toilets. "I'd give it five hours if I were you..."
 			"Did you spew?" Connor giggled. "Fuckin' lightweight. Anyway, Amy's getting a taxi."
 			"Oh, cool, me too." Trey nodded. "I can crash round yours tonight, right?"
 			"Throw up anywhere except the bathroom or Connor's bedroom, and I will castrate you." Amy hissed. "Throw up in his bed, and I'll pay you twenty quid."
@@ -7336,7 +7336,7 @@ VOLUME - Wolves Among Sheep
 			"Hm." Chloe replied, deep in thought. "Well, you were right - I never did polo." she chuckled.
 			"If it makes you feel better, neither did I. Pretty sure I've had Polio, though." he quipped. They both laughed.
 			"So, your travels?" he asked, head tilted.
-			"USA, Brazil, Egypt, Japan, Australasia - and we've toured all over Europe." she checked off.
+			"America, Brazil, Egypt, Japan, Australasia - and we've toured all over Europe." she checked off.
 			Connor nodded, smiling. "I've always wanted to go to Egypt - see the pyramids and whatnot."
 			"They're beautiful." she smiled warmly. "It's a little harder to go since the Islamic Revolution, but they rely quite heavily on tourism, so Cairo's pretty safe."
 			He chuckled. "Wish I was as well-travelled."
@@ -8992,7 +8992,7 @@ VOLUME - Wolves Among Sheep
 			Naismith sat across from him, a folder open on the table. He hadn't said a word yet. Just watched.
 			The silence stretched.
 			Finally, Naismith leaned back and pressed the button on the tape recorder.
-			"Interview commenced at 10:47. Present are DCI Henry Naismith and PC Nina Chowdhury, interviewing suspect Connor Barrett. Mr. Barrett," he began, his tone conversational. "This isn't the first time we've met, is it?"
+			"Interview commenced at 10:47. Present are DCI Henry Naismith and DC Nina Chowdhury, interviewing suspect Connor Barrett. Mr. Barrett," he began, his tone conversational. "This isn't the first time we've met, is it?"
 			"That a question?"
 			Naismith chuckled. "We keep running into each other. Took me a moment, but I thought I recognised you on Bonfire Night. I was chasing... a suspect, let's call him - and bumped right into you. Before that, I took your witness statement after Christian Dobel sent men to murder you."
 			Connor's jaw tightened. "That wasn't my fault."
@@ -10119,7 +10119,7 @@ VOLUME - Wolves Among Sheep
 		Amy learns the truth
 		______________________________
 		SCENE
-			Morning finally came. Naismith and Nina stood in the office of Chief Constable Ronald Dorsey. Boath were wearing more bandages and medical dressings than they were clothes.
+			Morning finally came. Naismith and Nina stood in the office of Chief Constable Ronald Dorsey. Both were wearing more bandages and medical dressings than they were clothes.
 			"DNA analysis on the hand has come back, sir. It's... enigmatic, to say the least." Naismith opened.
 			"What do you mean, Naismith?"
 			"Well, sir... according to the FIs..." he began.
@@ -10257,6 +10257,8 @@ VOLUME - Wolves Among Sheep
 			"Of course, sir." Morland nodded. "Anything else?"
 			"Can this 'Derrington' be turned to our cause?"
 			"I... no, my lord. She's a cripple. She should have died at birth - her intellect notwithstanding."
+			Oxford's nose flared. "She is of royal stock, Mr. Morland. The blood of emperors runs through her veins. Show some fucking respect."
+			"Y-yes, sir, sorry, sir..."
 			Oxford thought for a moment, before looking at his phone again - a profile of Chloe.
 			"She's friends with the Werewolf." he began. "But she doesn't know it's him. As I understand it, a hand from him should make its way to you. Have her study it too. Reverse engineer it, if you can. We are in dire need of more serum. And... see if we can make any improvements to Progeny."
 			"Of course, sir." Morland clicked his heels.
@@ -10690,8 +10692,7 @@ VOLUME - Wolves Among Sheep
 			"Damn." Connor shuddered. "Hungry fuckers."
 
 			Ivan chuckled. He lit a cigar, and offered one. Connor cocked his eyebrow, before taking it.
-			"Cuban. Very good. Long live Comrade Castro." Ivan smirked.
-			"Viva la revolution." Connor grinned back. "You know, nicotine doesn't really affect us anymore."
+			"You know, nicotine doesn't really affect us anymore."
 			"*That's* why my cravings have been so bad!" Ivan laughed.
 			Connor chuckled, enjoying the moment of levity. He took a deep breath.
 			*FWOOSH!*
@@ -11161,7 +11162,17 @@ VOLUME - Wolves Among Sheep
 			"To be fair, my answer was basically a yacht that can go places other than 'wet.'"
 			The two chuckled again, and shuffled as they found comfier spots.
 			"When I was a kid, my uncle used to take us over to Ireland every so often. We had a cousin out there - I say cousin. He was my granny's nephew - her sister married Shelta, so he grew up travelling. We'd spend a week or so in his caravan, eating half-cooked sausages and shovelling horse shit."
-			She giggled. "That sounds like fun. My family's idea of a holiday was going to some miserable high-rise hotel. When we'd go to New York, I'd sneak off at night time and just wander around. Looking back, it was probably really dangerous, but I loved it."
+			She giggled. "That sounds like fun. My family's idea of a holiday was going to some miserable high-rise Manhattan hotel, or going out to see relatives in Aleyska."
+			"Aleyska?"
+			"Oh - Alaska." she nodded. "We have--we have family out there. Remember how I mentioned my mum's side were Russian emigres?"
+			"Ah, right. You've met the Tsar, then?" he quipped.
+			She chuckled, and played with her hands.
+			"What's Alaska like?" he asked.
+			"Um... it's cold." she said awkwardly.
+			For a split second, she was there again.
+			No, Chloe. Don't go there again.
+			She blinked hard, and cleared her throat.
+			"Anyway, when we'd go to New York, I'd sneak off at night time and just wander around. Looking back, it was probably really dangerous, but I loved it."
 			"I've always wanted to see New York." Connor smiled. "Then again, it seems similar to here, anyway."
 			"I had noticed that." she nodded. "The skyscrapers, the underground, the big island just off the coast..."
 			"Oh yeah, Brynmore." Connor chuckled. "Called 'The Venice of Britain' by people who've never been to Venice."
@@ -13556,7 +13567,7 @@ VOLUME - Wolves Among Sheep
 			The heart monitor put out a regular tune, as Archie groaned softly.
 			He was wrapped in bandages and casts, and doped up to his eyeballs.
 			The monitor quickened slightly, as a pair of figures walked in.
-			"Archie Twyler." one began. "I'm DI Naismith, this is PC Chowdhury."
+			"Archie Twyler." one began. "I'm DI Naismith, this is DC Chowdhury."
 			"Ugh... what do you want?"
 			"Maybe you can start at the beginning." Naismith scowled. "How'd you get those injuries?"
 			"It was that Werewolf cunt. He--he jumped in through the window. He was trying to kill me!"
@@ -19233,8 +19244,8 @@ VOLUME - Wolves Among Sheep
 			He glanced at her. "So... how does it actually work? I mean, are you, like... anywhere near the throne?"
 			She hesitated. "20th. It was 21st, but..."
 			"...but?"
-			"But nothing." she shook her head quickly. "Um... and I'm 43rd in line to be Tsarina of the Dominion of Alaska."
-			"All I'm hearing is, you need some handsome young Irishman to arrange a series of little 'accidents,' and you'd be empress, eh?" he grinned cheekily.
+			"But nothing." she shook her head quickly. "Um... and I'm 23rd in line to be Tsarina of the Dominion of Alaska. Or, 'Aleyska,' as it's known over there. Of course, I'd have to convert to Eastern Orthodoxy to actually claim the throne - not that I would anyway."
+			"All I'm hearing is, you need some handsome young Irishman to arrange a series of little 'accidents,' and you'd be queen of two countries, eh?" he grinned cheekily.
 			"My first act would be to pardon you." she quipped back. "It's not the worst idea."
 			"Close, though."
 			At that, both laughed. Then, William entered.
@@ -19268,10 +19279,10 @@ VOLUME - Wolves Among Sheep
 			"[Good, good! I'm not learning anything, as usual!]" Chloe smirked.
 			Sveta laughed. "[Haha! As it should be.]"
 			Connor looked at Chloe, amazed. "I didn't know you spoke Russian!" he said. She smiled.
-			"Well, we have Russian family. But mainly, I learned it for Sveta."
+			"Well, we have Russian family, like I said. But mainly, I learned it for Sveta."
 			She gestured to Sveta, who nodded and smiled.
 			"She is a good girl. Very bright." Sveta said, this time in English. "You are her friend?"
-			"Uh, yes, we're friends." Connor said. Chloe smiled, as she put on her glasses.
+			"Uh, yes, we're friends." Connor nodded. Chloe smiled, as she put on her glasses.
 			"Oh, good morning Julia!" she beamed.
 			"Good morning, Chloe!" she smiled back.
 			Chloe turned to Sveta. "[How have things been since I was away?]"
@@ -19299,10 +19310,14 @@ VOLUME - Wolves Among Sheep
 			"Hello, dear! You're looking very well!" he said loudly. His voice was hoarse, and his eyes were clouded by cataracts.
 			Chloe turned. "Connor, this is my grandad, Oliver." she smiled.
 			Connor put his hand out. "Hello, Oliver! How are you?"
-			"Hello there, young man!" Oliver said, taking Connor's hand. "You're growing up so fast. How is school going?"
+			"Hello, Victor!" Oliver said, taking Connor's hand. "You're growing up so fast. How is school going?"
 			Connor tilted his head slightly, and William rubbed the bridge of his nose. Chloe leaned in.
-			"Just go along with it." she whispered.
-			Connor nodded. "School's going well!"
+			"He, um, thinks you're someone else. Just go along with it." she whispered.
+			Connor nodded. "School's going well, thanks!"
+			"Excellent." Oliver beamed proudly. "Learning anything new?"
+			"Um, biology, mainly." he nodded. "Chloe's been teaching me loads."
+			"Oh, excellent." Oliver smiled.
+			William cleared his throat. "Shall we get some food?"
 
 			Breakfast went quickly, and Connor excused himself to the bathroom. He cocked his eyebrow in bemusement at the soft, cushioned toilet seat - then sank into it as he sat down, reclining in relaxation.
 			Bourgeois decadence had its perks, it seemed.
@@ -19333,12 +19348,13 @@ VOLUME - Wolves Among Sheep
 			"I guess being autistic as all hell has some advantages." Connor grinned.
 			Both laughed, enjoying the moment.
 			"Do I need to call your grandad 'my Lord,' or something?"
-			She chuckled. "No. I mean, he *is* a Lord, but he never cared for it. He's on medical leave from Parliament, at the moment. When he... when the time comes, it'll pass down to my dad, and then one day, me. 'Baronness Derrington.'"
+			She chuckled. "No. I mean, he *is* a Lord, but he never cared for it. He's on medical leave from Parliament, at the moment. When he... when the time comes, it'll pass down to my dad, and then one day, me. 'Baroness Derrington.'"
 			"Damn." Connor raised his eyebrows. "You gonna take it?"
 			"I... I don't know how much of a say I get." she admitted. "But, if I get the choice, I'll pass. There are quite a few paths I'd be happy to see my life go down, but being even more enmeshed in the aristocracy is definitely not one of them."
-			"Hey, I'll take it. Except, Baron Barrett sounds silly." he quipped.
+			"Hey, I'll take it. Except, Baron Barrett sounds silly." he quipped. "I'll take Tsar and King as well, if you're selling. Don't suppose there's any duchies I could haggle for, too?"
 			She giggled, and leaned back - relaxed, a little.
-			"Um... you mentioned a name, earlier." he began softly.
+
+			"Um... you mentioned a name, earlier." he began softly. "And your grandad did too. Stop me if I'm being nosey, but--"
 			"Victor." she nodded, a look of pain crawling up her face.
 			"We--we don't have to talk about it, if you'd rather not." he said quickly.
 			"No, it's--it's fine." she smiled, before leading him onwards.
@@ -19348,17 +19364,18 @@ VOLUME - Wolves Among Sheep
 			"This was Victor's room." she began slowly, picking up a framed photograph. "And this was Victor."
 			Connor took the picture, and looked at it for a while.
 			He was clearly Chloe's brother - he had pale skin and an army of freckles, along with those bright green eyes he loved to get lost in. He had curly black hair, and thick eyebrows.
-			"My twin brother." she said at last.
+			"My twin brother." she said at last. "That's why I'm 20th in line of succession. The British throne is male-preference primogeniture - me being older than him by a minute didn't count. Not that it... not that it matters, now. Or that I care, for the record."
 			"I... I'm so sorry." he whispered. "And I know you're probably fed up of hearing that, but--"
 			"It's fine." she smiled sadly, before sighing again.
 			"Victor was... he was the perfect child. Remember how I said I never met my mother's expectations? He did. He was never diagnosed with VS, he was perfectly healthy and able... he was her golden boy."
 			A hint of resentment was palpable in her voice - something she was ashamed of. She hated that she still felt that way.
 			"Um... you don't have to say, but--"
-			"Skiing trip." she nodded. "2008. Family skiing trip in the Alps. We were eleven. I had to stay at the lodge, along with grandad, because of my epilepsy - back then, I was still getting convulsive seizures semi-regularly. They got to go out, having a good time... until..."
+			"Skiing trip." she nodded. "2008. Family holiday in Alaska. Cousins from either side. We were eleven. I had to stay at the lodge, along with grandad, because of my epilepsy - back then, I was still getting convulsive seizures semi-regularly. They got to go out, having a good time... until..."
 			"Hey, hey..." Connor cut in, hugging her. She sank into his chest, and sniffled.
 			"Thanks..." she smiled, before wiping her eyes. "He'd been ill for a few weeks by then. It was getting worse, but he refused to tell mum and dad. I guess, he saw how *I* had been treated for so long, and was worried he might get the same fate. I didn't clock it at the time, of course, but... well, the onset of VS is typically preceded by getting more and more unwell over a few weeks, before... before your first seizure. I had mine as a baby - he had his on the slopes."
 			"Oh..." Connor looked down. "I..."
 			She smiled softly, eyes still wet. "I know. There's no words, are there? I sure as hell didn't know what to say. It was early hours when they came back - they finally found him. I remember sitting up until late, getting angrier and angrier that they got to have fun without me, until my parents walked in through the door. Mum didn't say anything - dad sat down with me, and... broke the news."
+			She took a deep breath. "After that, my parents only got worse. Mum got even colder, while dad went from being a little overbearing to straight-up coddling. I don't... blame them, it was hard. But... they've never acted like I lost a brother that day, too."
 			Connor looked into her eyes, and held her hands gently.
 			"...thank you for sharing this with me." he finally said.
 			She bowed her head, and wiped her eyes. "Anyway, um... let's get out of here."
@@ -19551,7 +19568,7 @@ VOLUME - Wolves Among Sheep
 			"I won't tell anyone else." Connor nodded, accepting the situation as it was.
 
 			He hesitated, but cleared his throat.
-			"I, uh... I wanna show you both something."
+			"I, uh... I wanna show you something."
 			Amy tilted her head as he stood.
 			He logged into the computer. "I, uh... I did some digging. About your mum. I found this."
 			He brought up a photograph of two people - a young woman, and an older man.
@@ -19574,7 +19591,7 @@ VOLUME - Wolves Among Sheep
 			She paused. Then she turned, and embraced her brother.
 			"Thank you... really. This means a lot."
 			"Don't mention it." Connor smiled warmly.
-			She stretched out, yawning. "I'd better get to bed, I've got work tomorrow."
+			She stretched out, yawning. "I'd better get to bed, I've got work tomorrow at the shelter."
 			"One more thing - I found a few more photos of her. I'll send them over to you - let you go over them in private."
 			She squeezed him tight. It took a while for her to let go.
 			"See you later, sis." he nodded.
@@ -19742,9 +19759,9 @@ VOLUME - Wolves Among Sheep
 			Her mind turned to when she did her insulin at Connor's. How he didn't care. How he encouraged her. She injected herself, and opened the door.
 			As she came out, and saw Sveta preparing Oliver for dinner - including doing his insulin.
 			She looked over at Chloe. "[I'm sorry, dorogaya.]"
-			Chloe smiled softly, and helped her bring Oliver to the table.
+			Chloe smiled softly, and helped her bring Oliver to the table. The family had just finished saying Grace.
 			They all began eating their dinner. You'd need one of their carving knives to cut the tension in the air.
-			The silence was broken when Johnathan began talking. "So, did you hear the King's Speech this morning?" he asked.
+			The silence was broken when Jonathan began talking. "So, did you hear the King's Speech this morning?" he asked.
 			"It was lovely. Very inspiring." Catherine beamed.
 			Chloe rolled her eyes. "Speaking of, what exactly do we call him? 'The King?' 'His Majesty?' 'Cousin Mickey?'"
 			William had to physically force his laugh into a cough. "Hah-ach-aha-ch-ahem!" he spluttered. "Sorry, I think I swallowed a bit of bone."
@@ -19753,14 +19770,26 @@ VOLUME - Wolves Among Sheep
 			"Were we... more closely related, I'd say calling him Uncle would be acceptable. But 'The King' works best." William nodded.
 			"If it weren't for that damn stupid law, my mother would've been queen." Oliver chimed in, smiling. "Queen Adelaide - that's what dad used to call her."
 			"That's lovely." Chloe smiled warmly, brushing his hand.
-			Oliver beamed. "Where's that young man, by the way? The one you brought over for breakfast?"
+			"Did the Tsar do a speech?" William asked, cutting some turkey.
+			"The Russian Orthodox Church doesn't celebrate Christmas until the 7th of January." Catherine shook her head. "I'll be attending a service then, too, for appearances."
+			Sveta rolled her eyes a little. "Who is the Tsar, these days? They seem to change every five minutes."
+			"Better than the government in Moscow." Catherine bit back.
+			William cleared his throat. "It's Nicholas III, to answer your question."
+			"So, cousins Mickey and Nicky." Chloe quipped.
+			William and Sveta chuckled, while Catherine scowled.
+			Oliver piped up. "Where's that young man, by the way? The one you brought over for breakfast?"
 			"Dad, that was the other d--" William began.
 			"Oh, he had to go home early." Chloe cut in softly. "But he said he very much enjoyed your company."
-			"Oh, good." Oliver nodded happily. "I enjoyed his company, too."
 			Sveta smiled proudly.
+			"Oh, good." Oliver nodded happily. "I enjoyed his company, too. Anyway, where's the little man?"
+			"The... little man?" William cocked an eyebrow. "You'll have to be more specific, dad."
+			"Oh, I guess he's not so little these days." Oliver grinned. "Victor! Dinner's ready!"
+			The table went quiet. Deathly quiet.
+			Chloe hesitated, before putting her hand on his. "V-Victor's feeling a little peaky tonight, grandad. He'll be down later."
+			"Oh, poor thing." Oliver nodded, before going back to his food.
 			At that, Julia and Jonathan, who had finished their dinners, rose. They took their plates to the kitchen - taking deep breaths as if the air was softer.
 			"So..." William began awkwardly. "Will you be seeing that Connor again?"
-			"He's one of my friends, so yes." she nodded curtly.
+			"He's one of my friends, so yes."
 			Catherine scoffed.
 			"Something to say?" Chloe rolled her eyes.
 			"Three months in Drackhill and you're already hanging out with boys like that." she shrugged.
@@ -19791,7 +19820,7 @@ VOLUME - Wolves Among Sheep
 			"I said, 'Go fuck yourself.' Quit hassling me and eat your dinner." she growled.
 			The clattering of cutlery being dropped onto plates filled the air, before it went deathly quiet.
 			"I have had it with this. Ever since you moved down to that wretched town! You have turned into an uncouth, disobedient brat!"
-			"Shut up. I'm tired. I'm tired of you constantly harassing me. Ooh, Chloe, don't speak Russian! Ooh, Chloe, don't do your insulin at the table! Ooh, Chloe, don't go to Drackhill! Ooh, Chloe, I didn't like that boy! For someone who's held a grudge against me since my birth, you sure do seem to give a lot of pointless, stupid input! Well, I'm sorry I'm not the perfect kid! Sorry I'm not the one you wanted! Because let's be real, mum - let's be real! If it were up to you, you'd have happily had *me* going down those slopes, instead of him!"
+			"Shut up. I'm tired. I'm tired of you constantly harassing me. Ooh, Chloe, don't speak Russian! Ooh, Chloe, don't do your insulin at the table! Ooh, Chloe, don't go to Drackhill! Ooh, Chloe, I didn't like that boy! For someone who's held a grudge against me since my birth, you sure do seem to give a lot of pointless, stupid input! Well, I'm sorry I'm not the perfect kid! Sorry I'm not the one you wanted! Because let's be real, mum - *let's be real!* If it were up to you, you'd have happily had *me* going down those slopes, instead of *him!*"
 			"HOW DARE YOU?!" Catherine screamed. William banged the table with his cutlery.
 			"ENOUGH!" he barked. "Chloe, go to your room."
 			Chloe stood up and pushed past Catherine, storming upstairs and slamming her door. Noise could be heard from her bedroom, as she threw herself on her bed and screamed into her pillow.
@@ -19850,10 +19879,13 @@ VOLUME - Wolves Among Sheep
 			Sveta brushed Chloe's hair lovingly. "[You are stronger than you think, dorogaya. I could not be prouder of the woman you have become.]"
 			Chloe wiped her eyes. "[It's all thanks to you, Sveta. If you hadn't been there when...]" her voice broke at the memory, and she reflexively touched her scar.
 			Sveta stroked her cheek. "[Shh... it's okay, dorogaya. He can never hurt you again.]"
-			"[Sometimes, Sveta... I wish you were my mother instead of her.]"
+			"You know, Sveta... I wish you were my mother instead.]"
 			"[Oh, dorogaya...]" Sveta beamed, pulling Chloe in for an embrace. She pulled back, and gently stroked her cheeks.
 			"[You remind me of him, you know. Little Alexei. He'd've been around the same age, too. He had a good brain, like you. And a big heart.]"
 			Chloe smiled softly. "[He was lucky to have you in his life - as am I.]"
+			Sveta took a breath, brushing Chloe's hair. "[You know, when I first learned about your brother, it brought the memories back. Of course, they were different circumstances, but... I felt like me and your mother might be able to bond. We were both Russian mothers who had lost our sons at so similar an age, if nothing else.]"
+			Chloe shook her head. "[]"
+			"[I remember when I first tried getting her to open up - hoping, praying that I could steer her into being the mother you deserved - she told me that she didn't pay me to talk.]"
 			"Moya dorogaya..." she began. "[You are approaching a crossroads. I cannot tell you which path to take – only you can make that choice. But I can tell you to follow your heart. Trust yourself. You are a very smart young woman. If anyone can make the right decision, it is you.]" she smiled warmly. She paused, then spoke again. "[And... if you ever find yourself in need, you know where I am. I would welcome you into my home in a heartbeat.]"
 			Chloe looked back, surprised - and overjoyed. "[You would do that? But you'd lose your job here!]"
 			"[There are other jobs. If it meant you were safe and secure, I'd do it.]" Sveta replied, her voice warm. "[Having you in my life has always been a blessing.]"
@@ -22489,7 +22521,7 @@ VOLUME - Gods Among Men
 			Nina swallowed, before speaking. "You... you did the right thing sir."
 			Naismith raised an eyebrow.
 			"If you hadn't spoken to the Werewolf... these kids would still be here. I'm with you, sir. And we'll stop them."
-			Naismith smiled. "Well, then, PC Chowdhury - back to work, eh?"
+			Naismith smiled. "Well, then, DC Chowdhury - back to work, eh?"
 			"Sir!" she replied proudly. An FI approached.
 			"Excuse me, sir, ma'am..." he said nervously. "We were briefed to send all mutant bodies to Vitalis, but as of the state of them, there's no way to tell who's mutated and who's normal."
 			"Send them all over." Naismith replied. "Vitalis can test their DNA and find out who's who."
@@ -23276,7 +23308,7 @@ VOLUME - Gods Among Men
 			"Connor spends all day talking to me. And here I am, talking to actual dogs. Ugh." Sparky sighed. He led Max on, showing him around. They ended up at the fence at the back.
 			"And here's where I like to mope around a lot." he finished, lying down. Max laid down beside him.
 			"You're pretty clingy, you know." Sparky noted. "But, I guess we can't all be alphas."
-			He tilted his head, as an Alaskan Malamute, the top dog before Sparky showed up, trotted past. It bowed its head respectfully.
+			He tilted his head, as a malamute, the top dog before Sparky showed up, trotted past. It bowed its head respectfully.
 			"Good boy. Sit?"
 			It did so.
 			"Roll over."
@@ -24548,7 +24580,7 @@ VOLUME - Gods Among Men
 			"Please... please let me go..." Branson sobbed.
 			Connor's eyes blazed red.
 			"What are you thinking?" Ivan asked.
-			"We get this to the only cop left who we can trust - PC Chowdhury. She gives it to the mayor, and that makes it so the Home Office can't afford to protect him anymore. Then I put my blades through his eyes."
+			"We get this to the only cop left who we can trust - DC Chowdhury. She gives it to the mayor, and that makes it so the Home Office can't afford to protect him anymore. Then I put my blades through his eyes."
 			"And him?" Ivan gestured at Branson.
 			"Oh, haven't you heard? DCC Branson was mauled to death by a wild wolf. Tragic, really."
 			Sparky let out a menacing grin.
@@ -24615,7 +24647,7 @@ VOLUME - Gods Among Men
 
 			Nina awoke to a knock on her door. She cautiously opened it.
 			There stood Connor, decked out in his costume and holding the box.
-			"PC Chowdhury." he said. "I'd like to file a report. I tried calling 999, but they're a little busy."
+			"Detective Chowdhury." he said. "I'd like to file a report. I tried calling 999, but they're a little busy."
 			She went pale, but invited him inside.
 
 		Maiming Branson
@@ -24626,7 +24658,7 @@ VOLUME - Gods Among Men
 			There was a knock on the door.
 			"Come in." she called out, grateful for the change of pace.
 			Nina and a second person entered the room.
-			"Ma'am. Sorry to barge in like this." she began. "I have some concerns I need to raise. PC Nina Chowdhury, and this is FI Lucas Rogerson."
+			"Ma'am. Sorry to barge in like this." she began. "I have some concerns I need to raise. DC Nina Chowdhury, and this is FI Lucas Rogerson."
 			Ward leant back. "I recognise your name from somewhere... were you working with that Naismith?"
 			"Yes, ma'am."
 			"You're working the Werewolf case?"
@@ -24714,7 +24746,7 @@ VOLUME - Gods Among Men
 			"For fuck's sake..."
 			"Dorsey's had the mayor detained under the Terrorism Act."
 			"What?!" Connor tilted his head. "He can't do that! Surely he can't actually do that?!"
-			"Dorsey's declared you to be a terrorist. That means anyone who associates with you counts as a terrorist, as does anyone who associates with them. PC Chowdhury received evidence from you, and Ward heard her out. That's all he needs to detain them for the time being."
+			"Dorsey's declared you to be a terrorist. That means anyone who associates with you counts as a terrorist, as does anyone who associates with them. DC Chowdhury received evidence from you, and Ward heard her out. That's all he needs to detain them for the time being."
 			Connor snarled. "Fuck it, then."
 			"Vanguard..." Ivan began. "No killing, alright? You gotta save the mayor first."
 			"We'll see." Connor growled.
@@ -24884,11 +24916,15 @@ VOLUME - Gods Among Men
 			"Of course." Sveta nodded sympathetically. "The poor girl..."
 			"What good am I?" he lamented. "I--I don't know how to talk to her about it. Every time I try, she just starts crying."
 			"Then let her cry." Sveta replied. "If that is what she needs, then let her. Just... be there with her."
-			William nodded, smiling. "Thank you, Sveta."
-			At that, Catherine scowled slightly. "We pay you for nursing, not to tell us how to raise our daughter, Ms. Popova."
-			Sveta rolled her eyes out of sight.
-			William's ears pricked up. He could hear Molly whimpering and pawing at the door.
-			He stood, and went upstairs. He saw Molly frantically digging at the carpet.
+			"It's almost like when Victor... when he..." William choked.
+			"Don't." Catherine scowled. "Don't you dare say his name in this. What happened to him is incomparable to what *she* got herself into--"
+			"She's FIFTEEN, Catherine! FIFTEEN YEARS OLD! Imagine if Victor died, and he was STILL UPSTAIRS! *THAT'S* WHAT THIS IS! He... he killed our little girl, and she's still here, dying! And *WE'RE NO GOOD TO HER!*"
+			Catherine threw her glass to the ground, shattering it into a million pieces. She shoved past William, and marched into the study.
+			Sveta looked down. She remembered the moment well - frantically racing through Moscow under fire, just in case - just in case they were still alive.
+			That agony - she could relate to it more than most.
+			William's chest made heaving breaths, before his ears pricked up. He could hear Molly whimpering and pawing at the door.
+			He and Sveta rose, and went upstairs.
+			Outside Chloe's room, Molly was frantically digging at the carpet.
 			"Molly, enough!" he snapped. She whined, and carried on anyway.
 			He sighed, and knocked on the door. "Chloe, darling? Can... can we talk?"
 			Silence.
@@ -24907,8 +24943,7 @@ VOLUME - Gods Among Men
 			"I... alright, sweetheart. We'll be downstairs when you're ready to talk."
 			He sighed, and left. He turned to Sveta.
 			"Sveta... can you try talking to her? She... Chloe looks up to you."
-			"Of course." Sveta nodded. Catherine scoffed as the parents went downstairs.
-			She walked over, and sat down by the door, giving Molly a comforting rub on the ears.
+			"Of course." Sveta nodded. She walked over, and sat down by the door, giving Molly a comforting rub on the ears.
 			"Chloe, dorogaya? Ty v poryadke?"
 			Silence, once more.
 			"Are you alright in there?"
@@ -24920,7 +24955,8 @@ VOLUME - Gods Among Men
 			She entered, and gasped. Chloe was laid on the floor, pale and unbreathing.
 			"Bozhe moy!" she shrieked, pouncing on Chloe. She checked her pulse - it was barely there. 20 BPM, tops.
 			Catherine and William arrived, and both turned pale at the sight.
-			"Call an ambulance!" Sveta barked, beginning CPR.
+			"NO! Oh God, NO! NOT AGAIN!" William howled, racing over.
+			"Call an ambulance!" Sveta barked, beginning CPR and pushing him back.
 			William pulled out his phone, and did so. Catherine walked in the bathroom, pale as a ghost. She looked down at the counter.
 			Empty pill bottles - anticonvulsants, antidepressants, vitamin C, ibuprofen... her entire insulin needle had been used up, too. And next to it all...
 			A pregnancy test. Two lines.
@@ -24966,7 +25002,7 @@ VOLUME - Gods Among Men
 			"W-what?"
 			"I saw the pregnancy test, Chloe." she scowled.
 			Chloe cried. "I-I h-had t-t-t--"
-			"You're a baby-killer." Catherine snarled. "That pain in your tummy? That's your baby, dying. Never mind *him* - that's what *you* did."
+			"You're a baby-killer." Catherine snarled. "That pain down there? That's your baby, dying. Never mind Francis - that's what *you* did."
 			She stood.
 			"Mum... p-please..." Chloe begged.
 			Catherine paused, before storming away. Chloe sobbed deeply, her whole body shaking in pain.
@@ -25523,10 +25559,10 @@ VOLUME - Gods Among Men
 			"No, thank you..." Bea shook her head.
 			"Okay." Nina nodded. "Do those clothes fit okay?"
 			"They're fine... thank you for providing them." Bea nodded, smiling sadly.
-			Nina bowed her head, and started the recording. "Police interview of Beatrice Jefferson, by PC Nina Chowdhury, in the presence of safeguarding officer Farida Khan. Please can you all identify yourselves for the tape?"
+			Nina bowed her head, and started the recording. "Police interview of Beatrice Jefferson, by DC Nina Chowdhury, in the presence of safeguarding officer Farida Khan. Please can you all identify yourselves for the tape?"
 			"Farida Khan."
 			"Bea--Beatrice Jefferson."
-			"PC Chowdhury. Now, Bea--Is it alright if I call you Bea?"
+			"DC Chowdhury. Now, Bea--Is it alright if I call you Bea?"
 			Bea nodded. Nina smiled.
 			"So, Bea... just to be clear, you are not under caution, nor in any trouble. If I say anything out of line, Ms. Khan will intervene. You can say 'no comment' to any of my questions, and we can stop the interview at any time. Is that all clear?"
 			"Yeah... I mean, yes." Bea replied, clearly still in shock somewhat.
@@ -26139,19 +26175,19 @@ VOLUME - Gods Among Men
 			Ward leant back in her chair, deep in thought. Finally, she spoke.
 			"You are asking to be allowed to investigate his victims?" she asked.
 			"I am asking to be allowed to consider all avenues in the pursuit of justice, Ma'am." he replied.
-			"And you, Constable? What are your views?" Ward asked, turning to Nina - eager to hear her opinion.
+			"And you, DC Chowdhury? What are your views?" Ward asked, turning to Nina - eager to hear her opinion.
 			"Ma'am." Nina replied, preparing to speak. "While our mission of course remains to identify the vigilante known as the Werewolf and bring him to justice, it is clear that there are several criminal elements at play that need to be investigated."
 			Ward smiled. She turned, now addressing both. "And why do you wish to have full access to Vitalis?"
 			"Ma'am..." Naismith began, choosing his words carefully. "I don't know if you've read the reports on the... on the capabilities of both the Werewolf, and his enemies?" he asked, realising he didn't use the word "victims."
 			"I have, Inspector. And I agree, they are troubling." Ward answered.
 			"Ma'am, if I may?" Nina asked timidly.
-			"Be my guest, Constable." Ward replied.
+			"Be my guest." Ward replied.
 			"Thank you, Ma'am. While it is unfortunate that the late Chief Constable chose to bring in Vitalis, we are now bound to work with them, or we risk the data they have collected being leaked. Were we to be working with a government laboratory, we would have access to their findings without question or delay. I believe the same should apply here, Ma'am."
-			Ward smiled - impressed by Nina's courage. "Very good points, Constable. However, as you know, this is no ordinary genetic analysis being done. The data on these 'superhumans' is highly classified, confidential information - incredibly dangerous, if it made its way into the wrong hands."
+			Ward smiled - impressed by Nina's courage. "Very good points, Ms. Chowdhury. However, as you know, this is no ordinary genetic analysis being done. The data on these 'superhumans' is highly classified, confidential information - incredibly dangerous, if it made its way into the wrong hands."
 			"Be that as it may, Ma'am... without that data, we are unable to effectively discharge our duties." Nina stood firm.
 			Ward smirked - she passed the test. She nodded. "I will see to it that you both have full access. And I shall arrange a briefing from Vitalis to be performed within the week."
 			"Thank you, Ma'am." both officers replied, breathing a sigh of relief.
-			"One more thing." Ward began. "It has not escaped my attention that you both have impressive service records - particularly, Constable, given your relative lack of time here. Therefore, I will contact Chief Tulloch to make it official, but in the time being, I am hereby granting you both promotions. PC Chowdhury, I am hereby making you an acting Police Sergeant. DI Naismith, I am hereby making you an acting DCI."
+			"One more thing." Ward began. "It has not escaped my attention that you both have impressive service records - particularly, DC Chowdhury, given your relative lack of time here. Therefore, I will contact Chief Tulloch to make it official, but in the time being, I am hereby granting you both promotions. DC Chowdhury, I am hereby making you an acting Detective Sergeant. DI Naismith, I am hereby making you an acting DCI."
 			"I... thank you, Ma'am! I won't let you down!" Nina replied, her face alight with pride.
 			"Thank you, Ma'am. I... I really appreciate it. We will not fail." Naismith said, surprised and pleased that an executive was finally recognising him.
 			She sighed. "And lastly... desperate times call for desperate measures, so in my capacity as commissioner of the Drackhill Valley Police Force, I have been in contact with the home office. We have agreed to restore order by having patrol officers seconded from neighbouring forces to fill in our gaps, but more importantly... I hereby authorise you both to exercise operational freedom on this case. Any avenues you find to be worth exploring, you are entitled to. Given the previous... institutional concerns... I have decided that you will report the progress of this investigation directly to me."
@@ -28054,8 +28090,7 @@ VOLUME - Gods Among Men
 			"DCI Henry Naismith." he said, rising.
 			"Police Sergeant Nina Chowdhury." she rose with him.
 			"Excellent." Tulloch nodded. "Team, this is your objective. You are to investigate the string of killings attached to the 'Werewolf' vigilante. You are also to investigate any criminal elements his activities may be targeting. To that end, I will assist you in seconding officers as and when you need them - but due to the sensitive nature of this inquiry, we'll be keeping plenty in house."
-			"I have a list here of staff you can have on speed dial." Ward began. "A DC Cheryl Moffat - she worked on a Missing Persons case you found yourselves involved in. PC Adrian Lloyd - CT sniper, and one who quit when Dorsey's soft coup came into place; he's rejoined, and he'll be your liaison with armed support. Lastly, FI Lucas Rogerson can help with any forensics you need."
-			"Thank you, ma'am." Naismith bowed his head.
+			"Thank you, sir." Naismith bowed his head.
 			Tulloch cleared his throat. "DCI Naismith, if you would."
 			Naismith nodded, turning. "Thank you, sir. PS Chowdhury and I met with Vitalis the other day, to analyse the findings on these 'superhumans.' The results were... well, it's best if you both take a look." Naismith showed the slide detailing the genetic analysis of the Super-Agents - and of the Werewolf.
 			"Thanks to the work of Ms. Derrington over at Vitalis, we've been able to isolate a few key facts. 1: these Superhumans use some kind of substance called Paradrenaline - overloads of which can cause so-called 'Rages.' We believe one such Rage was responsible for the bloodbath at the Auction House." Nina shuddered.
@@ -28598,7 +28633,7 @@ VOLUME - Gods Among Men
 			He put it on, and pressed a button on its side. A set of four metal blades shot out, each one two feet long, and thick. Then, thinner blades extended from the tips, also two feet long. Finally, the two at the side spread out, with a ballistic membrane connecting between them in an upside-down triangular shape.
 			Ivan hooked his hands into ports on the wings, and his heels into similar ones on the tail.
 			"Oh! That's why it was codenamed 'matryoshka!'" Shannon realised. "Nesting dolls! How did I miss that?"
-			Ivan grinned, as the servomotors started to whir. He stepped outside, fired his grapple, and it hooked onto Riverside's rooftop. It went taut and reeled him in at cheetah-speed, and he shot into the air, before sailing in a circle around the building and cheering giddily. Finally, he came to a stop at the groud.
+			Ivan grinned, as the servomotors started to whir. He stepped outside, fired his grapple, and it hooked onto Riverside's rooftop. It went taut and reeled him in at cheetah-speed, and he shot into the air, before sailing in a circle around the building and cheering giddily. Finally, he came to a stop at the ground.
 			"Now all I need is my *own* personal flight craft..." Shannon quipped.
 			"Voronin's not gonna know what hit him." Ivan smirked.
 

@@ -73,10 +73,13 @@ Connor gave a soft look. "It's pretty awkward - telling the girl you like that y
 "Don't you have super-senses? How come you didn't hear any of this?" Amy snarked.
 "I try to block them out most of the time." he shrugged. "Besides, I don't wanna invade people's privacy. If I wanted to do that, I'd mind-probe you all."
 "...you can probe people's minds?" Trey tilted his head.
-"That's how I communed with the eel-bats, remember?"
+"That's how I communed with the mini-dragons, remember?"
 "Oh, yeah. What the fuck are those things, anyway?"
 "Dunno. Haven't had enough time to investigate." he shrugged.
-"Anyway, circling back..." Amy cleared her throat. "It sounds like Chloe took what you told her in stride."
+"...mini-dragons?" Amy cocked an eyebrow. "Plural? You mentioned the psychic dominatrix of yours had one, but I assumed that was just a superhero thing."
+"Drackhill has a population of tiny psychic dragons living in the Underhill." Trey shrugged.
+"I've been meaning to look into them." Connor cleared his throat. "And *please* don't say I have a 'psychic dominatrix.'"
+Amy shook her head, chuckling. "Anyway, circling back... It sounds like Chloe took what you told her in stride."
 "So that's one kill explained, then. All I need to do is explain the other 116, and then we should be golden." Connor snarked.
 "By the way... she said we probably shouldn't tell Bea about Laverty just yet. Give her a week or so to get her head straight, and all." Amy added.
 Connor nodded, before looking at the hideout's incident tracker, and sighing.
@@ -143,18 +146,15 @@ With that, a barista approached. "What can I get you?" she asked.
 Bea smiled again. "Nah, it's cool. My treat." she replied, paying with her card.
 The drinks were brought over. Connor sipped his mocha and smiled.
 "Thanks, Bea. When they reopen the Horse, I'll get your round."
-Bea chuckled. "So, anyway... we hang out a load, I feel like we haven't ever had a conversation where it was just us, right?"
+Bea chuckled. "So, anyway... we hang out a load, but I feel like we haven't ever had a conversation where it was just us, right?"
 "Hah, that's true actually." he nodded. "There's always at least one other person around."
-She smiled, and sipped her drink. "Well, not to sound like a stupid icebreaker, but... what do you do for work?"
-"Well, I work with Tommy - he owns the Horse, and the repair shop me, Shannon, and Trey work at."
-"What do you do there?"
-"Mainly computer stuff." he shrugged. "A bit of a techie, me. I investigate the Skinners - find out stuff like planned drug deals, smuggling operations, the like."
+She smiled, and sipped her drink. "Well, not to sound like a stupid icebreaker, but... what do you do for work? I don't mean the garage, and the motel... I--I guess I'm saying, tell me about the Hoods."
+He shrugged. "I investigate the Skinners - find out stuff like planned drug deals, smuggling operations, the like. There's some... physical stuff in there, too. The Skinners target someone under our protection, and Tommy will send people like me or Pawel to handle it."
 "And you... you work with the Werewolf?"
 "A little." he shrugged. "Sometimes the Werewolf brings us laptops he's seized. That's how the Chief Constable got exposed."
-She sipped her latte, thinking about something. Connor opted not to pry.
 "I, um... I've been meaning to say. Thanks for what you did with the whole Charlie thing. And... I'm sorry I kicked off at your place."
 "Absolutely no need." Connor shook his head, putting her at ease. "I'm just glad you're safe now."
-"By the way... I saw you and Chloe on the dance floor." she began. "Tell me honestly - how do you feel about her?"
+"By the way... I saw you and Chloe on the dance floor." she began. "And... she told me about how you guys kissed, the other day. Tell me honestly - how do you feel about her?"
 Connor turned pale. "I, um... well, I... it's... um..." he stuttered.
 Bea chuckled. "It's alright. I think I can guess."
 Connor smiled shyly. "Yeah, I... yeah, you know."
@@ -165,7 +165,7 @@ Connor smiled shyly. "Yeah, I... yeah, you know."
 He cringed slightly.
 Could he be trusted? Was it safe for her?
 This double life of his was tearing him apart.
-Bea sighed softly - more out of sympathy than anything else. "Connor... Chloe is my best friend. And I'm glad to hear you're taking your circumstances into account. She likes you, Connor. Like, *likes* you. And I... I haven't seen her like this before. And you're so good to her. Just...  please don't string her along, okay?"
+Bea sighed softly - more out of sympathy than anything else. "Connor... Chloe is my best friend. And I'm glad to hear you're taking your circumstances into account. But she likes you, Connor. Like, *likes* you. And I... I haven't seen her like this before. And you're so good to her. Just... please don't string her along, okay?"
 "I would never want to do that. I swear."
 Bea smiled. "I know. Just... make your mind up soon, yeah? Whether it's a yes or a no, just tell her, so she knows. Can you do that?
 Connor paused for a moment.	"I will. I promise."
@@ -306,8 +306,8 @@ Amy's gauntlets crackled with electricity, as she stepped forwards.
 
 Bea stood nervously at the exact spot Connor had told her to - the top of her apartments. She wore a thick jacket, and sipped at a hot chocolate.
 And then--there.
-A black-and-red mass landed a few feet ahead, and its membranous glider reformed into its body.
-Connor pulled his trenchcoat's hem, and rolled his shoulders, as his eyes flashed.
+A black-and-red mass landed a few feet ahead, and its membranous glidewings reformed into its body.
+Connor pulled his reformed-trenchcoat's hem, and rolled his shoulders, as his eyes flashed.
 "M--Mr. Werewolf--" Bea began.
 "Werewolf's fine." he said softly, masking his voice as he approached. "Barrett said you wanted to meet."
 "Y-yes, um... listen, I'm so sorry to take up your time, but my ex-boyfriend Charlie, he--"
@@ -329,15 +329,17 @@ Connor bowed his head. "Listen... if there's anything I can do to help, ask Barr
 "You'd... you'd do that for me?"
 "Of course. I'm guessing, he was able to use what I did to gain your sympathy?"
 She nodded.
-"Then it's my fault. At least, partly. And I believe in atonement."
+"Then it's my fault. At least, partly. I failed you, Bea. And I believe in atonement."
 She smiled softly. "You really are a hero, aren't you?"
 "I'm not." he shook his head. "But... I'm trying to do better."
+"It's working." she nodded. "I... I was one of the doubters, at first. I thought that you were doing more harm than good. But now? It feels like the city can finally breathe again, when it sees you in the skies."
+"I don't know about *that.*" Connor chuckled humbly. "But, yes... when I started out, I was a punisher. I thought I could drag this city, kicking and screaming, into the light. Instead, I was just beating up the symptoms. I'm... I'm trying to do better at treating the cause. And I'm glad to hear that you - someone I failed - thinks it's working."
 At that, his earpiece buzzed.
 "Vanguard - shots fired in Belson. And... reports of an individual similar to the Crusader sighted, too." Shannon reported.
 "Shit... on my way." he answered, before turning to Bea.
-"I have to go. But if you need me - you know how to get my attention."
-"Thank you." she smiled softly. "I... really needed this."
-He bowed his head, threw out his glider, and launched his grapple at a nearby rooftop. He reeled in at racing speed, and shot into the sky.
+"I have to go. But if you need me - you know how to get my attention. I'm saving for a skylight with my logo on it - that is, once I get a logo."
+She chuckled at the quip, before smiling softly. "Thank you. I... really needed this."
+He bowed his head, threw out his wings, and launched his grapple at a nearby rooftop. He reeled in at racing speed, and shot into the sky.
 Bea watched in awe, as Drackhill's hero faded into the night.
 
 The two thugs' unconscious bodies were thrown out, as the armoured suit sauntered after them.
@@ -467,7 +469,7 @@ The evening was cold - colder than usual. Flurries of snow were once again settl
 "Anyone else hungry?" Trey burped.
 "D'you know what? I never had kebabs before moving down here, but I've really developed a taste for them." Chloe chuckled.
 "They're good, aren't they?" Bea grinned. "Tell you what though, I could murder a Chinese."
-"W--What?!" Amy trembled. They paused, before erupting into laughter.
+"W--What?! The fuck did we do?!" Amy trembled. They paused, before erupting into laughter.
 Trey shambled over to Connor.
 "La-di-da." he began in a fake Irish accent. "Sing us a song, Paddy!"
 Connor laughed. "You're lucky I won't stoop to calling you slurs, you know."
@@ -643,12 +645,12 @@ Connor entered, seeing Chloe sat alone on the sofa, deep in thought. He sat next
 "So, I--" they said in unison. "No, you first---" they went again, and chuckled.
 Connor took a deep breath. "Chloe, um..."
 He steeled himself. "Would you like to go on a date with me?"
-Chloe smiled a deep, warm smile. His hearts skipped their beats.
+Chloe's mouth curled into a deep, warm smile. His hearts skipped their beats.
 "I would love to."
 He took a breath of relief. "I--really? I mean, that's great." he beamed. "W-when's good for you?"
 She smiled back. "Does tomorrow after I finish work sound good for you?"
 "Yeah, absolutely. D-did you have anything you'd like to do, or..."
-Chloe chuckled happily. "Yeah - I have an idea. I'll text you the day before?"
+Chloe chuckled happily. "Yeah - I have an idea. I'll text you before?"
 "That sounds great." Connor said, smiling warmly. "I... I'm sorry I didn't ask sooner."
 Chloe smiled back, beaming with excitement. "Don't be. I'm just... I'm really happy you asked me."
 The two hugged, and pressed their foreheads against each other once more. Their heartbeats synchronised, and their blushes started to blend away - indeed, the whole world faded. Time slowed to a crawl. They embraced, wanting the moment to last forever.

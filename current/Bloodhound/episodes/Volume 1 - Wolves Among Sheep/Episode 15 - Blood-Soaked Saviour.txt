@@ -17,7 +17,7 @@ He looked on his phone, and smiled deviously. "Put her on the case. Have her stu
 "Of course, sir." Morland nodded. "Anything else?"
 "Can this 'Derrington' be turned to our cause?"
 "I... no, my lord. She's a cripple. She should have died at birth - her intellect notwithstanding."
-Oxford's nose flared. "She is of royal stock, Mr. Morland. The blood of emperors runs through her veins. Show some fucking respect."
+Oxford's nose flared. "She is of royal stock, Mr. Morland. The blood of barons, kings, and tsars - it runs through her veins. Show some fucking respect."
 "Y-yes, sir, sorry, sir..."
 Oxford thought for a moment, before looking at his phone again - a profile of Chloe.
 "She's friends with the Werewolf." he began. "But she doesn't know it's him. As I understand it, a hand from him should make its way to you. Have her study it too. Reverse engineer it, if you can. We are in dire need of more serum. And... see if we can make any improvements to Progeny."
@@ -52,7 +52,7 @@ Connor looked up, as the undertakers left. Declan walked over to his side.
 Connor chuckled. "She was the opposite of two-faced. Lovely behind your back, but if you were in the room..."
 "She had an angel's heart... but the Devil's tongue." Declan grinned. "Dare I ask, how things are going in your... mission, at the moment?"
 "I chopped my hand off last night." he shrugged. "Don't worry, it... it grew back."
-"...that's good." Declan said incredulously. "Um... if you need any help with her affairs, I'd be happy to assist."
+"That's... good..." Declan said incredulously. "Um... if you need any help with her affairs, I'd be happy to assist."
 "The funeral was last on the list." he sighed. "Everything else has either gone to charity, or a safe place."
 He looked down at the cold, dark ground, and his eyes welled up slightly. Not enough to cry, but enough to hurt.
 "I wish I knew her longer. And I also wish she'd never met me."
@@ -440,7 +440,9 @@ Connor paused. "We also... we seem to have the ability to mind-meld."
 Ivan stroked his beard, deep in thought. "A month ago, I would've thought you were crazy. But after what we've seen..."
 "Tell me about it. Oh, did you get my report on the big fucker in the Underhill lab?"
 "Da. It's a shame those... those *things* got to the body before the cops did. They didn't even leave bones behind."
-"Damn." Connor shuddered. "Hungry fuckers."
+"Damn." Connor shuddered. "Hungry fuckers. Only in Drackhill could there be a bunch of mini-dragons hidden under the city."
+"And only *we* could have so much *bezumnoye dermo* going on that we discovered mini-dragons and went 'Ah, we'll deal with those later.'"
+"*Psychic* mini-dragons." Connor quipped. "And, well... they're not hurting anyone, so we can investigate 'em when we get the time. There's Agents that need killing first."
 
 Ivan chuckled. He lit a cigar, and offered one. Connor cocked his eyebrow, before taking it.
 "You know, nicotine doesn't really affect us anymore."
@@ -498,8 +500,14 @@ Ivan laughed heartily. "Okay, confession time... I know I shouldn't, but I absol
 "I know! I know, it's borderline-racist against my people, but hey, I like a cheesy action flick. Sue me."
 Connor laughed. "Anyway... she's trustworthy. She wouldn't tell anyone. Hell, she spent half our conversation browbeating me into keeping schtum."
 Ivan smiled. "Good. And... it's good to have someone who knows. Don't tell the world, but having a family member to talk to about this... that'll help keep you sane."
+Connor looked away. "Yeah. Anyway, the Commandant... he wasn't there. Well, not in person. There was an Agent there, with some cyberware in his head - he was being remote controlled."
+"You're kidding." Ivan cocked an eyebrow. "You remember Eidolon Dynamics? The drone company? They have a prototype remote-piloting system - and from my investigation, we reckon you could use it to control a cybernetic body, too. But the thought of actually *using* such a thing..."
+"He called it a 'bio-shell.'" Connor nodded. "Thing is, I don't get why he didn't wanna fight me in person."
+"He's scared of the badass he inadvertently created?" Ivan grinned.
+"No. He's *way* stronger than I am. I remember that. There's gotta be something holding him back..."
+"Rules of engagement." Ivan shrugged. "No matter what kind of army you're in, they fuck you over."
 
-Connor nodded. "You mentioned you'd had a message through, too? Some new lead?"
+Connor chuckled. "You mentioned you'd had a message through, too? Some new lead?"
 "Da... A name. Optimates."
 "What's that?"
 "The word originates from an ancient Roman political faction - one dedicated to protecting the rich and powerful. It seems this modern-day iteration has the same goals... we thought the whole thing was a hoax, until recently - but files we got from the Algerian DRS confirmed what we already suspected."
@@ -511,7 +519,7 @@ Connor nodded. "You mentioned you'd had a message through, too? Some new lead?"
 "Because for people in power, it was profitable that way." Ivan shook his head. "The corporate fascism of the first world isn't a natural phenomenon. It must be enforced."
 Connor's lip curled.
 "Then we've gotta take them down. If they're as big as you say... they have weak points."
-"You're right on the money, bratan." Ivan grinned. "So far, we've identified a definite connection between them and PaladinCorp - the mercs you tangled with in Algeria."
+"You're right on the money, bratan - pun very much intended." Ivan grinned. "So far, we've identified a definite connection between them and PaladinCorp - the mercs you tangled with in Algeria."
 "And that armoured cunt." Connor smirked.
 "Him, too. Paladin are their main armed wing. South Africa, being an apartheid state, is filled with politicians who are willing puppets of the Optimates. Worse... several known affiliates of the Disciple and Skinner gangs here have officially been recruited by a local firm - Gambit Security Services. The Task Force did some digging... they're a Paladin front."
 "You mean... the ones who joined..."
@@ -519,7 +527,7 @@ Connor's lip curled.
 Connor looked up. "So what do we do? Where's the fight?"
 "Hah. I love your revolutionary spirit, tovarishch - and you can start by doing us both a favour." Ivan smiled, pulling out a photo. "Alan Hughes. Real scum. He doesn't sell drugs, no - he sells kids. But he's so connected, he's untouchable - he's beaten every court case he's had to sit in. Got blackmail on everyone in high society. My contact in the Directorate is convinced he's part of a larger conspiracy to traffic people - and that said conspiracy is connected to the Optimates. And he's here - presumably, to help trade people to them. My contact wants him gone - we'll seize his blackmail and go after anyone involved, while also punching a hole in the trafficking network. That's a hundred birds with one stone."
 "What do you mean?"
-"First, that's your debt to the government paid in full. Second, they'll manipulate the police investigation against you - throw spanners in works, make evidence go missing, etc. And third, I have good evidence he's working with the Skinners - taking him out will weaken their chain. Oh, and fourth as a cherry on top - a fat payout. MI5 aren't footing the bill - I took the liberty of using your money from Hattab to take a short position on Cobb Industries - once Hughes is down, the company will be belly-up."
+"First, that's your debt to the government paid in full. Second, they'll manipulate the police investigation against you - throw spanners in works, make evidence go missing, etc. And third, I have good evidence he's working with the Skinners - taking him out will weaken their chain. Oh, and fourth as a cherry on top - a fat payout. MI5 aren't footing the bill - I took the liberty of using your money from Hattab to take a short position on Cobb Industries - once Hughes is down, the company will be belly-up, and your money from Hattab will be doubled."
 Connor thought for a moment. "Why would the Optimates want a child trafficker?"
 "A couple reasons." Ivan grimaced. "First... well, a lot of them are just degenerates. Second... we've found evidence that they're using kids for... experiments."
 "You said my government is compromised. Why would they send me after a puppet of these 'Optimates?'"
@@ -645,10 +653,16 @@ Connor's hearts skipped their beats. "Uh... I've been keeping out of all that bu
 Trey chuckled a little, leaning back.
 Connor felt a sharp pang of guilt, knowing full well that Trey deserved the truth. But... not yet.
 "Have you seen Gav, at all?"
-"No." Trey sighed. "This'll sound bad, but... it might've been a lucky escape. He was pretty clingy. I mean, given how badly he reacted to what he assumed was me bailing on him... probably not the healthiest foundation to a relationship."
+"No." Trey sighed. "We've texted a little, but... it's probably better for us both to try and move on. Trauma-bonding isn't exactly the healthiest foundation of a relationship."
 "Do you want a relationship?" Connor tilted his head.
 "I'm... not sure. Right now, I want another beer." he grinned.
-With that, Connor's phone buzzed. He looked down - Ivan.
+"I feel awful." Connor admitted. "If I hadn't wingmanned for you both--"
+"You said it yourself, Jennings's crew were tracking me." Trey shook his head. "It's not your fault, and besides... I doubt they'll come for me again, given your thrashing of him is talk of the town, now."
+"It is?" he asked, worried.
+"Well, talk of the town in *our* line of work." Trey grinned. "I spotted a couple of skinheads the other day - they saw my hoodie and skulked away like the rats they are."
+"You're wearing the Hood again?" Connor tilted his head.
+"...they already don't care if I'm in or out. Might as well embrace it." he shrugged. "Oh, and for the record - don't use this as an excuse to not wingman for me."
+"You skank." Connor grinned. With that, his phone buzzed. He looked down - Ivan.
 "It's Tommy, one sec." Connor gritted his teeth and headed to a quiet spot. He answered.
 "Privet, tovarishch!" Ivan began.
 "Hey, boss. I'm out for a drink with my friends, do you need me to come back to work?" Connor said, looking around nervously.

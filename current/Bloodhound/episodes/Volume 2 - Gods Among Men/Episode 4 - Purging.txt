@@ -214,7 +214,7 @@ Across the room, Vince was arguing with a white-haired woman, with Nia stood nex
 "Vince, please - calm down." Nia stepped in.
 "I will not be calm until I receive written confirmation that Connor will be staying with me."
 "Mr. Barrett, as well you know, there are rules in place. Your home must be found suitable, and a social worker *independent* of the case must verify you are safe for Connor to live with." the woman snapped.
-"'Safe to live with'... are you shitting me?!" Vince growled.
+"Safe to live with... are you shitting me?!" Vince growled.
 "Clearly, Connor is now a complex-needs child." the woman continued.
 "He saved Amy from a paedo! A paedo *you* put them with!" Vince snapped.
 "That's enough, Mr. Barrett! Shouting like Ian Paisley isn't going to do you any favours." the woman snapped back.
@@ -318,7 +318,7 @@ She chuckled, as the USB worked its magic.
 "Copy that."
 
 "Not bad." Ivan chuckled, overlooking the armoury.
-"Thank you, sir. We're expecting a shipment of grenades next week - in case the Traitor comes for us."
+"Thank you, sir. We're expecting a shipment of grenades next week - in case the traitor comes for us."
 "Excellent. I'd recommend flashbangs - frag grenades would only slow him down. Use them to give yourselves an opening."
 "Very good, sir."
 His second-in-command rejoined them.
@@ -619,7 +619,7 @@ Chloe was in the lab, along with her supervisor. She was delivering a presentati
 "Go ahead, Ms. Derrington." Morland smiled.
 "Right away, sir." she nodded. "So, we've detected an abnormality in some of the Werewolf's blood."
 "Do tell?" Morland tilted his head.
-"See here." Chloe said, showing her presentation. "We've identified a mutated variant of epinephrine, commonly known as adrenaline. But this is different - this is a novel molecular structure, which we've dubbed 'Paradrenaline'."
+"See here." Chloe said, showing her presentation. "We've identified a mutated variant of epinephrine, commonly known as adrenaline. But this is different - this is a novel molecular structure, which we've dubbed 'Paradrenaline.'"
 "And what does it do?" Morland asked, intrigued.
 "Well, it... it amplifies their physical abilities - Paradrenaline binds more effectively to the adrenergic receptors in the body, particularly the alpha-1 and beta-2 receptors, responsible for increasing heart rate, blood flow, and muscle contraction. The result is a massive enhancement of physical capabilities: regenerative healing, increased reflexes, and a dramatic rise in strength. But..." she paused, "There are side effects."
 Morland leant forward, his gaze intense. "What kind of side effects?"
@@ -644,7 +644,7 @@ Chloe stood, and sighed.
 
 Morland pulled out his phone, and called a number - the Commandant.
 "Commandant, sir - we've found something. The source of these 'Rages' - we're calling it Paradrenaline."
-"Who's 'we', Morland?" the Commandant asked.
+"Who's 'we,' Morland?" the Commandant asked.
 "Um... Derrington discovered it." he admitted.
 "Excellent. For a cripple, she has some use for us." the Commandant chuckled. "Anything else?"
 "Yes. A substance she calls 'XJK5.' It sounds like its effects are similar to the truth serums we had before Zhao trashed everything..."

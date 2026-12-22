@@ -1,5 +1,5 @@
 
-name: Split Bloodhound Story
+name: Split Bloodhound Story - Episodes
 
 on:
   workflow_dispatch:

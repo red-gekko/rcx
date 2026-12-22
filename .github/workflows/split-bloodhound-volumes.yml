@@ -1,5 +1,5 @@
 
-name: Split Bloodhound Story
+name: Split Bloodhound Story - Volumes
 
 on:
   workflow_dispatch:

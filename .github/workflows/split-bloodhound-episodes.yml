@@ -8,7 +8,7 @@ on:
       - main
     paths:
       - 'current/Bloodhound/bloodhound-WIP.txt'
-      - 'current/Bloodhound/split-story.py'
+      - 'current/Bloodhound/split-story-episodes.py'
 
 permissions:
   contents: write

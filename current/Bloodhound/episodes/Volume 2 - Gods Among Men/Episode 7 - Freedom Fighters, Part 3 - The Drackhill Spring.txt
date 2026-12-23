@@ -532,7 +532,7 @@ Connor hit him, shutting him up.
 "... is information." Ivan grinned.
 "I--I'll tell you anything."
 "No, no. Not like that. You'll just lie." Connor grinned viciously.
-Ivan jabbed him with a small syringe, marked "XJK5."
+Ivan jabbed him with a small syringe, marked XJK5.
 "What is that?" Branson asked, his expression turning more vacant.
 "A gift from our friends in Vitalis." Ivan smirked.
 "Now..." Connor turned to Ivan. "I'll be good cop, you be bad cop."
@@ -671,9 +671,9 @@ There stood Connor, decked out in his costume and holding the box.
 "Detective Chowdhury." he said. "I'd like to file a report. I tried calling 999, but they're a little busy."
 She went pale, but invited him inside.
 
-Mayor Ward rubbed her bagged eyes, as she pored over yet another paper.
+Mayor Ward rubbed her bagged eyes, as she pored over yet another paper in the remnants of city hall.
 She had aides for this, but... no. After everything, the people of this valley deserved a mayor who would read the fine print herself.
-There was a knock on the door.
+Then, a knock on the door.
 "Come in." she called out, grateful for the change of pace.
 Nina and a second person entered the room.
 "Ma'am. Sorry to barge in like this." she began. "I have some concerns I need to raise. DC Nina Chowdhury, and this is FI Lucas Rogerson."
@@ -691,9 +691,10 @@ Ward frowned, deeply disturbed.
 She nodded to Rogerson.
 "FI Lucas Rogerson, ma'am." he began. "Normally, we'd analyse the DNA deposits and check for any matches already on the system. But unfortunately, both they and a number of seized hard drives went missing the same night as the crackdown against the Hoods."
 "Are you saying..."
-"It gets even worse, ma'am." Nina cut in. "The Werewolf, he... he came by my home late last night, holding a bag of objects he claimed to have seized from DCC Branson's home. Including the missing evidence."
+Nina cut in. "The Werewolf, he... he came by my home late last night, holding a bag of objects he claimed to have seized from DCC Branson's home. Including the missing evidence."
 "What?" Ward looked up, shocked.
 "Following from this, we analysed the DNA deposits urgently. Several came back matching forensic elimination samples provided by currently serving police officers." Rogerson shuddered. "We also analysed the hard drives and found several... indecent images. Metadata confirms these were intended to be used as blackmail by the traffickers."
+"As if things couldn't be even worse, we found date implicating Dorsey along with ex-mayor Norris... in the terror attacks that were pinned on the Werewolf. The gas attack, the bridge, the city hall... the vote count massacre. Dorsey was the middle-man for the terrorists, while Branson covered it up."
 "Shit..." Ward sighed. "And... why have you come to me?"
 "To be blunt, ma'am? As the mayor, the Chief Constable is accountable to you. And we need your approval to take him down." Nina grimaced.
 Ward leant back in shock.
@@ -806,7 +807,8 @@ Zack popped his head around. "You! Is everything alright?"
 "I need a favour."
 "Anything."
 
-"...This news of course, puts the recent crackdowns in a whole new light." Zack finished his broadcast. Connor watched from his phone screen, grinning. He raised his hand to his earpiece.
+"...This news of course, puts the recent crackdowns in a whole new light." Zack said, before taking a breath. "Not only is the chief constable implicated in a paedophilic conspiracy, but he also aided and abetted the shocking terrorist attacks of this past few weeks, *and* pinned them on the Werewolf, all as a pretext for this coup d'etat."
+Connor watched from his phone screen, grinning. He raised his hand to his earpiece.
 "Spartacus - keep guard of the Channel One building. If Dorsey's men come to retaliate, take them down. If Gambit or Paladin show up, kill them."
 "Got it." Sparky growled excitedly. "What will you do?"
 "Smash the state."
@@ -842,14 +844,15 @@ Returning to his rooftop perch, Connor pressed his finger to his ear.
 Trey stood outside his front door with Connor. He took a deep breath, and knocked.
 Phil answered, and pulled him in for an embrace.
 "My boy... my beautiful boy..." he whispered.
-Trey hugged him back. They let go of each other.
+He was swiftly joined by his parents, who formed something approaching a huddle.
+Trey hugged them back, melting into it.
 "You're safe..." Phil whispered.
-"I'm safe..." Trey nodded. "All thanks to Connor."
+"I'm safe." Trey nodded. "All thanks to Connor."
 Phil turned to face him. Connor modestly shrugged.
 "I broke us both out, and made some phone calls to Tommy's friends. What with that broadcast, the charges are all dropped." he explained nonchalantly.
 Phil pulled him in for a hug. Connor smiled and accepted.
-"Come in - let's get you both something to eat." he said.
-"Yous two catch up." Connor smiled. "I, um... I've got some business to attend to."
+"Come in - let's get you both something to eat." Patricia said.
+"Yous lot catch up." Connor smiled. "I, um... I've got some business to attend to."
 Trey nodded. "Stay safe, bro."
 "I will. See you at mine tonight?"
 "Absolutely." Trey smiled, hugging him. Connor left into the city.

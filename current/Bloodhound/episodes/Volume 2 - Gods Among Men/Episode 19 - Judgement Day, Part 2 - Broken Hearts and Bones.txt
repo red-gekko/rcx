@@ -97,8 +97,8 @@ The Commandant breathed at last.
 "Lord Oxford." he nodded disdainfully.
 "I hope this punishment has taught you the values of efficiency and flexibility, George." Oxford grinned. "You can go, now."
 The Commandant turned, his steel-grey eyes meeting the Judge's red orbs.
-"Do not look at me, abomination." the Judge snarled. "You have been ordered by the Lord to leave."
-The Commandant's lip curled in anger, and he stormed away.
+"Do not look at me, abomination." the Judge snarled. "You have been ordered by the Lord to leave. Take a dip into your vat, perhaps. You look disgusting."
+The Commandant's lip curled in anger as bile leaked from his eyes, and he stormed away.
 "Such arrogance..." the Judge hissed.
 "I suppose it *is* a pity." Oxford shrugged. "I thought he'd be stronger, too."
 
@@ -181,7 +181,7 @@ Shannon gasped. Trey sat down in shock.
 "We need to hurry. You, Chloe, are the only person on this planet who knows so much about his biology, yet isn't part of the cabal. We *need* your help, now." Ivan said, shaking Chloe out of her stupor.
 She put on her bravest face. "Let's go. Now. If he's trying to heal, there's hope. Without lungs, he'll have no oxygen... we need to get there right away."
 Sparky whimpered. "I need to help him! We need to help him!"
-"Sorry, tovarishch - they won't allow dogs in hospitals. And PS Chowdhury has seen you before - it could blow Connor's cover." Ivan shook his head.
+"Sorry, tovarishch - they won't allow dogs in hospitals. And DS Chowdhury has seen you before - it could blow Connor's cover." Ivan shook his head.
 "Fuck..." Trey finally whispered. "Please tell me he'll be okay."
 "I'll... I have to go..." Chloe shuddered, her eyes wet.
 "Tell him I love him, Chloe, please..." Sparky begged.
@@ -194,7 +194,7 @@ Chloe and Ivan sat in the car together, driving to the hospital. Chloe was frant
 "So..." Ivan began, breaking the ice. "You known Connor long?"
 "Since September." Chloe replied absently.
 "And... you've been staying with him since the incident at Vitalis?"
-"Yeah." she said, again focused on her laptop. A tear ran down her cheek, and pooled in her scar. She wiped her eyes, and continued working.
+"Yeah." she said, again focused on her laptop. A tear ran down her cheek, and pooled in her scars. She wiped her eyes, and continued working.
 "Anything useful on that?" he asked, pointing at her screen.
 "I don't know. I'm looking at the analysis we did on the cells from his severed hand. They were weird - like they were in hibernation. I'm comparing that to the data we found on the clones in the facility. It looks like, when Connor's cells are deprived of oxygen, they enter a dormant state - and also, they can use anaerobic respiration to keep working where needed, but it's slower, and the lactic acid build-up can eventually kill them. According to this, when one clone's lungs became unviable from the cancers, it still continued to be active for 5 days until it finally died." she explained.
 "Hah... in Russian, please?" Ivan jested.
@@ -212,17 +212,17 @@ In the hospital, Judi looked at Connor's body, confused. Naismith was with her.
 Naismith nodded. "See the movement? He's at least alive."
 "Okay... I don't know how to speed up his healing, but we can at least keep an eye on his vitals." she said, hooking up EEG stickers to Connor's head. She pulled up the tattered remains of his mask, and looked closer.
 "He looks... familiar." Naismith pondered. "...nah, can't place him."
-"He's pretty badly mangled." Judi shrugged. "I've never seen under his mask before now, either."
+"He's pretty badly mangled." Judi shrugged - pretending not to recognise him.
 "I've spent months now, hoping to get a peek... and now I have, and I don't want it." Naismith nodded sombrely.
 "I have to ask, Henry..." Judi began. "What is that on your eyes?"
 "I, um..." he sighed. "I was dying. He saved me."
 Judi swallowed, and took a deep breath. "Well, let's return the favour." she nodded.
-Naismith nodded back, and left the room, returning to his squad.
+Naismith nodded back, and left the room.
 "Sir." Nina whispered, still in shock.
 "Nina... you can go home now. There's nothing we can do." Naismith said sadly.
 "No way, sir." she said firmly. "I'm not learning anything in a phone call. I... I need to see this through."
-He smiled softly. "Alright, PS Chowdhury. Let's lock this hospital down. Get CT on the phone, covering the weak spots. If this freak comes here... we can at least slow him down."
-"Sir." she nodded, her brows creased with determination.
+He smiled softly. "Alright, DS Chowdhury. Let's lock this hospital down. Get CT on the phone, covering the weak spots. If this freak comes here... we can at least slow him down."
+"Sir." she nodded, as her brows creased with determination.
 
 "[Okay, remember, you're not here as Connor's girlfriend. You're here as a scientist who works with the Werewolf. Naismith will be there, but don't worry, he's even more connected to us than you are. We just need to make sure no one knows it's Connor under that mask.]" Ivan explained.
 "Got it." Chloe replied in English.
@@ -286,14 +286,24 @@ Chloe stared at her for a second, then nodded. "Okay. Okay - the oxygenators are
 Ten minutes passed, with the two of them working in tandem.
 Chloe tried to flush out the lactic acid build-up as much as possible, while Judi shunted mechanical implements into his chest cavity.
 "I need to do this..." Chloe muttered to herself. "Come on... work with me."
-She grabbed a needle and thread.
+The doors swung open again. Ivan entered, flanked by a little green man.
+"Chloe, this is Goblin. Goblin, Chloe." he quickly introduced.
+Goblin shrugged. "Ivan said you might need a tinkerer."
+"Nice to meet you." she nodded, unfazed. "Yeah, we're trying to get these oxygenators to work with the dialysis machines."
+"Well, I can see your problem." Goblin began, inspecting the setup. "The machines are meant to avoid taking too much blood, in case it hurts someone. A bit of elbow grease and some... light property damage, and we can take off those safeguards. We'll--we'll send you the money for repairs afterwards, doc."
+Judi chuckled. "No worries, Gobbo. Let's get to work."
+"'Gobbo?'" the greenskin cocked an eyebrow - surprised that he didn't quite hate it. "Alright, keep him on that one, while I break this one apart. Then we'll swap 'em over, and run both at the same time."
+Chloe nodded, and grabbed a needle and thread.
 "I'll do left, you do right?" Judi asked.
 "Sounds good."
 "Okay... steady hands." Judi whispered, and they starting sewing his lungs shut again. They struggled against the superhumanly tough tissue, but managed to close up the wounds. Thankfully, the lower pair were in workable condition - the upper two, however, were like shredded balloons. Another set of stitches covered his windpipes.
 Once the final suture was made, Chloe leaned back. Connor took a breath - ragged, bloody, and barely anything - but it was something. The upper pair wheezed ineffectively, but the lower set managed to inflate a little.
 Behind her, Judi gave a quiet grunt of satisfaction. "Bypass is running. His pressure's coming up."
 Chloe looked over at his stats, and his blood oxygen levels were rising. She breathed a sigh of relief.
-She turned to Judi, and for a moment, the professional mask slipped. "Thank you. I--I don't think I could have managed that on my own."
+"Alright, put him into this one." Goblin nodded. "That'll clear out his bloodstream of that acid-thing you was talkin' about."
+Judi rushed over, and quickly hooked the jury-rigged device into Connor's arteries. The tinkerer then handily broke apart the second machine.
+Before long, the lactic acid plummeted. He was healing.
+Chloe turned to Judi, and for a moment, the professional mask slipped. "Thank you. I--I don't think I could have managed that on my own."
 Judi stripped off her gloves, and shook her head. "Don't mention it. He and his team have done more for this hospital than I can count - exposing the organ traffickers, catching the drug thieves, all of it. We owe him one. More than one. So, whatever he needs, whatever *you* need... you call me. Alright?"
 Chloe nodded, blinking back tears. "Thanks."
 She looked deeper into his wound - the gaping hole in his chest. The movement within had gotten faster, more meaningful.
@@ -304,7 +314,18 @@ Ivan, who had been standing vigil by the door, nodded respectfully. "I'll give y
 Judi smiled. "Well, when he wakes up - and he will - he's got some grovelling to do. Be prepared to win any argument in future with 'Well, I brought you back from the dead.' Because you did. Well done, Chloe."
 "Hah... thanks, Ms. Rosenbaum."
 "My friends call me Judi." she nodded.
-Chloe smiled softly, as they both left.
+Chloe smiled softly, as she left.
+"We'll get things in place for him back at the motel." Goblin nodded. "Fix a room up for him."
+"Thank you." she whispered. "You've shaved at least a couple days off of his recovery time."
+She paused, before speaking again.
+"Connor mentioned you, and your brother, Troll. I... really appreciate you helping him out."
+"Don't mention it." Goblin smiled. "Seriously, don't. I don't want him thinking I *like* him, or anything."
+She chuckled, leaning back.
+"Is it true?" he asked. "Some fuckin' monster did this to him?"
+"...yeah."
+"Jesus..." Goblin sighed. "Listen, I'll get back to the church, but if you need anything else, just holler."
+"I will. Thanks - and, it was nice meeting you."
+"Oh, just wait 'til you meet Troll. He's much more personable." Goblin snarked, leaving.
 
 Ivan's car pulled up outside the safehouse. He took a deep breath, and opened the door.
 "Hey!" Amy waved, still in her powersuit. She took off the helmet. "We just got back from patrol. Sparky and Trey popped out for some air, if you're looking for them."
@@ -318,7 +339,7 @@ Ivan's car pulled up outside the safehouse. He took a deep breath, and opened th
 "We can't just sit here doing nothing." Gwen protested.
 "I'm sorry." Ivan shook his head. "We can't take that risk. Once Connor's okay, we can assess the situation, plan an counterattack... until then, we're benched. All of us."
 
-Chloe sat on the chair next to him, and rested her head on his arm. Finally, she started to cry. Not just cry, but sob.
+Chloe sat on the chair next to Connor, and rested her head on his arm. Finally, she started to cry. Not just cry, but sob.
 "Connor... you have to survive this. You can't do this to me. You can't make me fall in love with you and then go and die. You can't leave me like this... I need you. So, you're going to get up, aren't you?"
 She leaned back, realising what she'd said - she hadn't admitted it to herself yet.
 "I love you, Connor. Please wake up soon." she pleaded, before resting her head on him again, and falling asleep.
@@ -367,14 +388,14 @@ Amy nodded. She went to speak, but was cut off by a voice.
 "There's some poop in the yard. Like, a *lot* of poop." Sparky began. "I'd clean it myself, but... I don't have opposable thumbs."
 "And Troll is too tall! Keep not seeing and stepping in stinky." he added, pinching his nose in emphasis.
 "And I categorically refused." Goblin snarked, before yelping. "Ah, shit! Fuckin' electricity... who wired this crap?"
-"You did." Sparky grinned. "I did say we should get Connor to take a look, but you were all 'no, I know what I'm doing, building codes are more like guidelines anyway.'"
+"You did." Sparky grinned. "I did say we should get Connor and Shannon to take a look, but you were all 'no, I know what I'm doing, building codes are more like guidelines anyway.'"
 "Connor! Where am Connor? Hims am okay?" Troll asked, smiling.
 Amy looked away. "He's, uh..."
 "He's still on that important mission." Sparky cut in. "He's okay, don't worry."
 "Oh, okay." Troll beamed. "I gonna get back to work."
 'Work,' of course, was being one of the few beings on Earth tough enough to take repeated body-barrages from Spring Legs. He giggled and stood firm as the coyote-shaped bundle of energy slammed into his chest.
 Goblin looked down, and frowned a little. Then, he pulled a cord on his harness, and the sling rapidly zipped down.
-"I'll give you a hand with the shit outside." he nodded. "The wiring can be fixed later."
+"I'll give you a hand with the shit outside." he nodded. "The wiring can be fixed later. Besides, I was fixing up that medical room in your motel this morning - so I'm fed up of DIY."
 "Hah, thanks." Amy smiled softly. "Alright, let's get to it."
 Sparky watched as they headed out back. Spring Legs demanded another game of chasing, while White Snout seemed intent on overcoming his species' inbuilt sterility with Curl Tail. Short Nose, for his part, was just happy to be there.
 He forced himself to ignore that awful pain in his hearts, and he and Troll started playing with the hounds.
@@ -426,7 +447,8 @@ Zhao looked up, trembling slightly.
 Zhao nodded quickly, and he and the Judge left.
 Once again, Connor felt his consciousness flash back in.
 "He just won't give in." the torturer snarled. "His system's processing the drugs faster than we can cook 'em. As for the conditioning, we're not getting any results... he still clings to his old identity. We've tried memory deletion techniques, but those only seem to stop him from fully forming *new* memories, not erasing old ones."
-"Hah... you've gotta give him some credit, I suppose. Kid's got heart." the Commandant grinned. "I have to go back... the alien is a damn snitch. Give him your worst - I want him broken and reformed when I get back."
+"Hah... you've gotta give him some credit, I suppose. Kid's got heart." the Commandant grinned, before coughing some blood.
+"I have to go back... the alien is a damn snitch, and I'm overdue a dip in the tank. Give him your worst - I want him broken and reformed when I get back."
 "What about Six?"
 "We've arranged transfer." the Commandant nodded grimly. "His little canine companion won't be pulling any tricks like that again... you have your orders. Do to him as you please."
 "Yes, sir."
@@ -520,7 +542,7 @@ Chloe chuckled anyway, allowing the moment.
 "So, um... three days. How's the city been?"
 "There's been a few more attacks. Ivan's had the others benched for the time being, but people haven't realised yet. There's rumours that the string-ups were one of you guys, so common criminals are afraid you've started killing them, too."
 "Fuck... that's very bad." Connor shuddered. "How's Bea been?"
-"I told her you're away for work, with no signal. And I said I've been transferred to a new lab here in the hospital. I... I hate lying to her." she admitted. "She's worried, though. About the city, and... well, she can tell that we're all upset."
+"I told her you're away for work, with no signal. And I said I've been transferred to a new lab in the hospital. I... I hate lying to her." she admitted. "She's worried, though. About the city, and... well, she can tell that we're all upset."
 "...I'm sorry for making you lie. Once this is done... I'm done with the lies."
 Chloe hugged him tightly. "You don't have to do this, Connor."
 "I know I don't." he nodded. "But if you could do what I can, wouldn't you do this?"

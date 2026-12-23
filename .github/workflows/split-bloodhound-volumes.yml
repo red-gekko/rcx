@@ -26,10 +26,10 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Split story into episodes
+      - name: Split story into volumes
         run: python current/Bloodhound/split-story-volumes.py
 
-      - name: Commit generated episodes
+      - name: Commit generated volumes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -37,6 +37,6 @@ jobs:
           git add current/Bloodhound/volumes/
 
           if ! git diff --cached --quiet; then
-            git commit -m "Automatically split Bloodhound episodes"
+            git commit -m "Automatically split Bloodhound volumes"
             git push
           fi

@@ -634,7 +634,7 @@ Now in his car, he leant back, closed his eyes, and exhaled.
 "Oh really?" he groaned. "What kind?"
 "Ever heard of Gambit Security Services?"
 "Yeah. Smart money says they're a Skinner front."
-Connor shuffled slightly. "It's more that the Skinners are a Gambit front. Gambit... they're a proxy for Paladin."
+Connor shuffled slightly. "It's more that the Skinners are a Gambit front. Gambit... they're a proxy for PaladinCorp - the Optimates' private army."
 "Well, that explains your interest." Naismith sighed. "What's the problem?"
 "Killing Hughes only took off the dragon's head. Now, we're in a forest full of snakes. My team have found evidence that a shipment of kids arrived in Angleport yesterday. Gambit's called dibs on a few of them for experimentation - the rest'll get sold to the more mundane pervs."
 Naismith shuddered at the words. "Kids..." he said aghast. "What do you need from me?"
@@ -858,7 +858,7 @@ Danes's jaw was freshly reconstructed, but the titanium bones were exposed outsi
 Danes pointed gingerly at his half-jaw.
 "*That'sh* who he is. That'sh what the Demon is."
 
-"You've been staring at your phone for five minutes." Sparky noted.
+"You've been staring at your phone for five minutes." Sparky noted. The twin Werewolves were perched on a rooftop, overlooking the hospital - the disgustingly, horrifically, *tragically* busy hospital.
 "I know." Connor sighed. "I'm just... trying to figure out what to say."
 "To who?"
 "Judi." he rubbed his temples. "I need to know how things are in A&E. But... well, she might have reservations about working with a wanted 'terrorist,' now."
@@ -867,9 +867,22 @@ Connor took a deep breath, and dialled.
 It rang three times before she answered. She didn't say anything.
 "It's me." Connor said quietly. "I know you've seen the news."
 A long pause.
-"I have. I... I don't know what to say. The whole city is in lockdown. They're saying you killed dozens of people. Children."
+"I'm at your work. I'm guessing you're busy right now."
+More silence.
+"Five minutes. That's all I need. Meet me where we first did - when you first decided to trust me."
+Another moment of nothing. Then...
+"One minute. Nothing more."
+The line went dead.
+Connor cleared his throat, and threw out his wings.
+"I'll go patrol." Sparky nodded.
+"Be careful. A lot of people will be afraid of us now."
+"Oh yeah, because we were so calming before." the wolf snarked. "I'll see you."
+Connor bowed his head, and rode an updraft forwards.
+There, Judi was waiting for him.
+"Hey, doc." he waved awkwardly.
+She stared at him, stubbing out a cigarette. "You have anything to say for yourself? The whole city is in lockdown. They're saying you killed dozens of people. Children."
 "I didn't." his voice cracked. "Doc, I swear to you, I didn't do this. I tried to stop it. I sealed the canister. I almost died."
-Another pause. He could hear her breathing, slow and deliberate.
+Another pause.
 "Why should I believe you?" she asked. "After everything... why should I trust you?"
 "Because I'm asking you to." Connor said simply. "Not demanding. Not threatening. Asking. You've seen what I do. You've seen the people I've saved. Am I someone who would gas a train full of civilians?"
 Silence. Then, a heavy sigh.
@@ -878,7 +891,19 @@ Silence. Then, a heavy sigh.
 "Why would I tell you that?" Judi's voice hardened. "Even if I believe you, I could lose my licence for this. I could go to prison."
 "I'm sorry. I'm sorry for putting you in this position. But people are going to die if I don't stop whoever did this. The attack today was just the beginning - I can feel it."
 A long, long pause.
-"There was one." Judi finally said, her voice barely above a whisper. "A girl. Seventeen. She was... she was calling out for you. Before she lost consciousness. She kept saying 'Werewolf,' over and over again."
+"Are you seriously telling me the entire media would fake a confession from you?"
+"Yes."
+"I... can't just believe that. I need more than just your word."
+He hesitated.
+Here goes *something.*
+His mask began to ripple, and discolour. He pulled his hood down, as Judi took a step back. Then, it melted away.
+He took a deep breath, as his eyes died down to silver.
+"My name is Connor Barrett." he began, his voice hoarse. "I am 19 years old, and I live in the Riverside Motel."
+She looked at him, pale as a sheet.
+"Wh-why would you tell me this?"
+"Because now, you have leverage." he sighed. "If I've lied to you... you can hurt me. You can tell the police. Help 'em draw a sketch. Tell them my name, where I live. I'm telling you this... because I'm telling you the truth, doc. You can't trust me, that's fine, that's smart. But you can trust that you're the one who's holding the cards."
+She stood for a moment, looking at him.
+"There was one." she finally said, her voice barely above a whisper. "A girl. Seventeen. She was... she was calling out for you. Before she lost consciousness. She kept saying 'Werewolf,' over and over again."
 "Blonde hair? Blue hoodie?"
 "Yes. You know her?"
 "I remember." Connor sighed. "What's her name?"
@@ -888,12 +913,9 @@ A long, long pause.
 "I'm not." he said firmly. "I'll prove it. I'll find whoever did this, and I'll make them pay. But first, I need to talk to Lena."
 "Be careful." Judi warned. "The hospital is crawling with police. If anyone sees you..."
 "I know." Connor nodded. "I'll be careful."
-He hung up, and turned to Sparky.
-"I need you on recon, okay?"
-"Got it." Sparky barked. "I'll call if I need you."
 
 The hospital was quiet. Cold. Staff spoke in hushed whispers. Armed police stood at every entrance.
-Connor scaled the hospital wall, and slipped through a window, his boots morphing to muffle his footsteps.
+Connor scaled the hospital wall, and slipped through a window, his boots morphing honeycomb pads to muffle his footsteps.
 The corridor was empty, for now. He moved quickly, keeping to the shadows.
 Lena's room was at the end of the hall. Through the glass, he could see her - a young girl, pale against the white sheets, an oxygen mask over her face. Her eyes were open, staring at the ceiling. A phone lay on the bed beside her, the screen still lit up.
 He pushed the door open slowly. Lena's head turned, and her eyes went wide.
@@ -1241,6 +1263,7 @@ Connor snarled ferally. The humans looked at him in shock, but banished it.
 The screen switched to CCTV footage. Grainy, black and white, but unmistakable. It showed him standing in Norris's office, hand wrapped around the mayor's throat. The footage cut out, then resumed with the Werewolf climbing out the window and disappearing into the night.
 Then, it showed him walking away - just before City Hall erupted.
 "Oh, of course they cut out the rest." Connor snarled. "No audio, either - no one hearing Norris admit Paladin was behind this."
+"We've still got the recording." Shannon nodded. "I doubt the news'll share it, but..."
 Another video played - this one, of Connor brutalising Danes.
 "How the fuck..."
 "They must've bugged the place... I'm so sorry, Connor, I should've checked." Shannon trembled.
@@ -1257,17 +1280,34 @@ Trey scratched the back of his head. "Well... that'll need fixing."
 "I'll sort it later. I made sure it wasn't load-bearing." Connor whispered, before clutching his head.
 The pain. The urge. The Rage. It was strong - stronger than it had been in a while.
 Kill. Kill. Kill. Kill.
-His furor was interrupted by a ping on Shannon's laptop.
-"I'm... getting a call." she nodded, answering.
+His furor was interrupted by a ringing noise.
+"The motel phone. Who the hell's ringing us at this hour?" Amy cocked an eyebrow, before answering.
+"Hello, Riverside Motel."
+"Hi there." Judi began. "Can I speak to Connor, please?"
+Connor tilted his head, before taking it.
+"I'm here, doc."
+Silence.
+"Listen, I swear, whatever you've just seen, it wasn't--"
+"I know."
+Connor took a deep breath. He'd forgotten how good it was to hear that.
+"How did you know?"
+"I... didn't, until just now. I called the motel, and you answered. You told the truth. So... I trust you."
+"...thanks, doc. I needed that."
+"What can I do to help?"
+"Doc, listen--"
+"Someone is committing acts of terrorism in my city, Werewolf." she cut in. "I'm the head of the trauma centre. What can I do to help?"
+"...call Naismith. Tell him to talk with Lena."
+"Consider it done."
+The line went dead, and he took a deep breath.
+"...so much for secret identities." Amy quipped.
+"I needed her to trust me."
+"Hey, I'm not having a go. Just... be mindful."
+"Um, guys?" Shannon chimed in. "I'm getting a call, too."
 "Hello?" a voice half-drowned in static began. "I--can you hear me?"
 "Who is this?" Shannon asked, before muting and turning. "Don't worry. I put a voice modulator on the call - they can't hear our real voices."
 "It's... it's you, isn't it?" the voice continued. "You saved my life."
 "Wait a second... Zack?!" Connor gasped, taking the microphone.
-"Yeah! You - or someone you know - reached out to me, right?"
-"Yeah, that's right. Zack, I swear, it wasn't--"
-"I know."
-Connor took a deep breath. He'd forgotten how good it was to hear that.
-"Listen, those videos? I've just sent the raw files to you. They're such obvious deepfakes it's actually insane. I don't know how no one flagged this. Well... I do. They're in on it."
+"Yeah! You - or someone you know - reached out to me, right? Listen, those videos? I've just sent the raw files to you. They're such obvious deepfakes it's actually insane. I don't know how no one flagged this. Well... I do. They're in on it."
 "Thanks, Zack. I promise, we'll expose them. I need to know - can I come to you with our evidence, once we have it?"
 "You betcha."
 Connor took a deep breath, as the call cut out.
@@ -1307,12 +1347,32 @@ Connor shot him a look - Naismith couldn't help but think he looked hurt.
 "Is that praise, Detective?"
 "More like being happy knowing I'm not aiding and abetting a terrorist." Naismith leaned back.
 "Just a vigilante, then." Connor quipped. "Besides, you don't think it's fishy how city hall blows up, and Norris survives barely-scathed?"
-"I had my worries." Naismith shrugged. "It's election night tonight. Norris has managed to dominate the headlines. All those people... dead, for a boost in the polls?"
+"I had my worries." Naismith shrugged.
+Connor pulled out his phone again.
+
+"I'm going to hurt you. I'm going to keep hurting you, until you tell the truth. Not easy for a fascist politician, I know - but we can try." he growled.
+"Gagh! Okay, what do you want from me?" Norris pleaded.
+"Who's making those videos of me?!"
+"I don't know!"
+"WRONG ANSWER!"
+Norris's rattling chokes were audible, before a blessed release.
+"That's what everyone in the metro station felt. Lungs burning. Vision blurring. Air running out." Connor snarled. "You did that, didn't you?!"
+"It wasn't me! I swear!"
+"THEN WHO DID?!"
+"Gagh..." Norris panted. "It was Paladin, okay? But I didn't know until after! I swear!"
+
+"Jesus..." Naismith shuddered. "Paladin. They're those Yank mercs you've tangled with before?"
+"The very same. Gambit's backers." Connor nodded.
+"It's election night tonight. Norris has managed to dominate the headlines. All those people... dead, for a boost in the polls?"
 "That's the Optimates for you." Connor growled. "But it's more than that."
 "How'd you mean?"
 "I'm getting closer." Connor nodded. "Gambit. The child trafficking. Hughes. Project Jotunn. ODIN. They need to distract me, and turn the public against me, all in one fell swoop."
 Naismith was quiet. Then, after a while, he spoke.
-"Oh, by the way - Jimmy Boyle showed up in A&E the other night. Broken legs. Says he tripped and fell out of his balcony."
+"I went into A&E last night."
+"Aww. Sprained your ankle? Got a boo-boo? Or are your ribs still hurting from when I broke 'em?"
+He cracked a grin. "Judi phoned. Asked me to take a statement from a Lena Novak."
+"And?"
+"She corroborated your story. Oh, by the way - I saw Jimmy Boyle there too. Broken legs. Says he tripped and fell out of his balcony."
 "Yeah, and if he changes his story, he might trip and fall again." Connor chuckled. "You in the business of sympathising with Skinners and Gambit thugs?"
 Naismith sighed, and went to retort - and stopped, as a clunking noise filled the air.
 "What was that?" he cocked an eyebrow.
@@ -1797,9 +1857,9 @@ He chuckled, leaning back.
 "Well, this one will be easier, at least. Say what you like about the Werewolf, but at least I don't need to scoop out this one's organs; that work's been done."
 She stopped herself. "Sorry, that was a bit grim, wasn't it?"
 Connor grinned widely. "There are worse coping mechanisms."
-"I'm pretty sure there was a tiny dragon there, too." she grinned. "That, or I finally went mad. It could've been a bat, to be fair."
-"A Werewolf killed an ogre, Chloe - the presence of a dragon is honestly expected at that point." he quipped.
-They shared a chuckle, glad to cut the tension.
+"I'm pretty sure there was a tiny dragon there, too." she chuckled. "That, or I finally went mad. It could've been a bat, to be fair."
+"A Werewolf killed an ogre, Chloe. The presence of a dragon is honestly expected at that point." he quipped.
+They shared a laugh, glad to cut the tension.
 "Um..." she began. "How did you know about the attack?"
 Connor paused for a moment, thinking as fast as he could.
 He hated this part. The lying.
@@ -1835,6 +1895,7 @@ Connor came into the reception area, and chuckled grimly.
 
 "Finally, some good fucking news." Shannon sighed deeply, turning her screen. "The deepfake for tonight's attack got released, which has backfired massively - it's proven the others weren't real, since everyone knows for a fact you were saving people there. Zack also interviewed Lena - the girl you saved at the metro station - and she confirmed you weren't the attacker. A lot of people will still believe the lies, but you've regained a lot of trust. Even better, people are outraged that you were framed - the general mood among your fans is that you're the only one who's trying to stop the real terrorists."
 "About time. It's hard to protect people when they think we're the monsters." Sparky yawned.
+"Unfortunately, there's no concrete proof that Norris and Dorsey were behind this." Shannon sighed. "But, baby steps."
 "What about the mayor-elect?" Connor asked.
 "Well, she's not made any statements yet - but the council's voted to approve the Terrorism Act provisions." Trey reported. "For the Werewolf, that doesn't mean much - it's not like you need the right to assemble to do what you do - but I bet the bad guys'll use that to crack down on anyone in the city they can."
 "Like the Hoods." Tommy sighed. "I'll call Pawel - I hate it, but we're gonna have to downscale until this is over."
@@ -1844,7 +1905,7 @@ Connor came into the reception area, and chuckled grimly.
 "Yeah - I texted her on the way back. Thank God she was able to get to us on such short notice - but she's laying low now. There's still some loose ends she needs to tie up before she can commit to us full-time; and I agree. Last thing we need is to have to worry about ODIN on top of everything else."
 "I'll swing by the clock tower on next patrol. If she needs help with any Esper-stuff, we can give her a hand." Sparky yapped.
 "Good idea. Likewise, if any Esper kids are involved in the trafficking, we might need advice off of her." Connor nodded. "Alright - let's reconvene tomorrow morning. Rest up - we're gonna need it."
-"I'm gonna go back home. My dad's panicking." Trey began. "If I can help at all, just let me know."
+"I'm gonna go back home. My fam's panicking." Trey began. "If I can help at all, just let me know."
 "Likewise." Connor smiled, hugging his best friend. "See you around, bro."
 "Oh, Shan?" Amy added. "Your room's ready. Number 7."
 "Thanks." she smiled softly. "I'll finish up in here, and go to bed."
@@ -1885,8 +1946,9 @@ Oxford turned to leave, but his violet eyes flashed once more.
 The Commandant screamed, as his left eye was plucked from its socket by an invisible hand. He tried to resist, but felt his arms snap backwards. Bone shards cut through his skin.
 "Let that remind you who's in charge. Defy me further, and I will end you. If the public see open evidence of our experiments like this again... you *will* suffer the consequences. Do I make myself clear?"
 "Yes! Yes, sir!" the Commandant begged.
-"Excellent. Have a good evening, George."
+"Excellent. Have a good evening, George. Scurry away in that pod of yours - you look rather peaky."
 A shroud of darkness washed over Oxford, as the Commandant desperately re-set his bones against the floor. When the light returned, the Lord was gone.
+He dragged himself over to a great glass vat, and hauled into it. It quickly filled with amniotic fluid, and his eyes closed in relief.
 
 Naismith hesitated, but brought the phone to his ear.
 It rang for a few seconds, before answering.
@@ -1908,7 +1970,7 @@ Connor grinned. "Where is he?"
 Connor stood atop Rydon Tower alone. His trenchcoat fluttered in the night's breeze, and he took a deep, deep breath.
 Beneath him were swarms of terrified people. And there - hidden in the chaos - was the enemy. The parasites. The scum.
 The Optimates.
-His eyes flashed, as he pulled his coat open, and it formed into his wings. The wind pushed against him, and a breath of steam poured out of his mask's grilles.
+His eyes flashed, as he pulled his coat open, and it formed into his red wings. The wind pushed against him, and a breath of steam poured out of his mask's grilles.
 Many still hated him. Most still feared him.
 It would take a long time before they looked to the skies and saw hope once more.
 "So be it," he thought.
@@ -2556,7 +2618,7 @@ Morland's expression turned grim. "Not a word of this leaves this room. Understo
 "Not a word." Morland interrupted. Chloe nodded.
 "Of course, sir." she said, looking down.
 "Any other discoveries?" he asked.
-"Oh, yes, there was one." she began, showing another slide. "This hormone - we've yet to identify a suitable natural analogue, so we're calling it XJK5 for the time being. It originates on xeno-chromosome 12 - as you know, sir, the Werewolf has an extra 15. Anyway, it seems to be correlated to, or downstream from, the paradrenaline - that is, rushes of paradrenaline trigger a release of XJK5, too. When applied to lab rats, it doesn't trigger the same side effects paradrenaline did - instead, it seems to change their thought processes. It amplifies their memory recall - they proved able to solve puzzles they'd done previously in much faster times - but reduces their creativity - new puzzles kept them stumped for much longer than normal."
+"Oh, yes, there was one." she began, showing another slide. "This hormone - we've yet to identify a suitable natural analogue, so we're calling it XJK5 for the time being. It originates on xeno-chromosome 12 - as you know, sir, the Werewolf has an extra 15. Anyway, it seems to be correlated to, or downstream from, the paradrenaline - that is, rushes of paradrenaline trigger a release of XJK5, too. When applied to lab rats, it doesn't trigger the same side effects paradrenaline did - instead, it seems to change their thought processes. It amplifies their memory recall - they proved able to solve puzzles they'd done previously in much faster times - but reduces their creativity - new puzzles kept them stumped for much longer than normal. They also became notably more submissive and docile."
 "Fascinating. Send me the results." Morland nodded, before leaving the room, and heading to his office.
 Chloe stood, and sighed.
 
@@ -2573,8 +2635,7 @@ Morland gulped. "Have you had any luck tracing him, Commandant?" he asked timidl
 "Indeed." the Commandant scowled. "Until this mess is sorted, we'll be limited in our supply of human material."
 "We will make do, sir." Morland replied. "Hail Victory."
 "Hail Victory." the Commandant nodded, cutting off the call.
-In his own office room, the Commandant smiled, and looked at his computer screen. It was a profile of Chloe.
-"It's all coming together..." he smirked.
+In his own room, the Commandant was floating in a vat of amniotic fluid. Attached to his face was a VR headset, displaying a page - a profile of Chloe.
 
 That night, Dorsey, sat at his desk, was writing on his computer.
 "You need to stop this. Now." he wrote.
@@ -2828,7 +2889,16 @@ The Commandant smirked. "I'm guessing the shift-up in local politics has also be
 "Sniper rounds; claw marks; and most unusually, bows and arrows."
 "Carry on as normal." the Commandant grinned, looking at profiles of Ivan, Gwen, and Sparky.
 "Yes, sir. Hail Victory." Dorsey clicked his heels.
-"Hail Victory." the Commandant nodded.
+"Hail Victory." the Commandant nodded. A trickle of thick black fluid ran from his nose.
+"Um, sir?" Dorsey stammered. "Are you alright?"
+"I can still kill you with a flick of the wrist." the Commandant snarled. "Does that answer your question?"
+"Y-yes, sir."
+"Good. Leave me."
+Dorsey quickly vacated the office, as the Commandant leaned back and sighed.
+"Call Dr. Vacher. Tell him the treatments need to last longer." he said to his earpiece.
+An affirmation came back, and he rubbed his temples.
+A globule of bile dribbled from his mouth.
+"Shit..." he groaned.
 
 Connor leaned against the metal fence of the prison yard. He'd already checked - the gaps were too thin for a human to climb them.
 Trey shuffled over.
@@ -4438,7 +4508,7 @@ Connor hit him, shutting him up.
 "... is information." Ivan grinned.
 "I--I'll tell you anything."
 "No, no. Not like that. You'll just lie." Connor grinned viciously.
-Ivan jabbed him with a small syringe, marked "XJK5."
+Ivan jabbed him with a small syringe, marked XJK5.
 "What is that?" Branson asked, his expression turning more vacant.
 "A gift from our friends in Vitalis." Ivan smirked.
 "Now..." Connor turned to Ivan. "I'll be good cop, you be bad cop."
@@ -4577,9 +4647,9 @@ There stood Connor, decked out in his costume and holding the box.
 "Detective Chowdhury." he said. "I'd like to file a report. I tried calling 999, but they're a little busy."
 She went pale, but invited him inside.
 
-Mayor Ward rubbed her bagged eyes, as she pored over yet another paper.
+Mayor Ward rubbed her bagged eyes, as she pored over yet another paper in the remnants of city hall.
 She had aides for this, but... no. After everything, the people of this valley deserved a mayor who would read the fine print herself.
-There was a knock on the door.
+Then, a knock on the door.
 "Come in." she called out, grateful for the change of pace.
 Nina and a second person entered the room.
 "Ma'am. Sorry to barge in like this." she began. "I have some concerns I need to raise. DC Nina Chowdhury, and this is FI Lucas Rogerson."
@@ -4597,9 +4667,10 @@ Ward frowned, deeply disturbed.
 She nodded to Rogerson.
 "FI Lucas Rogerson, ma'am." he began. "Normally, we'd analyse the DNA deposits and check for any matches already on the system. But unfortunately, both they and a number of seized hard drives went missing the same night as the crackdown against the Hoods."
 "Are you saying..."
-"It gets even worse, ma'am." Nina cut in. "The Werewolf, he... he came by my home late last night, holding a bag of objects he claimed to have seized from DCC Branson's home. Including the missing evidence."
+Nina cut in. "The Werewolf, he... he came by my home late last night, holding a bag of objects he claimed to have seized from DCC Branson's home. Including the missing evidence."
 "What?" Ward looked up, shocked.
 "Following from this, we analysed the DNA deposits urgently. Several came back matching forensic elimination samples provided by currently serving police officers." Rogerson shuddered. "We also analysed the hard drives and found several... indecent images. Metadata confirms these were intended to be used as blackmail by the traffickers."
+"As if things couldn't be even worse, we found date implicating Dorsey along with ex-mayor Norris... in the terror attacks that were pinned on the Werewolf. The gas attack, the bridge, the city hall... the vote count massacre. Dorsey was the middle-man for the terrorists, while Branson covered it up."
 "Shit..." Ward sighed. "And... why have you come to me?"
 "To be blunt, ma'am? As the mayor, the Chief Constable is accountable to you. And we need your approval to take him down." Nina grimaced.
 Ward leant back in shock.
@@ -4712,7 +4783,8 @@ Zack popped his head around. "You! Is everything alright?"
 "I need a favour."
 "Anything."
 
-"...This news of course, puts the recent crackdowns in a whole new light." Zack finished his broadcast. Connor watched from his phone screen, grinning. He raised his hand to his earpiece.
+"...This news of course, puts the recent crackdowns in a whole new light." Zack said, before taking a breath. "Not only is the chief constable implicated in a paedophilic conspiracy, but he also aided and abetted the shocking terrorist attacks of this past few weeks, *and* pinned them on the Werewolf, all as a pretext for this coup d'etat."
+Connor watched from his phone screen, grinning. He raised his hand to his earpiece.
 "Spartacus - keep guard of the Channel One building. If Dorsey's men come to retaliate, take them down. If Gambit or Paladin show up, kill them."
 "Got it." Sparky growled excitedly. "What will you do?"
 "Smash the state."
@@ -4748,14 +4820,15 @@ Returning to his rooftop perch, Connor pressed his finger to his ear.
 Trey stood outside his front door with Connor. He took a deep breath, and knocked.
 Phil answered, and pulled him in for an embrace.
 "My boy... my beautiful boy..." he whispered.
-Trey hugged him back. They let go of each other.
+He was swiftly joined by his parents, who formed something approaching a huddle.
+Trey hugged them back, melting into it.
 "You're safe..." Phil whispered.
-"I'm safe..." Trey nodded. "All thanks to Connor."
+"I'm safe." Trey nodded. "All thanks to Connor."
 Phil turned to face him. Connor modestly shrugged.
 "I broke us both out, and made some phone calls to Tommy's friends. What with that broadcast, the charges are all dropped." he explained nonchalantly.
 Phil pulled him in for a hug. Connor smiled and accepted.
-"Come in - let's get you both something to eat." he said.
-"Yous two catch up." Connor smiled. "I, um... I've got some business to attend to."
+"Come in - let's get you both something to eat." Patricia said.
+"Yous lot catch up." Connor smiled. "I, um... I've got some business to attend to."
 Trey nodded. "Stay safe, bro."
 "I will. See you at mine tonight?"
 "Absolutely." Trey smiled, hugging him. Connor left into the city.
@@ -6484,7 +6557,7 @@ She smiled warmly, taking it.
 "...fine." she sighed, shrinking into the shadows.
 Connor's guns dissolved, and blades morphed out from his wrists with a *SHIK!* noise. He firmly planted his feet.
 "Oh, for fuck's sake..." one Agent sighed. "The traitor's here."
-"Hey, we could get lucky. Imagine - the two lowly Agents who took down the Betrayer!" the other snarled excitedly.
+"Hey, we could get lucky. Imagine - the two lowly Agents who took down the Werewolf!" the other snarled excitedly.
 Connor's eyes flashed red.
 
 "Okay, so... why can't I help you with them?" she tilted her head.
@@ -6633,8 +6706,8 @@ He pressed the Pain Relief button again. And again. And again. Eventually, the c
 He bowed his head in sorrow, returned to the vent, and carried on.
 
 Eventually, Sparky found a briefing room. There, Chloe was stood with Naismith and Nina.
-"Ms. Derrington, good to meet you. I'm DI--Sorry, DCI Henry Naismith, and this is PS Nina Chowdhury."
-"Oh, good to meet you, officer. And, PS Chowdhury - good to see you again." Chloe replied nervously.
+"Ms. Derrington, good to meet you. I'm DI--Sorry, DCI Henry Naismith, and this is DS Nina Chowdhury."
+"Oh, good to meet you, officer. And, DS Chowdhury - good to see you again." Chloe replied nervously.
 "Ah yes, good to see you too, Chloe. How is Bea doing?" Nina asked.
 "She's okay. I mean, she's coping." Chloe answered. Nina smiled.
 "Anyway... we were hoping to learn more about Vitalis's work in relation to these... superhumans." Naismith began. Chloe nodded.
@@ -7169,11 +7242,11 @@ As the combined group prepared for its slow march to Volgograd, the Commandant s
 "I--Commandant, sir, I--" the aide stammered.
 "You think you should know the ins-and-outs of our operations? Why? Do you believe you should be in charge?"
 "Sir, no, not at all--"
-"You want my throne? You want my crown?" the Commandant snarled, now a hair's breadth away.
+"You want my throne? You want my crown?" the Commandant snarled, now a hair's breadth away. A drizzle of blood came from his nostrils.
 "N-no, sir, just curious is all."
 "Curiosity killed the cat." the Commandant muttered lowly, before changing his demeanour completely. "But it's also the mother of learning. A healthy, human instinct, after all."
 The aide took a deep breath, perplexed.
-"Do you know where the word 'slave' comes from?" he asked, holding up a bust of Nathan Bedford Forrest.
+"Do you know where the word 'slave' comes from?" he asked, wiping up his nose and holding up a bust of Nathan Bedford Forrest.
 "N-no, sir." the aide shook his head.
 "It comes from the Slavs. The Byzantine Empire used to capture the Slavs and make them submit. Eventually, 'Slav' became the byword for servile folk, regardless of their true race. When our founding fathers came to this great country, we brought Africans with us. They performed the same function as the Slavs did to Rome, so we called them Slaves."
 "Sir." the aide nodded, still confused.
@@ -7182,7 +7255,7 @@ The aide took a deep breath, perplexed.
 The Commandant put the bust back down. "You may leave, now."
 "Of course, sir. Hail Victory." the aide saluted, before quickly leaving.
 The Commandant turned, and looked at a world map. He grinned, and put a large cross over Moscow.
-Then his eyes turned, and looked over at the UK. He drew a circle over Drackhill.
+Then his steel eyes turned, and looked over at the UK. He drew a circle over Drackhill.
 "You're next, my boy."
 
 It was the morning after their date, and Connor stood nervous outside Chloe's door. He hesitated, before knocking.
@@ -7296,7 +7369,7 @@ Over in Belson, Chloe began looking over the lab rats they'd been applying serum
 "Any drawbacks?"
 "Increased aggression, and signs of pain - courtesy of the paradrenaline, no doubt. Also, they become completely sterile. Their germ cells have completely random numbers of chromosomes, or sometimes none at all. Even stranger, the males appear to have a tiny number of inert egg cells developing in their testes, while the females have inert sperm cells in their ovaries. Likely, the mutations have confused their stem cells. That fits with my theory that their mutations are imperfect because their brain can't direct their generative cells properly."
 Jones nodded, stroking his chin. "What about the tests on pregnant rats?"
-Chloe shuddered slightly. "Injecting pregnant rats directly led to terminations of their pregnancies. Accepting the mutations makes you unable to bear children at all, it seems. As for in-utero exposure to the fetuses directly... most of them simply spontaneously abort. A large number of the mother rats suffer severe aneurysms, too. It looks like serum-injected fetuses produce massive amounts of paradrenaline, which gets into the mother's system and causes the haemorrhaging. A couple of births have happened so far - all stillbirths... except for one."
+Chloe shuddered slightly. "Injecting pregnant rats directly led to terminations of their pregnancies. Accepting the mutations makes you unable to bear children at all, it seems. As for in-utero exposure to the fetuses directly... most of them simply spontaneously abort. A large number of the mother rats suffer severe aneurysms, too. It looks like serum-injected fetuses produce massive amounts of paradrenaline, which gets into the mother's system and causes the haemorrhaging. Worse, there's been a case or two of hypermetabolic shock. A couple of births have happened so far - all stillbirths... except for one."
 She showed him a tiny albino rat in an incubator.
 "Her mother died during birth, same as most. But she's the only one that survived in-utero exposure." she explained. "Rat pregnancies don't take long, and they give birth in litters - meaning we could produce several in a short amount of time. Still, there have been over 200 in-utero exposures, and she's the only one who survived."
 "Amazing..." Jones gasped. "Have you tested its DNA yet?"
@@ -7969,7 +8042,7 @@ The next morning, mayor Ward entered a briefing room, along with an older man in
 "Excellent." Tulloch nodded. "Team, this is your objective. You are to investigate the string of killings attached to the 'Werewolf' vigilante. You are also to investigate any criminal elements his activities may be targeting. To that end, I will assist you in seconding officers as and when you need them - but due to the sensitive nature of this inquiry, we'll be keeping plenty in house."
 "Thank you, sir." Naismith bowed his head.
 Tulloch cleared his throat. "DCI Naismith, if you would."
-Naismith nodded, turning. "Thank you, sir. PS Chowdhury and I met with Vitalis the other day, to analyse the findings on these 'superhumans.' The results were... well, it's best if you both take a look." Naismith showed the slide detailing the genetic analysis of the Super-Agents - and of the Werewolf.
+Naismith nodded, turning. "Thank you, sir. DS Chowdhury and I met with Vitalis the other day, to analyse the findings on these 'superhumans.' The results were... well, it's best if you both take a look." Naismith showed the slide detailing the genetic analysis of the Super-Agents - and of the Werewolf.
 "Thanks to the work of Ms. Derrington over at Vitalis, we've been able to isolate a few key facts. 1: these Superhumans use some kind of substance called Paradrenaline - overloads of which can cause so-called 'Rages.' We believe one such Rage was responsible for the bloodbath at the Auction House." Nina shuddered.
 Tulloch shook his head. "Rages?"
 He paused, then cleared his throat. "No offence, Inspector - but how are we supposed to capture it?"
@@ -8709,7 +8782,7 @@ Connor and Sparky sat on their seats, furiously scarfing down some pre-battle sn
 "Blah blah, Tambov, blah blah, Russians, blah blah." Ivan jested back. "To summarise, the region was Mordvin and Turkic land before we showed up - nowadays, it's almost entirely ethnic Russian, thanks to our shameful imperial past. Fucking Tsars..."
 "Would you like a minute?" Connor quipped
 Ivan chuckled, and continued. "Tambov City was founded by Tsar Mikhail Fyodorovich as a military outpost, and grew into a bread-basket. Anyway, skipping ahead a bit, following the October Revolution, the place threw in with the Green Army - a peasant militia. Most of the Greens joined us Reds, but Tambov refused, led by General Alexander Antonov. The bulk of the rebels were eliminated with chemical weapons, on orders of Mikhail Tukhachevsky - better known as the Red Napoleon."
-"Jesus. Guessing there's some resentment, then?"
+"Jesus. Guessing there's some bad blood, then?"
 "You don't know the half of it." Ivan sighed. "Still, over the 20th century, it became integrated into the Soviet system, under the reforms of comrade Bukharin. His New Economic Policy was popular among the rural proletariat. But the growing stagflation under the bastard Kruglov led to growing resentment, harnessed by its current de facto leader - Bronislav Voronin."
 He pointed to a photograph.
 "Voronin was an influential general in the Red Army, having carved out his own petty fiefdom under Kruglov's idiocy. When things started getting unstable, he threw his lot in with the rebels, presenting himself in opposition to Soviet oppression."
@@ -9217,7 +9290,7 @@ She showed him her phone screen - updates from Gwen, Sparky, and Ivan. The city 
 "I'm on the double shift tomorrow." Amy nodded. She wasn't sure which one she was more excited for - looking after dogs, or beating up some Skinners. Both would be fun.
 "Well, I guess I'll have to entertain myself." Bea grinned.
 "Oh, by the way." Chloe began, hiding a smirk. "I've always wondered why the river is called 'Calder.'"
-"Oh, I'm glad you asked!" Connor chuckled. "The name comes from the Brythonic 'Caled Dwr,' meaning 'Hard water.' It refers to the high mineral content of the water, a result of both the overall minerals of the valley, and the water source being the lake at the peak of Wyrmrock. Despite most places here having Saxon-style names ever since the 9th century, rivers tend to keep their original Celti---"
+"Oh, I'm glad you asked!" Connor chuckled. "The name comes from the Brythonic 'Caled Dwr,' meaning 'Hard water.' It refers to the high mineral content of the water, a result of both the overall minerals of the valley, and the water source being the lake at the peak of Wyrmrock. The Caledwyri, and through them, House Calder, took their names from it. Despite most places here having Saxon-style names ever since the 9th century, rivers tend to keep their original Celti---"
 "NERRRRD!" the others roared, giggling wildly. Connor rolled his eyes and laughed.
 "I'm so sorry. They begged me to." Chloe grinned, kissing his cheek.
 He smirked, and kissed her back.
@@ -10211,8 +10284,8 @@ An hour later, Chloe was in the police interview room. Nina was sat with her.
 "Um... just water, please." Chloe said, still in shock. Nina nodded, and fetched a glass of water. With that, Naismith entered.
 "Sorry about the delay." he began. "Can I get you anything before we begin, Chloe?"
 "No thank you... I, um, I have water."
-Naismith nodded, and pressed the recording button on the tape. "Police interview of Ms. Chloe Derrington, by DCI Henry Naismith, and PS Nina Chowdhury. Please state your names for the tape."
-"PS Chowdhury."
+Naismith nodded, and pressed the recording button on the tape. "Police interview of Ms. Chloe Derrington, by DCI Henry Naismith, and DS Nina Chowdhury. Please state your names for the tape."
+"DS Chowdhury."
 "Chloe Derrington."
 "DCI Naismith. Now, Chloe, before we get started, I want to make it clear that you are being interviewed as a witness, not a suspect in any criminal matter. You are not under caution, nor in any trouble. You can say 'no comment' to any of my questions, and we can stop the interview at any time. Is that all clear?" he asked.
 "Yes." Chloe nodded, looking into the distance.
@@ -10941,10 +11014,17 @@ He nodded. "Yeah, I... it's nice to just pretend to be a normal person sometimes
 "Well, um... you remember how my mum died when I was born? Well, when I went to live with my grandparents, they kind of blamed me for it."
 His voice tightened slightly. "No, that's not true. My granny was just sad, she never blamed me... my grandad, however... anyway..." he forced a small laugh to banish the memory. "So, I guess I never had it drilled in that my birthday was something worth celebrating."
 Chloe looked at him, her eyes betraying her sadness. "I'm so sorry... I didn't even think about your mum."
-"It's okay." Connor smiled warmly. "I never knew her, obviously - and besides, it's a me thing. Trey still celebrates, as does Amy. My uncle and me... this'll sound morbid." he chuckled grimly. "When I started living with him, we made a ritual - I found out, every year on my birthday, he'd been visiting her grave and telling her what I'd been up to. It was his way of coping, I guess. On my 9th birthday, I followed him that night. From that, it just became a regular thing."
+"It's okay." Connor smiled warmly. "I never knew her, obviously - and besides, it's a me thing. Trey still celebrates, as does Amy."
+"I get birthdays being awkward." she sighed. "Obviously, there hasn't been a single one where Victor wasn't the centre of attention - even, no, *especially* since he died."
+She paused, and looked away.
+"God, I shouldn't say such things..."
+"Hey, I... I get it." he said softly, squeezing her hand.
+She took a quick breath through the nose, and centred herself. "How about when you came to Drackhill? Did you ever celebrate here?"
+"Yeah, Vince always spoiled me." he chuckled. "He and I... this'll sound morbid. When I started living with him, we made a ritual - I found out, every year on my birthday, he'd been visiting her grave and telling her what I'd been up to. It was his way of coping, I guess. On my 9th birthday, I followed him that night. From that, it just became a regular thing."
 Chloe smiled sadly, and hugged him.
 "It doesn't sound morbid." she said. "It's... it's really sweet. I mean, it's sad too, but... you know what I mean?"
-"Of course." Connor nodded, smiling. He headed over to a shelf in his room, and took out a small picture-book. He opened it to a page he knew off by heart - well, hearts.
+"Of course." Connor nodded, smiling.
+He headed over to a shelf in his room, and took out a small picture-book. He opened it to a page he knew off by heart - well, hearts.
 "That was her." he said, pointing to a photo of his mother. "Her name was Laura."
 Chloe took the book, and smiled softly. Connor was the near spitting image of her. The only notable difference was her sea-blue eyes compared to his steel-grey. Well, that and she was a woman, but still.
 She hesitated. "Do you, um... do you know your father?" she asked.
@@ -11082,7 +11162,7 @@ Naismith winced at the news.
 With that, Ivan entered the office. They stood to attention, but Ivan raised his hand in an easing gesture.
 "As you were." he said. "My name is Ivan Sokolov, Task Force N - codename Verdict. I am the KGB's specialist in all things... mutant." he began, removing his shades to reveal his own black-veined eyes.
 "You..." Nina gasped. "You were there with the Giant, weren't you?"
-"Well met, PS Chowdhury. Congratulations on your promotion. Speaking of... congratulations on your promotion from mankind to *this,* DCI Naismith." Ivan smirked, turning to face him.
+"Well met, DS Chowdhury. Congratulations on your promotion. Speaking of... congratulations on your promotion from mankind to *this,* DCI Naismith." Ivan smirked, turning to face him.
 "The KGB... what's the KGB doing here, Ma'am?" Nina asked.
 "Mr. Sokolov is, as he said, a specialist in these matters. He has direct contact with the Werewolf, and important intel on the conspiracy we're facing." Ward answered, sitting down. "I... I have spoken with people at the Home Office, and confirmed that, in these exceptional circumstances, this collaboration is legitimate. Mr. Sokolov, please begin your report."
 "Thank you, ma'am." Ivan began. "Here." he brought up a slide. "Our enemies. Plague. The Optimates."
@@ -11218,7 +11298,7 @@ Chloe wiped her eyes. "So, how's it feel to lose a fight for the first time?"
 Connor grinned. "Paladin *wishes* they could beat me like that."
 Chloe laughed, and cuddled into him. Sparky jumped up, and curled into her legs. The three all smiled warmly.
 
-It was early morning.
+The sun crept over the valley's walls - casting bright rays over something wicked.
 Naismith, Nina, and Ivan were observing a brutal crime scene - A man was hanging from a street light, strung up by his own entrails - his mouth had been carved into a smile, and his tongue hanged from a slash in his throat, still attached. Carved into his forehead was the word "PARASITE."
 "Who was this man?" Ivan asked, stroking his beard.
 "Callum Ritter." Naismith answered. "A higher-up in the Skinners. His body was reported an hour ago. We know he had run-ins with the Werewolf before."
@@ -11252,7 +11332,7 @@ Ivan took out his burner phone, and called Connor.
 That was pretty much the only word Troll could form, as he walked into the massive, freshly-renovated unit.
 "Phew... putting this up has been a fuckin' nightmare." Goblin sighed, wiping sweat from his vermilion brow.
 "Language." Declan chided, before chuckling. "So, these... new guests we're expecting. What sort of time are we looking at? Not that I'm being a stickler for schedule, but I need to prepare for a wedding tomorrow."
-"Mr. Dad is getting married?" Troll tilted his head.
+"Mr. Dad am getting married?" Troll tilted his head.
 He grinned. "That ship has long since sailed, my friend."
 At that, a hulking military lorry, made of sleek black metal, pulled in just outside. Sparky hopped out, flanked by a thick slab of a Karelian.
 "Hello! My name is Mr. Niilo Karhunen." he waved. "I here to drop off dogs?"
@@ -11316,12 +11396,34 @@ Goblin chuckled, as his face was whipped by frantic tongues. He got to his feet,
 Declan chuckled, and stroked another mutant hound.
 He felt the thickness of its muscles - how its jaw could take off his whole arm in a single chomp.
 And yet, its tongue flopped out from its mouth, as it enjoyed the attention.
-"I think this will be very good for you both." he nodded. "Gets you out of the house, for one."
+"I think this will be very good for you both." he nodded. "Gets you out of the church basement, for one."
 Karhunen kneeled down, and gave the mutts a cuddle.
 "[You be very good, okay? Look after each other. I will miss you very much.]" he said softly.
 The dogs yapped affirmatively, as Sparky stood on his hind legs.
-"Don't worry, Niilo. I'll get Ivan to send you pictures."
+"Don't worry, Niilo. I'll get Ivan to send you pictures. I'd take them myself, but, you know... I don't have opposable thumbs."
 Karhunen smiled, and headed away.
+"So, we're on the same block as my den." Sparky yapped. "Riverside Repairs & Motel - that's where Connor lives."
+"That's handy. If we need another set of boots on the ground, they're a stone's throw away." Declan nodded.
+"And we's can be superheroes now!" Troll beamed.
+"...what do you mean, buddy?" Goblin asked gently.
+"Well, we's only 'stone throw away' from Connor's house!" Troll explained. "So, we's can go and join the superheroes! Troll already been drawing my's costume."
+Sparky hesitated, before setting back down on all fours.
+"Hey, Troll?" he began. "What we do - it's really, really dangerous."
+"So was circus, and pit-fighting, but Troll got to do that." he countered.
+"...okay, fair point. But listen... you don't *have* to do dangerous things anymore. In fact, helping out in the shelter here is way more important - it frees me up to help the city."
+"That, and... you know how humans usually treat us." Goblin added. "Not to mention, a lot of them have guns."
+"But we's super-tough!" Troll protested. "And we's can wear armour! Could even bring the dogs, too!"
+"No. The dogs have seen enough violence in their time - just like you two have. More fighting is not the answer." Sparky shook his head.
+"Troll..." Declan began softly. "It's very good that you want to help people. We could do with more of that in this city. But there is more than one way to be a hero. Look at Goblin, for example - his expertise in engineering means he can help build gadgets for the others."
+"But Troll stupid, Mr. Dad! Troll can't do anything other than fight!" the green giant whimpered.
+"That's not true. You are far from stupid." Declan said firmly. "But even if we ignore your emotional intelligence, you are fantastically strong. That is worth more than just fighting - imagine how many people that strength could rescue."
+Goblin stroked his chin. "Dec--Mr. Dad is right. The city's got enough crimestoppers."
+"It needs more firefighters." Declan smiled.
+Troll looked out at the Fenrirs, and chuckled softly.
+"Dogs could be taught how are to find people in danger." he nodded. "Goblin could build robots and fix buildings. And Troll... Troll could lift rubble and people."
+"I'll talk to Connor once he's back from today's case." Sparky beamed. "We'll get you guys costumes in no time."
+"Where is Connor today, by the way?" Declan tilted his head. "I'd've thought he'd want to be here for the 'grand opening.'"
+"Murder investigation." Sparky shrugged. "He'll come round sometime soon."
 
 Ivan beckoned Connor over. "Vanguard."
 "Verdict."
@@ -11376,7 +11478,7 @@ Connor raised an eyebrow, taking a step forward. His usual cocky smirk formed. "
 Connor's smirk deepened. "Oh? Well, if you'll let me be the 'judge' for a second - I find you guilty of being fuck-ugly."
 The Judge's grin faltered for a moment, but then it returned, colder than before. "Such insolence, to curse and demean your natural ruler. The Lord has demanded your submission."
 "'The Lord'? You mean the Commandant?" Connor asked, eyebrow raised.
-"Do not dare blaspheme in such ways." the Judge snarled, its voice venomous. "To compare the Lord to the Commandant is to compare a star to a single ember."
+"Do not dare blaspheme in such ways." the Judge snarled, its voice venomous. "To compare the Lord to the Abomination is to compare a star to a single ember."
 Connor tilted his head, genuinely curious now. "Who are you? What, a preacher?"
 The Judge's eyes narrowed, a cold flicker passing through them. "No. You are mistaken. I do not come to bring the Word to the ears of mankind. I am the Judge. And I find you... guilty."
 Its voice hardened, and his grip tightened on his weapons.
@@ -11534,8 +11636,8 @@ The Commandant breathed at last.
 "Lord Oxford." he nodded disdainfully.
 "I hope this punishment has taught you the values of efficiency and flexibility, George." Oxford grinned. "You can go, now."
 The Commandant turned, his steel-grey eyes meeting the Judge's red orbs.
-"Do not look at me, abomination." the Judge snarled. "You have been ordered by the Lord to leave."
-The Commandant's lip curled in anger, and he stormed away.
+"Do not look at me, abomination." the Judge snarled. "You have been ordered by the Lord to leave. Take a dip into your vat, perhaps. You look disgusting."
+The Commandant's lip curled in anger as bile leaked from his eyes, and he stormed away.
 "Such arrogance..." the Judge hissed.
 "I suppose it *is* a pity." Oxford shrugged. "I thought he'd be stronger, too."
 
@@ -11618,7 +11720,7 @@ Shannon gasped. Trey sat down in shock.
 "We need to hurry. You, Chloe, are the only person on this planet who knows so much about his biology, yet isn't part of the cabal. We *need* your help, now." Ivan said, shaking Chloe out of her stupor.
 She put on her bravest face. "Let's go. Now. If he's trying to heal, there's hope. Without lungs, he'll have no oxygen... we need to get there right away."
 Sparky whimpered. "I need to help him! We need to help him!"
-"Sorry, tovarishch - they won't allow dogs in hospitals. And PS Chowdhury has seen you before - it could blow Connor's cover." Ivan shook his head.
+"Sorry, tovarishch - they won't allow dogs in hospitals. And DS Chowdhury has seen you before - it could blow Connor's cover." Ivan shook his head.
 "Fuck..." Trey finally whispered. "Please tell me he'll be okay."
 "I'll... I have to go..." Chloe shuddered, her eyes wet.
 "Tell him I love him, Chloe, please..." Sparky begged.
@@ -11631,7 +11733,7 @@ Chloe and Ivan sat in the car together, driving to the hospital. Chloe was frant
 "So..." Ivan began, breaking the ice. "You known Connor long?"
 "Since September." Chloe replied absently.
 "And... you've been staying with him since the incident at Vitalis?"
-"Yeah." she said, again focused on her laptop. A tear ran down her cheek, and pooled in her scar. She wiped her eyes, and continued working.
+"Yeah." she said, again focused on her laptop. A tear ran down her cheek, and pooled in her scars. She wiped her eyes, and continued working.
 "Anything useful on that?" he asked, pointing at her screen.
 "I don't know. I'm looking at the analysis we did on the cells from his severed hand. They were weird - like they were in hibernation. I'm comparing that to the data we found on the clones in the facility. It looks like, when Connor's cells are deprived of oxygen, they enter a dormant state - and also, they can use anaerobic respiration to keep working where needed, but it's slower, and the lactic acid build-up can eventually kill them. According to this, when one clone's lungs became unviable from the cancers, it still continued to be active for 5 days until it finally died." she explained.
 "Hah... in Russian, please?" Ivan jested.
@@ -11649,17 +11751,17 @@ In the hospital, Judi looked at Connor's body, confused. Naismith was with her.
 Naismith nodded. "See the movement? He's at least alive."
 "Okay... I don't know how to speed up his healing, but we can at least keep an eye on his vitals." she said, hooking up EEG stickers to Connor's head. She pulled up the tattered remains of his mask, and looked closer.
 "He looks... familiar." Naismith pondered. "...nah, can't place him."
-"He's pretty badly mangled." Judi shrugged. "I've never seen under his mask before now, either."
+"He's pretty badly mangled." Judi shrugged - pretending not to recognise him.
 "I've spent months now, hoping to get a peek... and now I have, and I don't want it." Naismith nodded sombrely.
 "I have to ask, Henry..." Judi began. "What is that on your eyes?"
 "I, um..." he sighed. "I was dying. He saved me."
 Judi swallowed, and took a deep breath. "Well, let's return the favour." she nodded.
-Naismith nodded back, and left the room, returning to his squad.
+Naismith nodded back, and left the room.
 "Sir." Nina whispered, still in shock.
 "Nina... you can go home now. There's nothing we can do." Naismith said sadly.
 "No way, sir." she said firmly. "I'm not learning anything in a phone call. I... I need to see this through."
-He smiled softly. "Alright, PS Chowdhury. Let's lock this hospital down. Get CT on the phone, covering the weak spots. If this freak comes here... we can at least slow him down."
-"Sir." she nodded, her brows creased with determination.
+He smiled softly. "Alright, DS Chowdhury. Let's lock this hospital down. Get CT on the phone, covering the weak spots. If this freak comes here... we can at least slow him down."
+"Sir." she nodded, as her brows creased with determination.
 
 "[Okay, remember, you're not here as Connor's girlfriend. You're here as a scientist who works with the Werewolf. Naismith will be there, but don't worry, he's even more connected to us than you are. We just need to make sure no one knows it's Connor under that mask.]" Ivan explained.
 "Got it." Chloe replied in English.
@@ -11723,14 +11825,24 @@ Chloe stared at her for a second, then nodded. "Okay. Okay - the oxygenators are
 Ten minutes passed, with the two of them working in tandem.
 Chloe tried to flush out the lactic acid build-up as much as possible, while Judi shunted mechanical implements into his chest cavity.
 "I need to do this..." Chloe muttered to herself. "Come on... work with me."
-She grabbed a needle and thread.
+The doors swung open again. Ivan entered, flanked by a little green man.
+"Chloe, this is Goblin. Goblin, Chloe." he quickly introduced.
+Goblin shrugged. "Ivan said you might need a tinkerer."
+"Nice to meet you." she nodded, unfazed. "Yeah, we're trying to get these oxygenators to work with the dialysis machines."
+"Well, I can see your problem." Goblin began, inspecting the setup. "The machines are meant to avoid taking too much blood, in case it hurts someone. A bit of elbow grease and some... light property damage, and we can take off those safeguards. We'll--we'll send you the money for repairs afterwards, doc."
+Judi chuckled. "No worries, Gobbo. Let's get to work."
+"'Gobbo?'" the greenskin cocked an eyebrow - surprised that he didn't quite hate it. "Alright, keep him on that one, while I break this one apart. Then we'll swap 'em over, and run both at the same time."
+Chloe nodded, and grabbed a needle and thread.
 "I'll do left, you do right?" Judi asked.
 "Sounds good."
 "Okay... steady hands." Judi whispered, and they starting sewing his lungs shut again. They struggled against the superhumanly tough tissue, but managed to close up the wounds. Thankfully, the lower pair were in workable condition - the upper two, however, were like shredded balloons. Another set of stitches covered his windpipes.
 Once the final suture was made, Chloe leaned back. Connor took a breath - ragged, bloody, and barely anything - but it was something. The upper pair wheezed ineffectively, but the lower set managed to inflate a little.
 Behind her, Judi gave a quiet grunt of satisfaction. "Bypass is running. His pressure's coming up."
 Chloe looked over at his stats, and his blood oxygen levels were rising. She breathed a sigh of relief.
-She turned to Judi, and for a moment, the professional mask slipped. "Thank you. I--I don't think I could have managed that on my own."
+"Alright, put him into this one." Goblin nodded. "That'll clear out his bloodstream of that acid-thing you was talkin' about."
+Judi rushed over, and quickly hooked the jury-rigged device into Connor's arteries. The tinkerer then handily broke apart the second machine.
+Before long, the lactic acid plummeted. He was healing.
+Chloe turned to Judi, and for a moment, the professional mask slipped. "Thank you. I--I don't think I could have managed that on my own."
 Judi stripped off her gloves, and shook her head. "Don't mention it. He and his team have done more for this hospital than I can count - exposing the organ traffickers, catching the drug thieves, all of it. We owe him one. More than one. So, whatever he needs, whatever *you* need... you call me. Alright?"
 Chloe nodded, blinking back tears. "Thanks."
 She looked deeper into his wound - the gaping hole in his chest. The movement within had gotten faster, more meaningful.
@@ -11741,7 +11853,18 @@ Ivan, who had been standing vigil by the door, nodded respectfully. "I'll give y
 Judi smiled. "Well, when he wakes up - and he will - he's got some grovelling to do. Be prepared to win any argument in future with 'Well, I brought you back from the dead.' Because you did. Well done, Chloe."
 "Hah... thanks, Ms. Rosenbaum."
 "My friends call me Judi." she nodded.
-Chloe smiled softly, as they both left.
+Chloe smiled softly, as she left.
+"We'll get things in place for him back at the motel." Goblin nodded. "Fix a room up for him."
+"Thank you." she whispered. "You've shaved at least a couple days off of his recovery time."
+She paused, before speaking again.
+"Connor mentioned you, and your brother, Troll. I... really appreciate you helping him out."
+"Don't mention it." Goblin smiled. "Seriously, don't. I don't want him thinking I *like* him, or anything."
+She chuckled, leaning back.
+"Is it true?" he asked. "Some fuckin' monster did this to him?"
+"...yeah."
+"Jesus..." Goblin sighed. "Listen, I'll get back to the church, but if you need anything else, just holler."
+"I will. Thanks - and, it was nice meeting you."
+"Oh, just wait 'til you meet Troll. He's much more personable." Goblin snarked, leaving.
 
 Ivan's car pulled up outside the safehouse. He took a deep breath, and opened the door.
 "Hey!" Amy waved, still in her powersuit. She took off the helmet. "We just got back from patrol. Sparky and Trey popped out for some air, if you're looking for them."
@@ -11755,7 +11878,7 @@ Ivan's car pulled up outside the safehouse. He took a deep breath, and opened th
 "We can't just sit here doing nothing." Gwen protested.
 "I'm sorry." Ivan shook his head. "We can't take that risk. Once Connor's okay, we can assess the situation, plan an counterattack... until then, we're benched. All of us."
 
-Chloe sat on the chair next to him, and rested her head on his arm. Finally, she started to cry. Not just cry, but sob.
+Chloe sat on the chair next to Connor, and rested her head on his arm. Finally, she started to cry. Not just cry, but sob.
 "Connor... you have to survive this. You can't do this to me. You can't make me fall in love with you and then go and die. You can't leave me like this... I need you. So, you're going to get up, aren't you?"
 She leaned back, realising what she'd said - she hadn't admitted it to herself yet.
 "I love you, Connor. Please wake up soon." she pleaded, before resting her head on him again, and falling asleep.
@@ -11804,14 +11927,14 @@ Amy nodded. She went to speak, but was cut off by a voice.
 "There's some poop in the yard. Like, a *lot* of poop." Sparky began. "I'd clean it myself, but... I don't have opposable thumbs."
 "And Troll is too tall! Keep not seeing and stepping in stinky." he added, pinching his nose in emphasis.
 "And I categorically refused." Goblin snarked, before yelping. "Ah, shit! Fuckin' electricity... who wired this crap?"
-"You did." Sparky grinned. "I did say we should get Connor to take a look, but you were all 'no, I know what I'm doing, building codes are more like guidelines anyway.'"
+"You did." Sparky grinned. "I did say we should get Connor and Shannon to take a look, but you were all 'no, I know what I'm doing, building codes are more like guidelines anyway.'"
 "Connor! Where am Connor? Hims am okay?" Troll asked, smiling.
 Amy looked away. "He's, uh..."
 "He's still on that important mission." Sparky cut in. "He's okay, don't worry."
 "Oh, okay." Troll beamed. "I gonna get back to work."
 'Work,' of course, was being one of the few beings on Earth tough enough to take repeated body-barrages from Spring Legs. He giggled and stood firm as the coyote-shaped bundle of energy slammed into his chest.
 Goblin looked down, and frowned a little. Then, he pulled a cord on his harness, and the sling rapidly zipped down.
-"I'll give you a hand with the shit outside." he nodded. "The wiring can be fixed later."
+"I'll give you a hand with the shit outside." he nodded. "The wiring can be fixed later. Besides, I was fixing up that medical room in your motel this morning - so I'm fed up of DIY."
 "Hah, thanks." Amy smiled softly. "Alright, let's get to it."
 Sparky watched as they headed out back. Spring Legs demanded another game of chasing, while White Snout seemed intent on overcoming his species' inbuilt sterility with Curl Tail. Short Nose, for his part, was just happy to be there.
 He forced himself to ignore that awful pain in his hearts, and he and Troll started playing with the hounds.
@@ -11863,7 +11986,8 @@ Zhao looked up, trembling slightly.
 Zhao nodded quickly, and he and the Judge left.
 Once again, Connor felt his consciousness flash back in.
 "He just won't give in." the torturer snarled. "His system's processing the drugs faster than we can cook 'em. As for the conditioning, we're not getting any results... he still clings to his old identity. We've tried memory deletion techniques, but those only seem to stop him from fully forming *new* memories, not erasing old ones."
-"Hah... you've gotta give him some credit, I suppose. Kid's got heart." the Commandant grinned. "I have to go back... the alien is a damn snitch. Give him your worst - I want him broken and reformed when I get back."
+"Hah... you've gotta give him some credit, I suppose. Kid's got heart." the Commandant grinned, before coughing some blood.
+"I have to go back... the alien is a damn snitch, and I'm overdue a dip in the tank. Give him your worst - I want him broken and reformed when I get back."
 "What about Six?"
 "We've arranged transfer." the Commandant nodded grimly. "His little canine companion won't be pulling any tricks like that again... you have your orders. Do to him as you please."
 "Yes, sir."
@@ -11957,7 +12081,7 @@ Chloe chuckled anyway, allowing the moment.
 "So, um... three days. How's the city been?"
 "There's been a few more attacks. Ivan's had the others benched for the time being, but people haven't realised yet. There's rumours that the string-ups were one of you guys, so common criminals are afraid you've started killing them, too."
 "Fuck... that's very bad." Connor shuddered. "How's Bea been?"
-"I told her you're away for work, with no signal. And I said I've been transferred to a new lab here in the hospital. I... I hate lying to her." she admitted. "She's worried, though. About the city, and... well, she can tell that we're all upset."
+"I told her you're away for work, with no signal. And I said I've been transferred to a new lab in the hospital. I... I hate lying to her." she admitted. "She's worried, though. About the city, and... well, she can tell that we're all upset."
 "...I'm sorry for making you lie. Once this is done... I'm done with the lies."
 Chloe hugged him tightly. "You don't have to do this, Connor."
 "I know I don't." he nodded. "But if you could do what I can, wouldn't you do this?"
@@ -12212,7 +12336,14 @@ Chloe chuckled, relieved.
 "Still, I do appreciate it. Some people get a bit grossed out by things like that, is all. Especially me checking your blood sugar."
 "Chloe." he grinned. "You discovered a brand new endorphin inside me, like, literally yesterday. If I suddenly get all high-and-mighty about testing my blood sugar, you have full permission to shoot me."
 At that, she let herself laugh. Connor joined in, and the two embraced.
-They pulled apart, and Connor grabbed some food. He began eating, and before long, had devoured all of it.
+"Oh, and speaking of the shelter - I met Goblin, the other day." she began.
+"Oh, yeah? You got to witness his charming personality." Connor grinned.
+"Haha! He's actually quite nice. Sure, a little abrasive, but you can tell he means well. Anyway, he helped me jury-rig some life support systems for you. He's very handy."
+"Yeah, he is." Connor smiled. "First time I met him, he shot me in the face with a home-made rocket launcher."
+"...damn. That's pretty badass."
+"Well, Troll hit me with a carnie hammer hard enough to send me flying twenty feet." Connor grinned.
+"I'm looking forward to meeting him. Hopefully he has a spare hammer I can use if you annoy me." she quipped.
+They laughed, and pulled apart. Connor rose, and grabbed some food. He began eating, and before long, had devoured all of it.
 "You okay?" she asked.
 "Oh, yeah..." he looked away, embarrassed. "After a big arse-kicking, I get this awful hunger. Like the Rage, but instead of wanting to kill, I just gorge myself."
 Chloe nodded, and placed a hand on his knee.
@@ -13982,14 +14113,22 @@ Ian howled in the purest of agonies.
 "That's not what this is. And it's not just for Connor, or Sparky. There's hundreds of thousands of people in this city! All of them could die, if I don't do *something!*" Chloe turned back.
 "No. That's not what you're gonna do."
 Chloe sighed, and ran her hands through her hair. "Okay, there's... there's lab equipment at Riverside. I got Ivan to requisition some for me, in case Connor ever got hurt badly again. I can cook up some things... paradrenaline, endorphins, xeno-ghrelin... he'll need those to recover. So will Sparky."
-"My Stunlocke gear is there too. I can use my Pulsar to help Connor fight it." Amy nodded. "I don't have my earpiece today, so I can't call in - we'll just have to go."
-"Okay. Let's just get back to Riverside, and do that." Bea nodded. She gently wrapped her friends in a hug.
+"My Stunlocke gear is there too. I can use my Pulsar to help Connor fight it." Amy nodded. She tapped her earpiece.
+"Jinx, this is Stunlocke. I need my suit ready, now." she whispered.
+Over in Riverside, Shannon tried her hardest to break free from her restraints. Alas, they didn't budge.
+"Jinx? Ratchet! Come in! Damn it..." Amy sighed. "No answer. If they're fucking, I swear to god..."
+They let the desperately-needed levity wash over them, before Amy pressed her ears up again.
+"All units, this is Stunlocke. Riverside isn't responding to my calls - I'm heading there now, and I'll be there soon."
+"AMY! DON'T YOU DARE!" Connor roared, before a sickening thump came over the line.
+"Connor!" Chloe gasped. "Sh-shit..."
+"There's no point raising him again." Amy shook her head. "Let's just move."
+Bea nodded. She gently wrapped her friends in a hug.
 "They're gonna be okay."
-"How do we get there?" Chloe pondered. "The only way to get to Redbridge is *through* Belson."
-"The flyover!" Amy gasped. "It's not reopened, but it's rebuilt enough for us to cross it. Let's grab some E-scooters."
+"How do we get there?" Chloe pondered. "The only way to get to Redbridge from Caldermouth is *through* Belson."
+"The flyover!" Amy gasped. "It's not reopened, but it's rebuilt enough for us to cross the Calder. Let's grab some E-bikes."
 The girls nodded, and rushed to the stand.
 "Fuck." Amy sighed. "Only two."
-She looked over frantically, and spotted a young man on a scooter - with takeaway food on the back. She walked over.
+She looked over frantically, and spotted a young man on a bicycle - with takeaway food on the back. She walked over.
 "Hey! Look over there!" she gasped.
 "Huh? Where?!" he turned.
 "Sorry!" she winced as she shoved him, and hopped on.
@@ -14034,6 +14173,18 @@ He looked away, and sighed, before opening the gates. They pedalled through, and
 "Boss, we should just go." one of the goons said.
 "No way. No-one leaves until this bitch tells me where Connor is." Gary snapped.
 "You might as well shoot me, I'm not saying *shit!*" Shannon barked bravely.
+"HEY!" a voice roared from outside.
+"Shit. Barricade the doors!" Gary snapped. One goon did so, while another held Shannon at gunpoint.
+Outside, a pack of snarling, black-veined mutts were crawling forwards. In the middle, though, a green giant was baring towards them, holding a carnie hammer menacingly.
+"YOU IN THERE! YOUS BETTER NOT HURT MY'S FRIENDS, LITTLES LADY AND MAN!" Troll barked. "LET THEM OUT, OR TROLL GONNA SMASH YOU!"
+Shannon grinned. The 'greenskins' had heard Amy's broadcast, it seemed.
+"LISTEN HERE, YOU FUCKIN' FREAKS!" Gary howled back. "STAY BACK, OR WE'LL SHOOT 'EM DEAD!"
+"Troll..." Goblin whispered. "Let's just keep 'em surrounded, until Connor can come here."
+"But what about Belson? We am able to help."
+"No." Goblin said firmly. "Don't worry, he'll be okay. He's tough, remember."
+Troll nodded, gripping his hammer tight. "Doggies!" he barked. "If thems try and hurt ours friends, we kill them!"
+The ex-Fenrirs seemingly barked affirmatively, as they ran rings around the motel.
+
 "You know, I'm wondering what the fuck you are." Gary grinned sadistically. "Are you meant to be a girly man, or a manly girl?"
 "Fuck you." she spat.
 "Maybe we should take a look? See, Andy over here..." he motioned to his other goon, "He served time, and he's not picky about--"
@@ -14205,7 +14356,7 @@ It had a smashed skull stuck to it.
 The rest was just a pure pile of gore. At most, a few arms and legs were identifiable.
 On the sofa, a blood-soaked Shannon sat, shellshocked. She was absent-mindedly eating the cake dough her and Trey had made.
 It was still too oily. But it tasted alright.
-Trey was laid next to her. He was naked, asleep, and completely uninjured.
+Trey was laid next to her. He was naked, asleep, and completely uninjured. At his feet were the ex-Fenrirs. Goblin was still trying to process it all, while Troll was crouched behind the sofa, gently patting Shannon's head.
 "Cake?" she offered, her eyes vacant.
 
 "Help me..." Junior whispered again.
